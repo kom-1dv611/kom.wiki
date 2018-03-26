@@ -1,8 +1,23 @@
 # 1dv611
 
-[Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport)
+### Dokumentation
+[Projektplan](https://docs.google.com/document/d/1fkGXRzNww9igaMRDkm4Y8CstHeo_Y_-sOSpKsLsSU4A/edit)
 
 [Risklista](https://github.com/sofiabjorkesjo/kom/wiki/Risklista)
 
-### Sprint Backlogs
-[Sprint 1](https://github.com/sofiabjorkesjo/kom/wiki/Sprint-1)
+Vision
+
+Kravspecifikation
+
+Teknisk Dokumentation
+
+Testspecifiktation
+
+Testrapport
+
+### Iterationer & Tidsrapporter
+[Iteration & Tidsrapport]()
+
+[Iteration & Tidsrapport (Personlig)]()
+
+[Samlad Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport)
