@@ -16,7 +16,7 @@ Testspecifiktation
 Testrapport
 
 ### Iterationer & Tidsrapporter
-[Iteration & Tidsrapport]()
+[Iteration & Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Iteration-&-Tidsrapport)
 
 [Iteration & Tidsrapport (Personlig)]()
 
