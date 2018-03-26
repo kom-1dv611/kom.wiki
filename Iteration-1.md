@@ -9,11 +9,11 @@ x | Kontakta IT-avdelning ang. TimeEdit | Ej påbörjad | 1h |
 Dokumentation | Skriva visionsplan | Ej påbörjad | 3h | 
 Dokumentation | Kravspecifikation | Ej påbörjad | 2h | 
 Dokumentation | Github Wiki| Påbörjad | 1h | 1h
-x | Kundmöte | Slutfört | 1h | 0.5h
+x | Kundmöte | Ej påbörjad | 1h | 
 
 
 **Skattad tid**: 8.5h
 <br>
-**Verklig tid**: 1.5h
+**Verklig tid**: 1h
 
 **_Projektets totala tid: -h_**
