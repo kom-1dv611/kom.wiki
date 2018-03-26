@@ -12,13 +12,3 @@ Kundmöte | Första kundmötet med Johan | 0.5
 ... | ... | ... 
 | | Summa: | 4.5
 | | Total tid i projektet: | 4.5
-
-Iteration 1, Vecka 13
-
-Uppgift| Kommentar | Tid(h)
---- | --- | --- 
-Handledarmöte | Första handlarmötet | ?
-Kundmöte | Kundmöte med Ted? | ?
-... | ... | ... 
-| | Summa: | ?
-| | Total tid i projektet: | 4.5
