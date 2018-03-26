@@ -1,7 +1,7 @@
-Alva Fandrey
+[Alva Fandrey](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport-Alva)
 
-Jonas Erixon
+[Jonas Erixon](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport-Jonas)
 
-Lukas Nilsson
+[Lukas Nilsson](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport-Lukas)
 
-Sofia Björkesjö
+[Sofia Björkesjö](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport-Sofia)
