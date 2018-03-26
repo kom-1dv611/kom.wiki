@@ -20,4 +20,4 @@ Testrapport
 
 [Iteration & Tidsrapport (Personlig)](https://github.com/sofiabjorkesjo/kom/wiki/Iteration-&-Tidsrapport-(Personlig))
 
-[Samlad Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport)
+[Samlad Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Samlad-Tidsrapport)
