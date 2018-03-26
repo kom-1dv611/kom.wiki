@@ -10,5 +10,6 @@ Dokumentation | Påbörja projektplan, gör iterationsplan för nästa vecka | 1
 Projektrapport | Läsa minst en projektrapport från föregående år | 0.5
 Kundmöte | Första kundmötet med Johan | 0.5
 ... | ... | ... 
-| | Summa: | 4.5
-| | Total tid i projektet: | 4.5
+| | Summa | 4.5
+| | Tid sedan föregående iteration | 0
+| | Total tid i projektet | 4.5
