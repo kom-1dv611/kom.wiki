@@ -4,13 +4,14 @@ Denna vecka är det mycket fokus på projektplanen och att komma i kontakt med I
 
 Krav | Uppgift | Status | Skattad tid | Verklig tid
 --- | --- | --- | --- | --- 
-- | Handledarmötet | Ej påbörjad | 1h | -
-- | Kontakta IT-avdelning ang. TimeEdit | Ej påbörjad | 1h | -
+x | Handledarmötet | Ej påbörjad | 1h | 
+x | Kontakta IT-avdelning ang. TimeEdit | Ej påbörjad | 1h | 
+Dokumentation | Skriva visionsplan | 3h | Ej påbörjad | 
+Dokumentation | Kravspecifikation | Ej påbörjad | 1h | 
+x | Kundmöte | Slutfört | 1h | 0.5h
 
 
-
-
-**Skattad tid**: - 
+**Skattad tid**: 6.5h
 <br>
 **Verklig tid**: -
 
