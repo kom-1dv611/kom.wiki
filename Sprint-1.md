@@ -7,11 +7,11 @@ Krav | Uppgift | Status | Skattad tid | Verklig tid
 x | Handledarmötet | Ej påbörjad | 1h | 
 x | Kontakta IT-avdelning ang. TimeEdit | Ej påbörjad | 1h | 
 Dokumentation | Skriva visionsplan | 3h | Ej påbörjad | 
-Dokumentation | Kravspecifikation | Ej påbörjad | 1h | 
+Dokumentation | Kravspecifikation | Ej påbörjad | 2h | 
 x | Kundmöte | Slutfört | 1h | 0.5h
 
 
-**Skattad tid**: 6.5h
+**Skattad tid**: 7.5h
 <br>
 **Verklig tid**: -
 
