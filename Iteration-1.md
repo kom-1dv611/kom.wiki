@@ -12,7 +12,7 @@ Dokumentation | Github Wiki| Påbörjad | 1h | 1h
 x | Kundmöte | Ej påbörjad | 1h | 
 
 
-**Skattad tid**: 8.5h
+**Skattad tid**: 9h
 <br>
 **Verklig tid**: 1h
 
