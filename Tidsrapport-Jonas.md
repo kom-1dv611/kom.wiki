@@ -1,4 +1,6 @@
-### Tidsrapport för Jonas Erixon
+## Tidsrapport för Jonas Erixon
+
+**Iteration 0 (Vecka 12)**
 
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
@@ -10,3 +12,5 @@ Kundmöte | Första kundmöte med Johan Leitet | 0.5
 ||  
 **Summa** || 4.5
 **Tid totalt i projektet** || 4.5 
+
+***
