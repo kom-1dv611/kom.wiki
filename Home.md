@@ -1,5 +1,7 @@
 # 1dv611
 
+[Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport)
+
 [Risklista](https://github.com/sofiabjorkesjo/kom/wiki/Risklista)
 
 ### Sprint Backlogs
