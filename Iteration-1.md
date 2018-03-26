@@ -1,6 +1,6 @@
 ### Iteration 1
 
-Denna vecka är det mycket fokus på projektplanen och att komma i kontakt med IT-avdelningen angående TimeEdit.
+Denna vecka är det mycket fokus på projekt vision och att komma i kontakt med IT-avdelningen angående TimeEdit.
 
 Krav | Uppgift | Status | Skattad tid | Verklig tid
 --- | --- | --- | --- | --- 
