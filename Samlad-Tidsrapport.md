@@ -2,8 +2,8 @@
 
 Namn | Tid (h) 
 --- | ---
-Jonas | 4
-Sofia | 4
+Jonas | 4.5
+Sofia | 4.5
 Lukas | 4.5
-Alva | 4
-**Totalt** | 16.5
+Alva | 4.5
+**Totalt** | 18
