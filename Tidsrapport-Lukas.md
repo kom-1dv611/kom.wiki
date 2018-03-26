@@ -6,4 +6,6 @@ Uppgift |Tid|
 Kursintroduktion | 60 minuter
 Grupp Möte | 90 minuter
 Dokumentation | 60 minuter
-Summa: xxxx
+Post Mortem | 30 minuter
+Kundmöte | 30 minuter
+Summa: 4.5 timmar
