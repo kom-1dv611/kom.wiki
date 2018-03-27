@@ -6,6 +6,7 @@
 
 ## Ramverk
 * Express
+* Bootstrap
 
 ## API:er
 * Socket.io
@@ -26,5 +27,3 @@
 * Layered n-tier 
 
 ## Moduler
-
-##
