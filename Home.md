@@ -7,7 +7,7 @@
 
 [Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing)
 
-Kravspecifikation
+[Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)
 
 [Teknisk Dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)
 
