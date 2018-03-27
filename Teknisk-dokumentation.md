@@ -9,6 +9,7 @@
 
 ## API:er
 * Socket.io
+* TimeEdit API
 
 ## Driftsättning
 
@@ -22,6 +23,7 @@
 ## Testning
 
 ## Arkitektur
+* Layered n-tier 
 
 ## Moduler
 
