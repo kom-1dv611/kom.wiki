@@ -5,7 +5,7 @@
 
 [Risklista](https://github.com/sofiabjorkesjo/kom/wiki/Risklista)
 
-[https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing](Vision)
+[Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing)
 
 Kravspecifikation
 
