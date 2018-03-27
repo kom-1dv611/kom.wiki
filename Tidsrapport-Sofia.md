@@ -1,5 +1,7 @@
 ### Tidsrapport för Sofia Björkesjö
 
+**Iteration 0**
+
 |Uppgift|kommentar|Tid|
 |-------|------|----------:|
 |Kursintroduktion|Kursintroduktion med gruppindelning|1|
@@ -10,3 +12,14 @@
 |…|…|…|
  | |Summa|4.5|
  | |Tid totalt i projektet|4.5 |
+
+**Iteration 1**
+
+|Uppgift|kommentar|Tid|
+|-------|------|----------:|
+|Handledning|Med Tobias|1|
+|Dokumentation|Teknisk dokumentation, Visionen, Projektplan|1|
+|…|…|…|
+ | |Summa|2|
+ | |Tid totalt i projektet|-|
+
