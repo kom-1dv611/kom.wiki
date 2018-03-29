@@ -5,14 +5,15 @@ Denna vecka är det mycket fokus på projekt vision och att komma i kontakt med 
 Krav | Uppgift | Status | Skattad tid | Verklig tid
 --- | --- | --- | --- | --- 
 x | Handledarmötet | Slutförd | 1h | 1h
-x | Kontakta IT-avdelning ang. TimeEdit | Ej påbörjad | 1h | 
-Dokumentation | Påbörja Vision och Teknisk Dokumentation | Påbörjad | 3h | 1h
-Dokumentation | Kravspecifikation | Ej påbörjad | 2h | 
-Dokumentation | Github Wiki | Påbörjad | 1h | 1h
-x | Kundmöte | Ej påbörjad | 1h | 
+x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h
+Dokumentation | Skriva Vision | Ej påbörjad | 2h | 
+Dokumentation | Påbörja Teknisk Dokumentation | Påbörjad | 2h | 1h 
+Dokumentation | Kravspecifikation | Påbörjad | 2h | 1h
+Dokumentation | Github Wiki | Slutförd | 1h | 1h
+x | Kundmöte | Slutförd | 1h | 1h
 
 
-**Skattad tid**: 9h
+**Skattad tid**: 10h
 <br>
 **Verklig tid**: 1h
 
