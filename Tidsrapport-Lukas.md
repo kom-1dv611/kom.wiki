@@ -8,7 +8,7 @@ Grupp Möte | | 90 minuter
 Dokumentation | Projekt Rapport | 60 minuter
 Post Mortem | Gå igenom gammel rapport| 30 minuter
 Kundmöte |Möte med Johan| 30 minuter
-Summa: 4.5 timmar
+Summa: | 4.5 | timmar
 
 #### Iteration 1
 Uppgift | Kommentar | Tid|
@@ -16,4 +16,5 @@ Uppgift | Kommentar | Tid|
 Grupp Möte | | 60 minuter
 Dokumentation | Projekt Rapport | 30 minuter
 Kundmöte |Möte med Ted| 60 minuter
-Summa: xxxxxxx timmar
+Bootstrap|Skapade basic webserver|30 minuter
+Summa: | xxxxxxx | timmar
