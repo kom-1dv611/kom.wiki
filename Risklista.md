@@ -8,4 +8,4 @@ TimeEdit | Få bokningar etc. att fungera | 4 | 5
 
 
 ### Eliminerade risker:
-- 
+- Kund
