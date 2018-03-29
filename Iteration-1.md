@@ -6,7 +6,7 @@ Krav | Uppgift | Status | Skattad tid | Verklig tid
 --- | --- | --- | --- | --- 
 x | Handledarmötet | Slutförd | 1h | 1h
 x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h
-1 | Skriva Vision | Påbörjad | 2h | 
+1 | Skriva Vision | Påbörjad | 2h | 1h
 1 | Påbörja Teknisk Dokumentation | Påbörjad | 2h | 1h 
 1 | Kravspecifikation | Påbörjad | 2h | 1h
 1 | Github Wiki | Slutförd | 1h | 1h
