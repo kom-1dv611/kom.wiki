@@ -6,7 +6,7 @@ Uppgift | Kommentar | Tid|
 Kursintroduktion | | 60 minuter
 Grupp Möte | | 90 minuter
 Dokumentation | Projekt Rapport | 60 minuter
-Post Mortem | Gå igenom gammel rapport| 30 minuter
+Post Mortem | Gå igenom gammal rapport| 30 minuter
 Kundmöte |Möte med Johan| 30 minuter
 Summa: | 4.5 | timmar
 
