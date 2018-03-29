@@ -12,6 +12,9 @@
 * Socket.io
 * TimeEdit API
 
+## Databas
+* MongoDB (mLab)
+
 ## Driftsättning
 
 ## Versionshantering
