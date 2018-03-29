@@ -19,4 +19,4 @@ Dokumentation | Projekt Rapport | 30 minuter
 Kundmöte |Möte med Ted| 60 minuter
 Bootstrap|Skapade basic webserver|30 minuter
 --- | --- | ---
-Summa: | xxxxxxx | timmar
+Summa: | 3 | timmar
