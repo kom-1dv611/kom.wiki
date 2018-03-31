@@ -19,5 +19,6 @@ Dokumentation | Projekt Rapport | 30 minuter
 Kundmöte |Möte med Ted| 60 minuter
 Bootstrap|Skapade basic webserver|30 minuter
 Animerad Klocka||60 minuter|
+CSS layout | För bokning av rum | 120 minuter
 --- | --- | ---
-Summa: | 4 | timmar
+Summa: | 6 | timmar
