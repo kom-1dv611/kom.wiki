@@ -20,5 +20,7 @@ Kundmöte |Möte med Ted| 60 minuter
 Bootstrap|Skapade basic webserver|30 minuter
 Animerad Klocka||60 minuter|
 CSS layout | För bokning av rum | 120 minuter
+SASS konvertering + CSS tweaks | | 60 minuter
+Handlebars cleanup | En hel del partials | 30 minuter
 --- | --- | ---
-Summa: | 6 | timmar
+Summa: | 7.5 | timmar
