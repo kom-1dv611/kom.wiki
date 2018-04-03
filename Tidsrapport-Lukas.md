@@ -22,5 +22,13 @@ Animerad Klocka||60 minuter|
 CSS layout | För bokning av rum | 120 minuter
 SASS konvertering + CSS tweaks | | 60 minuter
 Handlebars cleanup | En hel del partials | 30 minuter
+Wiki editing | iteration 2 plan, time report etc | 60
 --- | --- | ---
-Summa: | 7.5 | timmar
+Summa: | 8.5 | timmar
+
+#### Iteration 2
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+--- | --- | ---
+Summa: | x | timmar
+
