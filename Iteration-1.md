@@ -15,6 +15,6 @@ x | Kundmöte | Slutförd | 1h | 1h
 
 **Skattad tid**: 10h
 <br>
-**Verklig tid**: 1h
+**Verklig tid**: 7.5h
 
 **_Projektets totala tid: -h_**
