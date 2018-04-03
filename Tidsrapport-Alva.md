@@ -19,8 +19,10 @@ Iteration 1, Vecka 13
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
 Handledning | Handledning med Tobias | 1
-Dokumentation | Påbörja Vision och Teknisk Dokumentation | 1
+Dokumentation | Vision, Teknisk Dokumentation, Kravspecifikation | 4
+Kundmöte | Kundmöte med Ted | 1
+TimeEdit | Kontakta IT-avdelningen | 1.5
 ... | ... | ... 
-| | Summa | 2
+| | Summa | 7.5
 | | Tid sedan föregående iteration | 4.5
-| | Total tid i projektet | 6.5
+| | Total tid i projektet | 12
