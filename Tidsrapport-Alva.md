@@ -26,3 +26,14 @@ TimeEdit | Kontakta IT-avdelningen | 1.5
 | | Summa | 7.5
 | | Tid sedan föregående iteration | 4.5
 | | Total tid i projektet | 12
+
+Iteration 2, Vecka 14
+
+Uppgift| Kommentar | Tid(h)
+--- | --- | --- 
+Backend | Jobba med servern, bokning | 2
+Dokumentation | Fortsätta på Visionsdokumentet | 1
+... | ... | ... 
+| | Summa | 3
+| | Tid sedan föregående iteration | 12
+| | Total tid i projektet | 15
