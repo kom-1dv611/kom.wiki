@@ -18,8 +18,12 @@
 |Uppgift|kommentar|Tid|
 |-------|------|----------:|
 |Handledning|Med Tobias|1|
-|Dokumentation|Teknisk dokumentation, Visionen, Projektplan|1|
+|Dokumentation|Teknisk dokumentation, Visionen, Projektplan|2|
+|IT-avdelningen|Kontakta IT-avdelningen|1|
+|Dokumentation|Kravspecifikation|1|
+|Github wiki|Fixa med wikin|1|
+|Kundmöte|Möte med kunden|1|
 |…|…|…|
- | |Summa|2|
+ | |Summa|7|
  | |Tid totalt i projektet|-|
 
