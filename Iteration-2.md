@@ -15,4 +15,4 @@ Test | Påbörja testning | Ej påbörjad | 4h |
 <br>
 **Verklig tid**: 
 
-**_Projektets totala tid: -h_**
+**_Projektets totala tid: 12h_**
