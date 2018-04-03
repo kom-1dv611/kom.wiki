@@ -12,8 +12,8 @@ Alva | 4.5
 
 Namn | Tid (h) 
 --- | ---
-Jonas | 
-Sofia | 
+Jonas | 7.5
+Sofia | 7.5
 Lukas | 
 Alva | 7.5
-**Totalt** | 7.5
+**Totalt** | 22.5
