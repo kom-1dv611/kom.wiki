@@ -36,5 +36,5 @@
 |Dokumentation|Fortsätta med vision, projektrapport, risklista|1|
 |…|…|…|
  | |Summa|6.5|
- | |Tid totalt i projektet|12|
+ | |Tid totalt i projektet|18.5|
 
