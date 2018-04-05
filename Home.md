@@ -11,7 +11,7 @@
 
 [Teknisk Dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)
 
-Testspecifiktation
+[Testspecifiktation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)
 
 Testrapport
 
