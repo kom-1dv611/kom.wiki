@@ -14,3 +14,18 @@ Kundmöte | Första kundmöte med Johan Leitet | 0.5
 **Tid totalt i projektet** || 4.5 
 
 ***
+
+**Iteration 1 (Vecka 13)**
+
+Uppgift | Kommentar | Tid (h)
+  ---   |    ---    | ---
+Handledning| Handledarmöte med Tobias | 1 
+Dokumentation | Skrivit dokumentation | 3
+IT-avdelningen| Tagit kontakt med och träffat IT-avdelning | 1.5
+Github wiki | Skrivit på wikin | 1
+Kundmöte | Möte med Ted | 1
+||  
+**Summa** || 7.5
+**Tid totalt i projektet** || 12
+
+
