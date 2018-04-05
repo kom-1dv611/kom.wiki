@@ -13,6 +13,6 @@ x | Handledarmötet | Slutförd | 1h | 0.5h
 
 **Skattad tid**: 19h
 <br>
-**Verklig tid**: 9h
+**Verklig tid**: 10.5h
 
-**_Projektets totala tid: 21h_**
+**_Projektets totala tid: 22.5h_**
