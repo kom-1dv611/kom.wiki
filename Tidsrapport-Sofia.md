@@ -27,3 +27,13 @@
  | |Summa|7.5|
  | |Tid totalt i projektet|12|
 
+**Iteration 2**
+
+|Uppgift|kommentar|Tid|
+|-------|------|----------:|
+|Handledning|Med Tobias|0.5|
+|Påbörja implementationen|Hantera bokning|5|
+|…|…|…|
+ | |Summa|5.5|
+ | |Tid totalt i projektet|12|
+
