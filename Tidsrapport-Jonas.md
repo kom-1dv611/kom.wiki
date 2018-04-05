@@ -24,8 +24,9 @@ Dokumentation | Skrivit dokumentation | 3
 IT-avdelningen| Tagit kontakt med och träffat IT-avdelning | 1.5
 Github wiki | Skrivit på wikin | 1
 Kundmöte | Möte med Ted | 1
+3 - Bokning | Skapat web server, hämta ner schemat för en sal/grupprum. Satt upp databas | 5
 ||  
-**Summa** || 7.5
-**Tid totalt i projektet** || 12
+**Summa** || 12.5
+**Tid totalt i projektet** || 17
 
 
