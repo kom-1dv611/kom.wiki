@@ -33,9 +33,9 @@ Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
 Backend | Jobba med servern, bokning | 2
 Dokumentation | Fortsätta på Visionsdokumentet | 1
-Dokumentation | Projektplan etc. | 1
+Dokumentation | Projektplan, testspecifikation etc. | 2
 Handledarmöte | Handledarmöte med Tobias | 0.5
 ... | ... | ... 
-| | Summa | 4.5
+| | Summa | 5.5
 | | Tid sedan föregående iteration | 12
-| | Total tid i projektet | 15
+| | Total tid i projektet | 17.5
