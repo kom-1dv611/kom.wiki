@@ -33,7 +33,8 @@
 |-------|------|----------:|
 |Handledning|Med Tobias|0.5|
 |Påbörja implementationen|Hantera bokning|5|
+|Dokumentation|Fortsätta med vision, projektrapport, risklista|1|
 |…|…|…|
- | |Summa|5.5|
+ | |Summa|6.5|
  | |Tid totalt i projektet|12|
 
