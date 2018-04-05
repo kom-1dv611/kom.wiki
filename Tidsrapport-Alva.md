@@ -33,9 +33,9 @@ Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
 Implementation | Hantera bokningar | 2
 Dokumentation | Fortsätta på Visionsdokumentet | 1
-Dokumentation | Projektplan, testspecifikation etc. | 2
+Dokumentation | Projektplan, testspecifikation etc. | 3
 Handledarmöte | Handledarmöte med Tobias | 0.5
 ... | ... | ... 
-| | Summa | 5.5
+| | Summa | 6.5
 | | Tid sedan föregående iteration | 12
-| | Total tid i projektet | 17.5
+| | Total tid i projektet | 18.5
