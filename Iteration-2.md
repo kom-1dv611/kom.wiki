@@ -5,7 +5,7 @@ Skicka vision och få godkänt av Ted.
 
 Krav | Uppgift | Status | Skattad tid | Verklig tid
 --- | --- | --- | --- | --- 
-x | Handledarmötet | Ej påbörjad | 1h |
+x | Handledarmötet | Slutförd | 1h | 0.5h
 1 | Kontinuerligt arbete med dokumentation | Påbörjad | 5h | 1h
 4 | Påbörja implementation | Ej påbörjad | 4h | 
 3 | Hantera bokning | Påbörjad | 5h | 2h
