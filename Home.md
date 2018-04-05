@@ -13,7 +13,7 @@
 
 [Testspecifiktation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)
 
-Testrapport
+[Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport)
 
 ### Iterationer & Tidsrapporter
 [Iteration & Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Iteration-&-Tidsrapport)
