@@ -2,9 +2,13 @@
 
 Krav | Uppgift | Status | Skattad tid | Verklig tid
 --- | --- | --- | --- | --- 
-x | Handledarmötet | Ej påbörjad | 1h |
+x | Handledarmöte | Ej påbörjad | 1h |
+x | Kundmöte | Ej Påbörjad | 1h | 
+x | Koppla ihop server och klient | Ej påbörjad | 2h | 
+x | Ge feedback till referensgrupp | Ej påbörjad | 3h | 
+5 - Tester | Skriva testplan och tester | Ej påbörjad | 5h |
 
-**Skattad tid**: h
+**Skattad tid**: 12h
 <br>
 **Verklig tid**: 
 
