@@ -31,7 +31,7 @@ Iteration 2, Vecka 14
 
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
-Backend | Jobba med servern, bokning | 2
+Implementation | Hantera bokningar | 2
 Dokumentation | Fortsätta på Visionsdokumentet | 1
 Dokumentation | Projektplan, testspecifikation etc. | 2
 Handledarmöte | Handledarmöte med Tobias | 0.5
