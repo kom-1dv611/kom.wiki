@@ -30,7 +30,7 @@ Kundmöte | Möte med Ted | 1
 
 ***
 
-***Iteration 2 (Vecka 14)***
+**Iteration 2 (Vecka 14)**
 
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
