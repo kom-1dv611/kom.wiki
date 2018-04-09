@@ -25,8 +25,8 @@ IT-avdelningen| Tagit kontakt med och träffat IT-avdelning | 1.5
 Github wiki | Skrivit på wikin | 1
 Kundmöte | Möte med Ted | 1
 ||  
-**Summa** || 12.5
-**Tid totalt i projektet** || 17
+**Summa** || 7.5
+**Tid totalt i projektet** || 12
 
 ***
 
@@ -38,5 +38,5 @@ Uppgift | Kommentar | Tid (h)
 Handledning | Handledarmöte med Tobias | 0.5
 Dokumentation | Skrivit och kollat igenom dokumentation, skickat vision till kund. | 1
 ||  
-**Summa** || 
-**Tid totalt i projektet** || 
+**Summa** || 6.5
+**Tid totalt i projektet** || 18.5
