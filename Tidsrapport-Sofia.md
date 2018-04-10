@@ -38,3 +38,13 @@
  | |Summa|7.5|
  | |Tid totalt i projektet|19.5|
 
+**Iteration 3**
+
+|Uppgift|kommentar|Tid|
+|-------|------|----------:|
+|Handledning|Med Tobias|0.5|
+|Ge feedback till refernsgrupp|Hantera bokning|2|
+|…|…|…|
+ | |Summa|7.5|
+ | |Tid totalt i projektet|22|
+
