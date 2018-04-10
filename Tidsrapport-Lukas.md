@@ -32,6 +32,7 @@ Uppgift | Kommentar | Tid|
 --- | --- | ---
 Handledarmöte|Möte med Tobias| 60 minuter
 Dokumentation|Wiki edits|60 minuter
+HTML index page|Visning av alla rum|120 minuter
 --- | --- | ---
 Summa: | x | timmar
 
