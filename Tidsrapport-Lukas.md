@@ -8,8 +8,9 @@ Grupp Möte | | 90 minuter
 Dokumentation | Projekt Rapport | 60 minuter
 Post Mortem | Gå igenom gammal rapport| 30 minuter
 Kundmöte |Möte med Johan| 30 minuter
+Handledarmöte|Möte med Tobias| 60 min
 --- | --- | ---
-Summa: | 4.5 | timmar
+Summa: | 5.5 | timmar
 
 #### Iteration 1
 Uppgift | Kommentar | Tid|
@@ -29,6 +30,7 @@ Summa: | 8.5 | timmar
 #### Iteration 2
 Uppgift | Kommentar | Tid|
 --- | --- | ---
+Handledarmöte|Möte med Tobias| 60 minuter
 --- | --- | ---
 Summa: | x | timmar
 
