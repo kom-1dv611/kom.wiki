@@ -30,9 +30,17 @@ Summa: | 8.5 | timmar
 #### Iteration 2
 Uppgift | Kommentar | Tid|
 --- | --- | ---
-Handledarmöte|Möte med Tobias| 60 minuter
 Dokumentation|Wiki edits|60 minuter
 HTML index page|Visning av alla rum|120 minuter
 --- | --- | ---
-Summa: | x | timmar
+Summa: | 3 | timmar
 
+Handledarmöte|Möte med Tobias| 60 minuter
+
+#### Iteration 3
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Handledarmöte|Möte med Tobias| 60 minuter
+Dokumentation|Wiki edits|60 minuter
+--- | --- | ---
+Summa: | 2 | timmar
