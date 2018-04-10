@@ -30,7 +30,7 @@ ID | Risknamn | Beskrivning | Sannolikhet (1-5) | Konsekvens (1-5)
 * **Strategi till åtgärd**: Bra tidsplanering. Möten varje vecka där vi planerar kommande iteration. Reflektera över tidigare iterationsplaner.
 * **Status**: Pågående.
 
-### Gruppkonflikt
+### 5 Gruppkonflikt
 * **Beskrivning**: Om vi inte kommer överens med varandra i gruppen.
 * **Strategi till åtgärd**: Prata med varandra och diskutera om vi har olika åsikter.
 * **Status**: Pågående.
