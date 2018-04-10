@@ -1,6 +1,6 @@
 # Kravspecifikation
 
-## Funktionella
+## Funktionella krav
 
 Krav | Beskrivning | Status | Prioritet | Beroende
 --- | --- | --- | --- | --- 
@@ -10,7 +10,7 @@ Krav | Beskrivning | Status | Prioritet | Beroende
 3 - Bokning | Boka med användarnamn | Påbörjad| Hög | - 
 
 
-## Icke funktionella
+## Kvalitétskrav
 
 Krav | Beskrivning | Status | Prioritet | Beroende
 --- | --- | --- | --- | --- 
