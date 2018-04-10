@@ -1,13 +1,13 @@
 ### Iteration 3
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid
---- | --- | --- | --- | --- 
-x | Handledarmöte | Slutförd | 1h | 0.5 h
-x | Kundmöte | Ej Påbörjad | 1h | 
-x | Koppla ihop server och klient | Ej påbörjad | 2h | 
-x | Ge feedback till referensgrupp | Slutförd | 3h | 2h
+Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+--- | --- | --- | --- | --- | ---
+x | Handledarmöte | Slutförd | 1h | 0.5 h | Alla
+x | Kundmöte | Ej Påbörjad | 1h |  | Alla
+x | Koppla ihop server och klient | Ej påbörjad | 2h | | Alla
+x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
 5 - Tester | Skriva testplan och tester | Ej påbörjad | 5h |
-3 - Implementation | Fortsätta med implementationen | Ej påbörjad | 5h |
+3 - Implementation | Fortsätta med implementationen | Ej påbörjad | 5h | |Lukas?
 
 **Skattad tid**: 16h
 <br>
