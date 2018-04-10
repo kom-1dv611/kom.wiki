@@ -3,13 +3,13 @@
 Påbörja implementation. En enkel demo för Ted. Fokus på användargränssnitt.
 Skicka vision och få godkänt av Ted.
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid
---- | --- | --- | --- | --- 
-x | Handledarmötet | Slutförd | 1h | 0.5h
-1 | Kontinuerligt arbete med dokumentation | Påbörjad | 5h | 4h
-4 | Påbörja implementation | Slutförd | 4h | 5h
-3 | Hantera bokning | Påbörjad | 5h | 5h
-1 | Testspecifikation | Påbörjad | 2h | 1h
+Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+--- | --- | --- | --- | --- | ---
+x | Handledarmötet | Slutförd | 1h | 0.5h |Sofia, Jonas, Alva
+1 | Kontinuerligt arbete med dokumentation | Påbörjad | 5h | 4h | Sofia, Jonas, Alva
+4 | Påbörja implementation | Slutförd | 4h | 5h | Lukas
+3 | Hantera bokning | Påbörjad | 5h | 5h | Sofia, Jonas, Alva
+1 | Testspecifikation | Påbörjad | 2h | 1h | Sofia, Jonas, Alva
 
 **Skattad tid**: 19h
 <br>
