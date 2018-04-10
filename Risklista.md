@@ -3,11 +3,11 @@
 ### Riskspecifikationer
 ID | Risknamn | Beskrivning | Sannolikhet (1-5) | Konsekvens (1-5) 
 --- | --- | --- | --- | --- 
-1 | Kund | Engagemang och möten | 4 | 5 
-2 | TimeEdit | Få bokningar etc. att fungera | 4 | 5 
-3 | TimeEditAPI | Få TimeEditAPI att fungera | 3 | 5 
-4 | Tidsplanering | Att vi inte planerar vår tid tillräckligt bra | 3 | 5 
-5 | Gruppkonflikt | Att vi inte kommer överens i gruppen | 1 | 3 
+[1](#1-kund) | Kund | Engagemang och möten | 4 | 5 
+[2](#2-timeedit) | TimeEdit | Få bokningar etc. att fungera | 4 | 5 
+[3](#3-timeeditapi) | TimeEditAPI | Få TimeEditAPI att fungera | 3 | 5 
+[4](#4-tidsplanering) | Tidsplanering | Att vi inte planerar vår tid tillräckligt bra | 3 | 5 
+[5](#5-gruppkonflikt) | Gruppkonflikt | Att vi inte kommer överens i gruppen | 1 | 3 
 
 
 ### 1 Kund
