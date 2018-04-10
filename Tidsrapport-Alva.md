@@ -39,3 +39,14 @@ Handledarmöte | Handledarmöte med Tobias | 0.5
 | | Summa | 6.5
 | | Tid sedan föregående iteration | 12
 | | Total tid i projektet | 18.5
+
+Iteration 3, Vecka 15
+
+Uppgift| Kommentar | Tid(h)
+--- | --- | --- 
+Handledarmöte | Handledarmöte med Tobias | 0.5
+x | Feedback till referensgrupp | 2
+... | ... | ... 
+| | Summa | 2.5
+| | Tid sedan föregående iteration | 18.5
+| | Total tid i projektet | 21
