@@ -2,15 +2,15 @@
 
 Denna vecka är det mycket fokus på projekt vision och att komma i kontakt med IT-avdelningen angående TimeEdit.
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid
---- | --- | --- | --- | --- 
-x | Handledarmötet | Slutförd | 1h | 1h
-x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h
-1 | Skriva Vision | Påbörjad | 2h | 1h
-1 | Påbörja Teknisk Dokumentation | Påbörjad | 2h | 1h 
-1 | Kravspecifikation | Påbörjad | 2h | 1h
-1 | Github Wiki | Slutförd | 1h | 1h
-x | Kundmöte | Slutförd | 1h | 1h
+Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+--- | --- | --- | --- | --- | ---
+x | Handledarmötet | Slutförd | 1h | 1h | Alla
+x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h | Alla
+1 | Skriva Vision | Påbörjad | 2h | 1h | Alla
+1 | Påbörja Teknisk Dokumentation | Påbörjad | 2h | 1h | Alla
+1 | Kravspecifikation | Påbörjad | 2h | 1h | Alla
+1 | Github Wiki | Slutförd | 1h | 1h | Alla
+x | Kundmöte | Slutförd | 1h | 1h | Alla
 
 
 **Skattad tid**: 10h
