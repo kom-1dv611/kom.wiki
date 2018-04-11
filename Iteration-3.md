@@ -9,7 +9,7 @@ Dokumentation | Förbättra dokumentation efter feedback | Påbörjad | 2h | 1h 
 x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
 5 - Tester | Skriva testplan och tester | Ej påbörjad | 5h | 1h |Alla
 2.1 - Användargränssnitt | Fortsätta med implementationen klient | Ej påbörjad | 3h | | Lukas
-3 - Bokning | Fortsätta med implementationen av bokning | Ej påbörjad | 3h | Sofia, Alva, Jonas
+3 - Bokning | Fortsätta med implementationen av bokning | Ej påbörjad | 3h | | Sofia, Alva, Jonas
 
 **Skattad tid**: 17h
 <br>
