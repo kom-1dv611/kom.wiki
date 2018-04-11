@@ -4,7 +4,7 @@ Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Slutförd | 1h | 0.5 h | Alla
 x | Kundmöte | Ej Påbörjad | 1h |  | Alla
-x | Koppla ihop server och klient | Ej påbörjad | 2h | | Alla
+x | Koppla ihop server och klient | Slutförd | 2h | 1h | Alla
 Dokumentation | Förbättra dokumentation efter feedback | Påbörjad | 2h | 1h | Alla
 x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
 5 - Tester | Skriva testplan och tester | Ej påbörjad | 5h |
