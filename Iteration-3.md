@@ -14,6 +14,6 @@ x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
 
 **Skattad tid**: 17h
 <br>
-**Verklig tid**: 6.5h
+**Verklig tid**: 10.5h
 
 **_Projektets totala tid: h_**
