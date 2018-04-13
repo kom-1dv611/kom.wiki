@@ -47,7 +47,8 @@
 |Koppla ihop server och klient|server och klient ska kopplas ihop|2|
 |testning|Skriva testplan och tester|1|
 |Kundmöte|möte med kunden|1|
+|Dokumentation|Förbättra dokumentation efter feedback|1|
 |…|…|…|
- | |Summa|6.5|
- | |Tid totalt i projektet|26|
+ | |Summa|7.5|
+ | |Tid totalt i projektet|27|
 
