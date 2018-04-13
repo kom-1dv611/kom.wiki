@@ -46,7 +46,11 @@ Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
 Handledarmöte | Handledarmöte med Tobias | 0.5
 x | Feedback till referensgrupp | 2
+Kundmöte | Kundmöte med Ted | 1
+GitHub | Git merge server & klient | 2
+Dokumentation | Uppdatera efter feedback | 1
+Bokning | Spara bokning i databas | 3
 ... | ... | ... 
-| | Summa | 2.5
+| | Summa | 9.5
 | | Tid sedan föregående iteration | 18.5
-| | Total tid i projektet | 21
+| | Total tid i projektet | 28
