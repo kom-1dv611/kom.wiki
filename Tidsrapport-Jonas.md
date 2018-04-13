@@ -10,8 +10,8 @@ Projektrapport | Läsa minst en projektrapport från föregående år | 0.5
 Gruppmöte | Fördela roller och gå igenom uppgifter för veckan | 1.5
 Kundmöte | Första kundmöte med Johan Leitet | 0.5
 ||  
-**Summa** || 4.5
-**Tid totalt i projektet** || 4.5 
+|| **Summa** | **4.5**
+|| **Tid totalt i projektet** | **4.5** 
 
 ***
 
@@ -25,8 +25,8 @@ IT-avdelningen| Tagit kontakt med och träffat IT-avdelning | 1.5
 Github wiki | Skrivit på wikin | 1
 Kundmöte | Möte med Ted | 1
 ||  
-**Summa** || 7.5
-**Tid totalt i projektet** || 12
+|| **Summa** | **7.5**
+|| **Tid totalt i projektet** | **12**
 
 ***
 
@@ -34,12 +34,12 @@ Kundmöte | Möte med Ted | 1
 
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
-3 - Bokning | Skapat web server, hämta ner schemat för en sal/grupprum. Satt upp databas | 5
+3 - Bokning | Skapat web server, hämta ner schemat för en sal/grupprum <br> Satt upp databas | 5
 Handledning | Handledarmöte med Tobias | 0.5
 Dokumentation | Skrivit och kollat igenom dokumentation, skickat vision till kund. | 1
-||  
-**Summa** || 6.5
-**Tid totalt i projektet** || 18.5
+||
+|| **Summa** | **6.5**
+|| **Tid totalt i projektet** | **18.5**
 
 ***
 
@@ -53,6 +53,6 @@ Referensgrupp | Ge feedback på referensgruppens dokumentation | 2
 Kundmöte | Möte med Ted | 1
 Dokumentation | Uppdaterat dokumentation utifrån feedback | 1
 3 - Bokning | Skrivit en skrapa som skrapar samtliga grupprum från lnu.se | 4
-||  
-**Summa** || 10.5
-**Tid totalt i projektet** || 29
+||
+|| **Summa** | **10.5**
+|| **Tid totalt i projektet** | **29**
