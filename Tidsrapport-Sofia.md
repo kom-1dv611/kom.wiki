@@ -45,10 +45,10 @@
 |Handledning|Med Tobias|0.5|
 |Ge feedback till refernsgrupp|Hantera bokning|2|
 |Koppla ihop server och klient|server och klient ska kopplas ihop|2|
-|testning|Skriva testplan och tester|1|
+|Implementation|Spara ner bokning i databas|3|
 |Kundmöte|möte med kunden|1|
 |Dokumentation|Förbättra dokumentation efter feedback|1|
 |…|…|…|
- | |Summa|7.5|
- | |Tid totalt i projektet|27|
+ | |Summa|9.5|
+ | |Tid totalt i projektet|29|
 
