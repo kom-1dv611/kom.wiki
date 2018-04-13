@@ -1,6 +1,6 @@
 ## Tidsrapport för Jonas Erixon
 
-**Iteration 0 (Vecka 12)**
+### Iteration 0 (Vecka 12)
 
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
@@ -15,7 +15,7 @@ Kundmöte | Första kundmöte med Johan Leitet | 0.5
 
 ***
 
-**Iteration 1 (Vecka 13)**
+### Iteration 1 (Vecka 13)
 
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
@@ -30,7 +30,7 @@ Kundmöte | Möte med Ted | 1
 
 ***
 
-**Iteration 2 (Vecka 14)**
+### Iteration 2 (Vecka 14)
 
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
@@ -40,3 +40,19 @@ Dokumentation | Skrivit och kollat igenom dokumentation, skickat vision till kun
 ||  
 **Summa** || 6.5
 **Tid totalt i projektet** || 18.5
+
+***
+
+### Iteration 3 (Vecka 15)
+
+Uppgift | Kommentar | Tid (h)
+  ---   |    ---    | ---
+Handledning | Handledarmöte med Tobias | 0.5
+Github | Merga server och klient branches | 2
+Referensgrupp | Ge feedback på referensgruppens dokumentation | 2
+Kundmöte | Möte med Ted | 1
+Dokumentation | Uppdaterat dokumentation utifrån feedback | 1
+3 - Bokning | Skrivit en skrapa som skrapar samtliga grupprum från lnu.se | 4
+||  
+**Summa** || 10.5
+**Tid totalt i projektet** || 29
