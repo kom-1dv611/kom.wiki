@@ -47,4 +47,4 @@ Feedback|Ge feedback till refernsgrupp|180 minuter
 Merge|Sätta igop klient/server|120 minuter
 Gränssnitt||300 minuter
 --- | --- | ---
-Summa: | 2 | timmar
+Summa: | 13 | timmar
