@@ -41,6 +41,10 @@ Handledarmöte|Möte med Tobias| 60 minuter
 Uppgift | Kommentar | Tid|
 --- | --- | ---
 Handledarmöte|Möte med Tobias| 60 minuter
+Kundmöte|Möte med Ted| 60 minuter
 Dokumentation|Wiki edits|60 minuter
+Feedback|Ge feedback till refernsgrupp|180 minuter
+Merge|Sätta igop klient/server|120 minuter
+Gränssnitt||300 minuter
 --- | --- | ---
 Summa: | 2 | timmar
