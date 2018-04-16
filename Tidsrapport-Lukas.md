@@ -46,3 +46,12 @@ Merge|Sätta igop klient/server|120 minuter
 Gränssnitt||300 minuter
 --- | --- | ---
 Summa: | 13 | timmar
+
+#### Iteration 4
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Handledarmöte|Möte med Tobias| 60 minuter
+Dokumentation|Wiki edits|60 minuter
+Skicka input till server|användarnamn + tid| 120 minuter
+--- | --- | ---
+Summa: | 4 | timmar
