@@ -3,6 +3,7 @@
 Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Ej påbörjad | 1h | - | Alla
+x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Ej påbörjad | 1h | - | Alla
 x | Presentation Inception | Ej påbörjad | 1h | - | Alla
 3.3 | Se om grupprum är bokat eller ej | Ej påbörjad | 4h | - | Alva, Sofia, Jonas
@@ -17,7 +18,7 @@ x | Teknisk dokumentation| Ej påbörjad | 2h | - | Alla
 5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| Ej påbörjad | 3h | - | Alla
 
 
-**Skattad tid**: 33h
+**Skattad tid**: 34h
 <br>
 **Verklig tid**: h
 
