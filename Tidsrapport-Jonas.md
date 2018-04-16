@@ -36,10 +36,10 @@ Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
 3 - Bokning | Skapat web server, hämta ner schemat för en sal/grupprum <br> Satt upp databas | 5
 Handledning | Handledarmöte med Tobias | 0.5
-Dokumentation | Skrivit och kollat igenom dokumentation, skickat vision till kund. | 1
+Dokumentation | Skrivit och kollat igenom dokumentation, skickat vision till kund. | 2
 ||
-|| **Summa** | **6.5**
-|| **Tid totalt i projektet** | **18.5**
+|| **Summa** | **7.5**
+|| **Tid totalt i projektet** | **19.5**
 
 ***
 
@@ -55,4 +55,4 @@ Dokumentation | Uppdaterat dokumentation utifrån feedback | 1
 3 - Bokning | Skrivit en skrapa som skrapar samtliga grupprum från lnu.se | 4
 ||
 || **Summa** | **10.5**
-|| **Tid totalt i projektet** | **29**
+|| **Tid totalt i projektet** | **30**
