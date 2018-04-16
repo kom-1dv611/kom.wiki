@@ -11,11 +11,7 @@ x | Handledarmötet | Slutförd | 1h | 0.5h |Sofia, Jonas, Alva
 3 | Hantera bokning | Påbörjad | 5h | 5h | Sofia, Jonas, Alva
 1 | Testspecifikation | Påbörjad | 2h | 1h | Sofia, Jonas, Alva
 
-**Skattad tid**: 19h
-<br>
-**Verklig tid**: 15.5h
-
-**_Projektets totala tid: 22.5h_**
+**Skattad tid**: 17h
 
 
 **Samlad tidsrapport**
