@@ -12,6 +12,7 @@ x | Presentation Inception | Ej påbörjad | 1h | - | Alla
 2 | Spara användarnamn | Ej påbörjad | 4h | - | Lukas
 3.1 | Kunna spara valfri tid | Ej påbörjad | 3h | - | Alva, Sofia, Jonas
 3.6 | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
+3.1 | Validera bokning| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
 4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Påbörjad | 3h | 1h | Alla
 x | Teknisk dokumentation| Ej påbörjad | 2h | - | Alla
