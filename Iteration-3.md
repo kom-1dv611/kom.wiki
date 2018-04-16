@@ -1,6 +1,6 @@
 ### Iteration 3
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Slutförd | 1h | 0.5 h | Alla
 x | Kundmöte | Slutförd | 1h | 1h | Alla
@@ -13,11 +13,8 @@ x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
 3 - Bokning | Spara bokning i databas från webbsida | Påbörjad| 3h | 3h | Sofia, Alva
 
 **Skattad tid**: 20h
-<br>
-**Verklig tid**: 18.5h
 
-**_Projektets totala tid: 39h_**
-
+**Samlad tidsrapport*
 
 Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 --- | --- | --- | --- | --- | --- 
