@@ -1,6 +1,6 @@
 ### Iteration 4
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Ej påbörjad | 1h | - | Alla
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
@@ -19,10 +19,9 @@ x | Teknisk dokumentation| Ej påbörjad | 2h | - | Alla
 
 
 **Skattad tid**: 34h
-<br>
-**Verklig tid**: h
 
-**_Projektets totala tid: 39h_**
+
+**Samlad tidsrapport**
 
 Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 --- | --- | --- | --- | --- | --- 
