@@ -16,4 +16,4 @@ Jonas | 7.5
 Sofia | 7.5
 Lukas | 8.5
 Alva | 7.5
-**Totalt** | 22.5
+**Totalt** | 23.5
