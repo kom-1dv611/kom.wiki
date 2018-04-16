@@ -12,9 +12,14 @@ x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h | Alla
 1 | Github Wiki | Slutförd | 1h | 1h | Alla
 x | Kundmöte | Slutförd | 1h | 1h | Alla
 
-
 **Skattad tid**: 10h
 <br>
 **Verklig tid**: 7.5h
 
-**_Projektets totala tid: 12h_**
+**Samlad tidsrapport**
+
+Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+--- | --- | --- | --- | --- | --- 
+0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
+1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
+Total tid | 12 | 12 | 12 | 13 | 49
