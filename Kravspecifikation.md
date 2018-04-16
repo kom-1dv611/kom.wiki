@@ -7,6 +7,7 @@ Krav | Beskrivning | Status | Prioritet | Beroende
 1 - Dokumentation| Skriva all dokumentation| Påbörjad | Hög | -
 2.1 - Användargränssnitt | Så få knapptryck som möjligt. | Påbörjad | Hög | -
 2.2 - Användargränssnitt | Indikera tillgänglighet av rum | Ej påbörjad | Hög| -
+2.3 - Användargränssnitt | Kunna filtrera grupprum | Ej påbörjad | Medium | -
 3.1 - Bokning | Boka med användarnamn | Påbörjad| Hög | - 
 3.3 - Bokning | Kunna se om ett grupprum är tillgängligt eller ej | Ej Påbörjad| Hög | -
 3.4 - Bokning | Kunna se information om grupprummet (ex. antal personer, projektor) | Påbörjad| Hög | -
