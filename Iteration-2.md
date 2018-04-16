@@ -16,3 +16,13 @@ x | Handledarmötet | Slutförd | 1h | 0.5h |Sofia, Jonas, Alva
 **Verklig tid**: 15.5h
 
 **_Projektets totala tid: 22.5h_**
+
+
+**Samlad tidsrapport**
+
+Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+--- | --- | --- | --- | --- | --- 
+0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
+1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
+2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
+Total tid | 18.5 | 19.5 | 19.5 | 16 | 73.5
