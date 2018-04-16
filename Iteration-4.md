@@ -9,7 +9,7 @@ x | Presentation Inception | Ej påbörjad | 1h | - | Alla
 3.3 | Se om grupprum är bokat eller ej | Ej påbörjad | 4h | - | Alva, Sofia, Jonas
 4 | Lägg till logga och ikoner på klienten| Ej påbörjad | 2h | - | Lukas
 4 | Ändra bakgrundsfärg | Ej påbörjad | 2h | - | Lukas
-2 | Spara användarnamn | Ej påbörjad | 4h | - | Lukas
+2 | Skicka input till server| Slutförd| 4h | 2h | Lukas
 3.6 | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
 3.1 | Validera bokning| Påbörjad | 2h | 1h | Alva, Sofia
 3.1 | Lägga in felmeddelande vid bokning| ej Påbörjad | 2h | - | Alva, Sofia
