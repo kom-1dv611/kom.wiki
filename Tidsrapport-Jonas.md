@@ -52,7 +52,22 @@ Github | Merga server och klient branches | 2
 Referensgrupp | Ge feedback på referensgruppens dokumentation | 2
 Kundmöte | Möte med Ted | 1
 Dokumentation | Uppdaterat dokumentation utifrån feedback | 1
-3 - Bokning | Skrivit en skrapa som skrapar samtliga grupprum från lnu.se | 4
+3.7 - Bokning | Skrivit en skrapa som skrapar samtliga grupprum från lnu.se | 4
 ||
 || **Summa** | **10.5**
 || **Tid totalt i projektet** | **30**
+
+
+***
+
+### Iteration 4 (Vecka 16)
+
+Uppgift | Kommentar | Tid (h)
+  ---   |    ---    | ---
+Gruppmöte | Planering med gruppen | 1
+Dokumentation | Uppdaterat och ändrat dokumentationen | 1
+3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte | 4.5
+Handledarmöte | Handledarmöte med Tobias | 0.5
+||
+|| **Summa** | **-**
+|| **Tid totalt i projektet** | **-**
