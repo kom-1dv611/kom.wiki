@@ -17,3 +17,12 @@ x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
 **Verklig tid**: 18.5h
 
 **_Projektets totala tid: 39h_**
+
+
+Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+--- | --- | --- | --- | --- | --- 
+0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
+1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
+2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
+3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
+Total tid | 28 | 29 | 30 | 29 | 116
