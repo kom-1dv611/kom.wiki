@@ -2,7 +2,7 @@
 
 Denna vecka är det mycket fokus på projekt vision och att komma i kontakt med IT-avdelningen angående TimeEdit.
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+Krav | Uppgift | Status | Skattad tid per person| Verklig tid per person| Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmötet | Slutförd | 1h | 1h | Alla
 x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h | Alla
