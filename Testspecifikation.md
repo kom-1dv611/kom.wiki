@@ -13,14 +13,21 @@ Jonas är testansvarig och kommer därmed se till att testspecifikationen uppdat
 
 Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pusha" buggar till vårt GitHub repo. 
 
-**Test suits**
-* Test suit Hantering av grupprum
-  * Söka grupprum
-  * Se schema för grupprum / tillgänglighet
-  * Kunna boka
-  * Kunna avboka
-  * Nedräkning
+**Test suits manuella tester**
 
-* Test suit Klocka
-  * Rätt tid
+ID| Beskrivning| 
+--- | --- | 
+1 - Tillgänglighet av rum | Kunna se om grupprum är bokade eller ej | 
+2 - Filtrera grupprum | Visa grupprum beroende på plats | 
+3 - Boka med användarnamn| Kunna boka grupprum med sitt lnu-användarnamn | 
+4 - information om grupprum | Se information om grupprum ex. utrustning och antal platser | 
+5 - Avbryta bokning | Kunna avbryta en bokning i förtid | 
+
+**Test suits användartester**
+
+ID| Beskrivning| 
+--- | --- | 
+6 - designen | Designen ska vara stilren och minimalistisk, lätt att använda | 
+
+
 
