@@ -7,10 +7,12 @@
 ## Ramverk
 * Express
 * Bootstrap
+* SASS
 
 ## API:er
-* Socket.io
 * TimeEdit API
+Vi kommer använda TimeEdit API till att få ner schemat för varje grupprum. Samt få information om rummen.
+
 
 ## Databas
 * MongoDB (mLab)
