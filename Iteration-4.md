@@ -12,6 +12,7 @@ x | Presentation Inception | Ej påbörjad | 1h | - | Alla
 2 | Spara användarnamn | Ej påbörjad | 4h | - | Lukas
 3.6 | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
 3.1 | Validera bokning| Påbörjad | 2h | 1h | Alva, Sofia
+3.1 | Lägga in felmeddelande vid bokning| ej Påbörjad | 2h | - | Alva, Sofia
 4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Påbörjad | 3h | 1h | Alla
 5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| Ej påbörjad | 3h | - | Alla
