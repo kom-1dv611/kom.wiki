@@ -35,8 +35,6 @@ HTML index page|Visning av alla rum|120 minuter
 --- | --- | ---
 Summa: | 3 | timmar
 
-Handledarmöte|Möte med Tobias| 60 minuter
-
 #### Iteration 3
 Uppgift | Kommentar | Tid|
 --- | --- | ---
