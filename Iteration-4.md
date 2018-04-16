@@ -5,16 +5,16 @@ Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
 x | Handledarmöte | Ej påbörjad | 1h | - | Alla
 x | Förbereda presentation | Ej påbörjad | 1h | - | Alla
 x | Presentation Inception | Ej påbörjad | 1h | - | Alla
-x | Se om grupprum är bokat eller ej | Ej påbörjad | 4h | - | Alva, Sofia, Jonas
-x | Lägg till logga och ikoner på klienten| Ej påbörjad | 2h | - | Lukas
-x | Ändra bakgrundsfärg | Ej påbörjad | 2h | - | Lukas
-x | Spara användarnamn | Ej påbörjad | 4h | - | Lukas
-x | Kunna spara valfri tid | Ej påbörjad | 3h | - | Alva, Sofia, Jonas
-x | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
-x | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
+3.3 | Se om grupprum är bokat eller ej | Ej påbörjad | 4h | - | Alva, Sofia, Jonas
+4 | Lägg till logga och ikoner på klienten| Ej påbörjad | 2h | - | Lukas
+4 | Ändra bakgrundsfärg | Ej påbörjad | 2h | - | Lukas
+2 | Spara användarnamn | Ej påbörjad | 4h | - | Lukas
+3.1 | Kunna spara valfri tid | Ej påbörjad | 3h | - | Alva, Sofia, Jonas
+3.6 | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
+4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Ej påbörjad | 3h | - | Alla
 x | Teknisk dokumentation| Ej påbörjad | 2h | - | Alla
-x | Tester och testplan| Ej påbörjad | 3h | - | Alla
+5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| Ej påbörjad | 3h | - | Alla
 
 
 **Skattad tid**: 33h
