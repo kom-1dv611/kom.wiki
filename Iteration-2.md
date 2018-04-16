@@ -3,7 +3,7 @@
 Påbörja implementation. En enkel demo för Ted. Fokus på användargränssnitt.
 Skicka vision och få godkänt av Ted.
 
-Krav | Uppgift | Status | Skattad tid | Verklig tid | Ansvar
+Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers.| Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmötet | Slutförd | 1h | 0.5h |Sofia, Jonas, Alva
 1 | Kontinuerligt arbete med dokumentation | Påbörjad | 5h | 4h | Sofia, Jonas, Alva
