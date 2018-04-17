@@ -1,6 +1,6 @@
 ### Tidsrapport för Alva Fandrey
 
-Iteration 0, Vecka 12
+**Iteration 0, Vecka 12**
 
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
@@ -14,7 +14,7 @@ Kundmöte | Första kundmötet med Johan | 0.5
 | | Tid sedan föregående iteration | 0
 | | Total tid i projektet | 4.5
 
-Iteration 1, Vecka 13
+**Iteration 1, Vecka 13**
 
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
@@ -27,7 +27,7 @@ TimeEdit | Kontakta IT-avdelningen | 1.5
 | | Tid sedan föregående iteration | 4.5
 | | Total tid i projektet | 12
 
-Iteration 2, Vecka 14
+**Iteration 2, Vecka 14**
 
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
@@ -40,7 +40,7 @@ Handledarmöte | Handledarmöte med Tobias | 0.5
 | | Tid sedan föregående iteration | 12
 | | Total tid i projektet | 18.5
 
-Iteration 3, Vecka 15
+**Iteration 3, Vecka 15**
 
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
@@ -54,3 +54,17 @@ Bokning | Spara bokning i databas | 3
 | | Summa | 9.5
 | | Tid sedan föregående iteration | 18.5
 | | Total tid i projektet | 28
+
+**Iteration 4, Vecka 16**
+
+Uppgift| Kommentar | Tid(h)
+--- | --- | --- 
+Gruppmöte | Planera veckan | 1
+Dokumentation | Uppdatera dokumentationen | 1
+Bokning | Validera bokning | 1.5
+Bokning | Se om specifikt grupprum är bokat eller ej | 3
+Handledarmöte | Handledarmöte med Tobias | -
+... | ... | ... 
+| | Summa | 6.5
+| | Tid sedan föregående iteration | 28
+| | Total tid i projektet | 34.5
