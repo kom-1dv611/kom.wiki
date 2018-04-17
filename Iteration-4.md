@@ -17,6 +17,7 @@ x | Presentation Inception | Ej påbörjad | 1h | - | Alla
 4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Påbörjad | 3h | 1h | Alla
 5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| Ej påbörjad | 3h | - | Alla
+4 | Hitta en ny text font | Ej påbörjad | 0.5h | - | Lukas
 
 
 **Skattad tid**: 34h
