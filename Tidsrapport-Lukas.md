@@ -50,8 +50,12 @@ Summa: | 13 | timmar
 #### Iteration 4
 Uppgift | Kommentar | Tid|
 --- | --- | ---
-Handledarmöte|Möte med Tobias| 60 minuter
+Gruppmöte|Möte med gruppen|60 minuter
+Handledarmöte|Möte med Tobias| 30 minuter
+Förbereda presentation|30 minuter
 Dokumentation|Wiki edits|60 minuter
 Skicka input till server|användarnamn + tid| 120 minuter
+CSS Gränssnitt|Logo+url+tweaks+färg bakgrund|90 minuter|
+Presentation Inception||60 minuter
 --- | --- | ---
-Summa: | 4 | timmar
+Summa: | 7.5 | timmar
