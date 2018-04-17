@@ -62,9 +62,10 @@ Uppgift| Kommentar | Tid(h)
 Gruppmöte | Planera veckan | 1
 Dokumentation | Uppdatera dokumentationen | 1
 Bokning | Validera bokning | 1.5
-Bokning | Se om specifikt grupprum är bokat eller ej | 3
-Handledarmöte | Handledarmöte med Tobias | -
+Bokning | Se om specifikt grupprum är bokat eller ej | 5
+Presentation | Förbereda presentation | 1.5
+Handledarmöte | Handledarmöte med Tobias | 0.5
 ... | ... | ... 
-| | Summa | 6.5
+| | Summa | 10.5
 | | Tid sedan föregående iteration | 28
 | | Total tid i projektet | 34.5
