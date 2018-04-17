@@ -4,7 +4,7 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Slutförd | 1h | 0.5 | Alla
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
-x | Förbereda presentation | Slutförd | 1h | 1h | Alla
+x | Förbereda presentation | Slutförd | 1h | 1.5h | Alla
 x | Presentation Inception | Ej påbörjad | 1h | - | Alla
 3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 5.5h | Jonas
 3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 5h | Alva, Sofia
