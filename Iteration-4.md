@@ -2,7 +2,7 @@
 
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
-x | Handledarmöte | Ej påbörjad | 1h | 0.5 | Alla
+x | Handledarmöte | Slutförd | 1h | 0.5 | Alla
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Slutförd | 1h | 1h | Alla
 x | Presentation Inception | Ej påbörjad | 1h | - | Alla
