@@ -6,8 +6,9 @@ x | Handledarmöte | Ej påbörjad | 1h | 0.5 | Alla
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Slutförd | 1h | 1h | Alla
 x | Presentation Inception | Ej påbörjad | 1h | - | Alla
-3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 4.5h | Jonas
-3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 3h | Alva, Sofia
+3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 5.5h | Jonas
+3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 5h | Alva, Sofia
+3.3 | Se vilken tid som grupprummet blir ledigt | Slutförd| 0.5h | 0.5h | Jonas
 4 | Lägg till logga och ikoner på klienten| Ej påbörjad | 2h | - | Lukas
 4 | Ändra bakgrundsfärg | Ej påbörjad | 2h | - | Lukas
 2 | Skicka input till server| Slutförd| 4h | 2h | Lukas
