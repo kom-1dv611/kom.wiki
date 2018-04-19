@@ -22,7 +22,7 @@
 
 
 ## Testning 
-[Testspecifiktation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)  
+[Testspecifikation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)  
 [Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport)  
 
 ## Applikation
