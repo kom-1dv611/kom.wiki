@@ -1,4 +1,5 @@
-# 1dv611
+# 1dv611 - Mjukvaruutvecklingsprojekt i grupp
+[**Kurshemsida**](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/)
 
 ### Dokumentation  
 [Home](https://github.com/kom-1dv611/kom/wiki)  
