@@ -1,21 +1,19 @@
 # 1dv611
 
 ### Dokumentation
-[Projektplan](https://docs.google.com/document/d/1fkGXRzNww9igaMRDkm4Y8CstHeo_Y_-sOSpKsLsSU4A/edit)
+[Projektplan](https://docs.google.com/document/d/1fkGXRzNww9igaMRDkm4Y8CstHeo_Y_-sOSpKsLsSU4A/edit)  
+[Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing)  
+[Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)  
+[Risklista](https://github.com/kom-1dv611/kom/wiki/Risklista)  
 
-[Risklista](https://github.com/sofiabjorkesjo/kom/wiki/Risklista)
+[Teknisk Dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)  
+[Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur)  
 
-[Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing)
+[Testspecifiktation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)  
+[Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport)  
 
-[Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)
-
-[Teknisk Dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)
-
-[Testspecifiktation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)
-
-[Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport)
 
 ### Iterationer & Tidsrapporter
-[Iteration & Tidsrapport](https://github.com/sofiabjorkesjo/kom/wiki/Iteration-&-Tidsrapport)
+[Iteration & Tidsrapport](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport)  
+[Iteration & Tidsrapport (Personlig)](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport-(Personlig))  
 
-[Iteration & Tidsrapport (Personlig)](https://github.com/sofiabjorkesjo/kom/wiki/Iteration-&-Tidsrapport-(Personlig))
