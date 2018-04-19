@@ -65,8 +65,8 @@
 |Presentation|Presentation Inception|1|
 |Dokumentation|Uppdatera dokummentation|1|
 |Testning|Tester och testplan|0.5|
-|Bokning|Information om utrustning till alla grupprum|1|
+|Planering|Planering inför iteration 5|1.5|
 |…|…|…|
- | |Summa|16.5|
- | |Tid totalt i projektet|45.5|
+ | |Summa|17|
+ | |Tid totalt i projektet|46|
 
