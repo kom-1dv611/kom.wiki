@@ -18,11 +18,12 @@ x | Presentation Inception | Slutförd | 1h | 1h | Alla
 4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Påbörjad | 3h | 1h | Alla
 5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| påbörjad | 3h | 0.5h | Sofia, Jonas
-5 | Information om utrustning till alla grupprum | ej påbörjad | 3h | - | Sofia, Jonas
+3.4 | Information om utrustning till alla grupprum | ej påbörjad | 3h | - | Sofia, Jonas
 4 | Hitta en ny text font | Slutförd | 0.5h | 0.5h | Lukas
+x | Göra diagram över arkitekturen | Påbörjad | 0.5h | 0.5h | Jonas
 
 
-**Skattad tid**: 37h
+**Skattad tid**: 37.5h
 
 
 **Samlad tidsrapport**
