@@ -71,6 +71,7 @@ Dokumentation | Uppdaterat och ändrat dokumentationen | 1
 Handledarmöte | Handledarmöte med Tobias | 0.5
 Planering | Planering inför iteration 5 | 1.5
 Dokumentation | Göra diagram över arkitekturen | 0.5
+Dokumentation | Formatera om sidebaren i Github wikin | 0.5
 ||
-|| **Summa** | **-**
+|| **Summa** | **12**
 || **Tid totalt i projektet** | **-**
