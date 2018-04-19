@@ -64,7 +64,8 @@
 |Presentation|Förbereda presentation|1.5|
 |Presentation|Presentation Inception|1|
 |Dokumentation|Uppdatera dokummentation|1|
+|Testning|Tester och testplan|0.5|
 |…|…|…|
- | |Summa|11.5|
- | |Tid totalt i projektet|44|
+ | |Summa|12|
+ | |Tid totalt i projektet|44.5|
 
