@@ -22,7 +22,7 @@ x | Dokumentation| Påbörjad | 3h | 1h | Alla
 5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| påbörjad | 3h | 0.5h | Sofia, Jonas
 Planering | Planering inför iteration 5 | Slutförd | 3h | 1.5h | Sofia, Jonas
 4 | Hitta en ny text font | Slutförd | 0.5h | 0.5h | Lukas
-x | Göra diagram över arkitekturen | Påbörjad | 0.5h | 0.5h | Jonas
+x | Göra diagram över arkitekturen | Påbörjad | 0.5h | 1h | Jonas
 
 
 **Skattad tid**: 37.5h
@@ -37,4 +37,4 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17 | - | - | -
-Total tid | 46.5 | 46 | 47 | - | -
+Total tid | 46.5 | 46 | 47.5 | - | -
