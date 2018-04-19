@@ -1,0 +1,22 @@
+**Dokumentation**  
+[Projektplan](https://docs.google.com/document/d/1fkGXRzNww9igaMRDkm4Y8CstHeo_Y_-sOSpKsLsSU4A/edit)  
+[Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing)  
+[Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)  
+[Risklista](https://github.com/kom-1dv611/kom/wiki/Risklista)  
+
+***
+
+**Iterationer & Tidsrapporter**
+* Iterationer  
+  * [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1)  
+  * [Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2)  
+  * [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3)  
+  * [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4)  
+  * [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5)  
+
+***
+
+**Testning**  
+[Testspecifiktation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)  
+[Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport)  
+
