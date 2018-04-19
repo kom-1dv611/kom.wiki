@@ -59,14 +59,14 @@ Bokning | Spara bokning i databas | 3
 
 Uppgift| Kommentar | Tid(h)
 --- | --- | --- 
-Gruppmöte | Planera veckan | 1
-Dokumentation | Uppdatera dokumentationen | 1
-Bokning | Validera bokning | 1.5
-Bokning | Se om specifikt grupprum är bokat eller ej | 5
-Presentation | Förbereda presentation | 1.5
 Handledarmöte | Handledarmöte med Tobias | 0.5
-Presentation | Presentation Inception | 1
+Gruppmöte | Planera veckan | 1
+Presentation | Förbereda & Presentera| 2.5
+Bokning | Se om alla grupprum är bokade eller ej | 4
+Bokning | Se om specifikt grupprum är bokat eller ej | 5
+Bokning | Validera bokning och felmeddelanden | 4.5
+Dokumentation | Uppdatera dokumentation | 1
 ... | ... | ... 
-| | Summa | 11.5
+| | Summa | 18.5
 | | Tid sedan föregående iteration | 28
-| | Total tid i projektet | 35.5
+| | Total tid i projektet | 46.5
