@@ -74,5 +74,5 @@ Dokumentation | Göra diagram över arkitekturen | 0.5
 Dokumentation | Formatera om sidebaren i Github wikin | 0.5
 Presentation inception | Lyssna på alla grupper och även opponering | 1
 ||
-|| **Summa** | **15**
-|| **Tid totalt i projektet** | **45**
+|| **Summa** | **16**
+|| **Tid totalt i projektet** | **46**
