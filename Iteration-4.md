@@ -37,4 +37,4 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17 | - | - | -
-Total tid | 46.5 | 46 | 46 | - | -
+Total tid | 46.5 | 46 | 47 | - | -
