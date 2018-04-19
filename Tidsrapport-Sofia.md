@@ -66,6 +66,6 @@
 |Dokumentation|Uppdatera dokummentation|1|
 |Testning|Tester och testplan|0.5|
 |…|…|…|
- | |Summa|12|
- | |Tid totalt i projektet|44.5|
+ | |Summa|14.5|
+ | |Tid totalt i projektet|43.5|
 
