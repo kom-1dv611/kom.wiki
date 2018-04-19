@@ -17,11 +17,12 @@ x | Presentation Inception | Slutförd | 1h | 1h | Alla
 3.1 | Lägga in felmeddelande vid bokning| Påbörjad | 2h | 0.5h | Alva, Sofia
 4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Påbörjad | 3h | 1h | Alla
-5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| påbörjad | 0.5h | - | Sofia, Jonas
+5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| påbörjad | 3h | 0.5h | Sofia, Jonas
+5 | Information om utrustning till alla grupprum | ej påbörjad | 3h | - | Sofia, Jonas
 4 | Hitta en ny text font | Slutförd | 0.5h | 0.5h | Lukas
 
 
-**Skattad tid**: 34h
+**Skattad tid**: 37h
 
 
 **Samlad tidsrapport**
