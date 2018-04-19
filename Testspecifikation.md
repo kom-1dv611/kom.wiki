@@ -18,6 +18,10 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 ID| Beskrivning| 
 --- | --- | 
 1 - Tillgänglighet av rum | Kunna se om grupprum är bokade eller ej | 
+1.1 - Tillgänglighet ska uppdateras vid bokning | När ett rum blir bokat ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 
+1.2 - Tillgänglighet ska uppdateras vid ledigt rum | När ett rum blir ledigt ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 
+1.3 - Tillgänglighet ska uppdateras vid ledigt rum på översikt | När ett rum blir ledigt ska texten "In use" uppdateras till "available" | 
+1.4 - Tillgänglighet ska uppdateras vid upptaget rum på översikt | När ett rum blir upptaget ska texten "available" uppdateras till "In use" | 
 2 - Filtrera grupprum | Visa grupprum beroende på plats | 
 3 - Boka med användarnamn| Kunna boka grupprum med sitt lnu-användarnamn | 
 4 - information om grupprum | Se information om grupprum ex. utrustning och antal platser | 
