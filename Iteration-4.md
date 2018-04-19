@@ -13,7 +13,7 @@ x | Presentation Inception | Slutförd | 1h | 1h | Alla
 4 | Ändra bakgrundsfärg | Slutförd | 2h | 1h | Lukas
 2 | Skicka input till server| Slutförd| 4h | 4h | Lukas
 3.6 | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
-3.1 | Validera bokning| Påbörjad | 2h | 1.5h | Alva, Sofia
+3.1 | Validera bokning| Påbörjad | 2h | 4h | Alva, Sofia
 3.1 | Lägga in felmeddelande vid bokning| Påbörjad | 2h | 0.5h | Alva, Sofia
 4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
 x | Dokumentation| Påbörjad | 3h | 1h | Alla
