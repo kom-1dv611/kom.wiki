@@ -12,5 +12,5 @@ Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av t
 
 
 ### Buggar
-* TimeEdit APIet ger olika många Invalid Search som felmeddelande vid sökning av grupprum varje gång som det körs.
+* TimeEdit APIet ger olika antal grupprum varje gång som det körs (spelar dock inte så stor roll då vi sparar alla rum i databasen för tillfället).
 
