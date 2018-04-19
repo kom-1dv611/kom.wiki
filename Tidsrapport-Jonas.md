@@ -66,12 +66,13 @@ Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
 Gruppmöte | Planering med gruppen | 1
 Dokumentation | Uppdaterat och ändrat dokumentationen | 1
-3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte | 6.5
+3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte | 8.5
 3.3 - Bokning | Se vilken tid som grupprummet blir ledigt | 0.5
 Handledarmöte | Handledarmöte med Tobias | 0.5
 Planering | Planering inför iteration 5 | 1.5
 Dokumentation | Göra diagram över arkitekturen | 0.5
 Dokumentation | Formatera om sidebaren i Github wikin | 0.5
+Presentation inception | Lyssna på alla grupper och även opponering | 1
 ||
-|| **Summa** | **12**
-|| **Tid totalt i projektet** | **-**
+|| **Summa** | **15**
+|| **Tid totalt i projektet** | **45**
