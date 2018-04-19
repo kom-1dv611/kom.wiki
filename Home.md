@@ -10,11 +10,8 @@
 
 ### Iterationer & Tidsrapporter
 
-
-* **Iterationer**
-  * [Iteration & Tidsrapport](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport)   
-* **Personliga tidsrapporter**
-  * [Iteration & Tidsrapport (Personlig)](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport-(Personlig))  
+[Iteration & Tidsrapport](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport)   
+[Iteration & Tidsrapport (Personlig)](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport-(Personlig))  
 
 ### Testning 
 [Testspecifikation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)  
