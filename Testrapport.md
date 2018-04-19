@@ -1,4 +1,4 @@
 # Testrapport
 
 ### Buggar
-* Det blir olika antal rum vid översiktsvyn för rummen. (ex. ibland 46st ibland 48) 
+* TimeEdit APIet ger olika många Invalid Search som felmeddelande vid sökning av grupprum varje gång som det körs.
