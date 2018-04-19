@@ -67,6 +67,6 @@
 |Testning|Tester och testplan|0.5|
 |Bokning|Information om utrustning till alla grupprum|1|
 |…|…|…|
- | |Summa|14.5|
- | |Tid totalt i projektet|43.5|
+ | |Summa|16.5|
+ | |Tid totalt i projektet|45.5|
 
