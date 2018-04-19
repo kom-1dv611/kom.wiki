@@ -65,7 +65,8 @@ Bokning | Validera bokning | 1.5
 Bokning | Se om specifikt grupprum är bokat eller ej | 5
 Presentation | Förbereda presentation | 1.5
 Handledarmöte | Handledarmöte med Tobias | 0.5
+Presentation | Presentation Inception | 1
 ... | ... | ... 
-| | Summa | 10.5
+| | Summa | 11.5
 | | Tid sedan föregående iteration | 28
-| | Total tid i projektet | 34.5
+| | Total tid i projektet | 35.5
