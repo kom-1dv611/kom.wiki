@@ -66,7 +66,7 @@ Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
 Gruppmöte | Planering med gruppen | 1
 Dokumentation | Uppdaterat och ändrat dokumentationen | 1
-3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte | 4.5
+3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte | 6.5
 Handledarmöte | Handledarmöte med Tobias | 0.5
 ||
 || **Summa** | **-**
