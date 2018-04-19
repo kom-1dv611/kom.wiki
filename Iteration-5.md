@@ -1,0 +1,1 @@
+Ta bort bokning som har varit i databasen
