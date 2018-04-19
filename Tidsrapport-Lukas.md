@@ -57,5 +57,6 @@ Dokumentation|Wiki edits|60 minuter
 Skicka input till server|användarnamn + tid| 240 minuter
 CSS Gränssnitt|Logo+url+tweaks+färg bakgrund|90 minuter|
 Presentation Inception||60 minuter
+Font ändring||30 minuter
 --- | --- | ---
-Summa: | 9.5 | timmar
+Summa: | 10 | timmar
