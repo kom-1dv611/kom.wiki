@@ -6,7 +6,7 @@ x | Handledarmöte | Slutförd | 1h | 0.5 | Alla
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Slutförd | 1h | 1.5h | Alla
 x | Presentation Inception | Slutförd | 1h | 1h | Alla
-3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 5.5h | Jonas
+3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 6.5h | Jonas
 3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 5h | Alva, Sofia
 3.3 | Se vilken tid som grupprummet blir ledigt | Slutförd| 0.5h | 0.5h | Jonas
 4 | Lägg till logga och ikoner på klienten| Slutförd | 2h | 0.5h | Lukas
