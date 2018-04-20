@@ -9,7 +9,7 @@ x | Presentation Inception | Slutförd | 1h | 1h | Alla
 3.3 | Se om alla grupprum är bokade eller ej (Hantering med databas) | Påbörjad | 4h | 9.5h | Jonas
 3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 4h | Alva
 3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 5h | Alva
-3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 6h | Sofia
+3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 6.5h | Sofia
 3.3 | Se vilken tid som grupprummet blir ledigt | Slutförd| 0.5h | 0.5h | Jonas
 4 | Lägg till logga och ikoner på klienten| Slutförd | 2h | 0.5h | Lukas
 4 | Ändra bakgrundsfärg | Slutförd | 2h | 1h | Lukas
