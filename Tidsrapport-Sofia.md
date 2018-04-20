@@ -60,13 +60,13 @@
 |Handledning|Med Tobias|0.5|
 |Gruppmöte|Planera veckan|1|
 |Bokning|validera bokning|4|
-|Bokning|Se om specifikt grupprum är bokat eller ej|6|
+|Bokning|Se om specifikt grupprum är bokat eller ej|6.5|
 |Presentation|Förbereda presentation|1.5|
 |Presentation|Presentation Inception|1|
 |Dokumentation|Uppdatera dokummentation|1|
 |Testning|Tester och testplan|0.5|
 |Planering|Planering inför iteration 5|1.5|
 |…|…|…|
- | |Summa|17|
- | |Tid totalt i projektet|46|
+ | |Summa|17.5|
+ | |Tid totalt i projektet|46.5|
 
