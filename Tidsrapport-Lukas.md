@@ -58,5 +58,6 @@ Skicka input till server|användarnamn + tid| 240 minuter
 CSS Gränssnitt|Logo+url+tweaks+färg bakgrund|90 minuter|
 Presentation Inception||60 minuter
 Font ändring||30 minuter
+Error Hantering|Bas för error messages| 180 minuter
 --- | --- | ---
-Summa: | 11 | timmar
+Summa: | 14 | timmar
