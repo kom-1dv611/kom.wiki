@@ -52,7 +52,7 @@ Uppgift | Kommentar | Tid|
 --- | --- | ---
 Gruppmöte|Möte med gruppen|120 minuter
 Handledarmöte|Möte med Tobias| 30 minuter
-Förbereda presentation|30 minuter
+Förbereda presentation|90 minuter
 Dokumentation|Wiki edits|60 minuter
 Skicka input till server|användarnamn + tid| 240 minuter
 CSS Gränssnitt|Logo+url+tweaks+färg bakgrund|90 minuter|
@@ -60,4 +60,4 @@ Presentation Inception||60 minuter
 Font ändring||30 minuter
 Error Hantering|Bas för error messages| 180 minuter
 --- | --- | ---
-Summa: | 14 | timmar
+Summa: | 15 | timmar
