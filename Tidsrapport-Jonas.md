@@ -75,4 +75,4 @@ Dokumentation | Formatera om sidebaren + Home i Github wikin | 1
 Presentation inception | Lyssna på alla grupper och även opponering | 1
 ||
 || **Summa** | **19.5**
-|| **Tid totalt i projektet** | **48.5**
+|| **Tid totalt i projektet** | **49.5**
