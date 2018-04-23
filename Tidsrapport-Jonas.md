@@ -76,3 +76,15 @@ Presentation inception | Lyssna på alla grupper och även opponering | 1
 ||
 || **Summa** | **19.5**
 || **Tid totalt i projektet** | **49.5**
+
+***
+
+### Iteration 5 (Vecka 17)
+
+Uppgift | Kommentar | Tid (h)
+  ---   |    ---    | ---
+Gruppmöte | Planering med gruppen | 1
+3.4 Bokning| Skrapa ner information om grupprummet | -
+||
+|| **Summa** | **-**
+|| **Tid totalt i projektet** | **49.5**
