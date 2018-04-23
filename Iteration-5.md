@@ -24,11 +24,11 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 x | Handledarmöte | Ej påbörjad | 1h | - | Alla
 x | Gruppmöte, planera veckan | Ej påbörjad | 1h | - | Alla
 x | Kundmöte | Ej påbörjad| 1h | - | Alla
-x | Skrapa ner information om grupprummet | Ej påbörjad| 10h | - | Sofia, Alva
-x | Extra server| Ej påbörjad| 7h | - | Jonas, Lukas
+3.4 | Skrapa ner information om grupprummet | Ej påbörjad| 10h | - | Sofia, Alva
+3.6 | Extra server| Ej påbörjad| 7h | - | Jonas, Lukas
 x | React?| Ej påbörjad| 10h | - |  Lukas
 x | Låsa sidan | Ej påbörjad| 3h | - | Alla
-x | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
+2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Göra om till app?| Ej påbörjad| 3h | - | Alla
 
 **Skattad tid**: 39h
