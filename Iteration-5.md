@@ -22,6 +22,7 @@ Skicka ut en hook vid förändringar av schemat för att hålla klienten uppdate
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Ej påbörjad | 1h | - | Alla
+x | Dokumentation | påbörjad | 3h | - | Alla
 x | Gruppmöte, planera veckan | Ej påbörjad | 1h | - | Alla
 x | Kundmöte | Ej påbörjad| 1h | - | Alla
 3.4 | Skrapa ner information om grupprummet | Ej påbörjad| 10h | - | Sofia, Alva
@@ -31,7 +32,7 @@ x | Låsa sidan | Ej påbörjad| 3h | - | Alla
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Göra om till app?| Ej påbörjad| 3h | - | Alla
 
-**Skattad tid**: 39h
+**Skattad tid**: 42h
 
 
 **Samlad tidsrapport**
