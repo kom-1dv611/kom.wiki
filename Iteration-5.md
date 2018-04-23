@@ -17,4 +17,27 @@ Skicka ut en hook vid förändringar av schemat för att hålla klienten uppdate
 5. Klicka på 'Lokal' länken 
 6. Skrapa den informationen
 
+### Iteration 5
 
+Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
+--- | --- | --- | --- | --- | ---
+x | Handledarmöte | Ej påbörjad | 1h | - | Alla
+x | Gruppmöte, planera veckan | Ej påbörjad | 1h | - | Alla
+x | Kundmöte | Ej påbörjad| 1h | - | Alla
+
+
+
+
+**Skattad tid**: 37.5h
+
+
+**Samlad tidsrapport**
+
+Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+--- | --- | --- | --- | --- | --- 
+0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
+1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
+2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
+3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
+4 | 18.5 | 17 | 17.5 | 15 | -
+Total tid | 46.5 | 47.5 | 48.5 | 44 | -
