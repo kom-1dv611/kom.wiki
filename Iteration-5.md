@@ -31,6 +31,7 @@ x | React?| Ej påbörjad| 10h | - |  Lukas
 x | Låsa sidan | Ej påbörjad| 3h | - | Alla
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Göra om till app?| Ej påbörjad| 3h | - | Alla
+3.3 | Fixade en bugg för ett room objects property | Slutförd | 0.5h | 0.5h | Jonas
 
 **Skattad tid**: 42h
 
