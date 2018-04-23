@@ -6,7 +6,7 @@ x | Handledarmöte | Slutförd | 1h | 0.5 | Alla
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Slutförd | 1h | 1.5h | Alla
 x | Presentation Inception | Slutförd | 1h | 1h | Alla
-3.3 | Se om alla grupprum är bokade eller ej (Hantering med databas) | Påbörjad | 4h | 10.5h | Jonas
+3.3 | Se om alla grupprum är bokade eller ej (Hantering med databas) | Påbörjad | 4h | 11.5h | Jonas
 3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 4h | Alva
 3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 5h | Alva
 3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 6.5h | Sofia
@@ -36,5 +36,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
-4 | 18.5 | 17.5 | 18.5 | 15 | 69.5
-Total tid | 46.5 | 46.5 | 48.5 | 44 | 185.5
+4 | 18.5 | 17.5 | 18.5 | 19.5 | 69.5
+Total tid | 46.5 | 46.5 | 49.5 | 44 | 186.5
