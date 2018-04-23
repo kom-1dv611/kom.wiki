@@ -24,11 +24,14 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 x | Handledarmöte | Ej påbörjad | 1h | - | Alla
 x | Gruppmöte, planera veckan | Ej påbörjad | 1h | - | Alla
 x | Kundmöte | Ej påbörjad| 1h | - | Alla
+x | Skrapa ner information om grupprummet | Ej påbörjad| 10h | - | Sofia, Alva
+x | Extra server| Ej påbörjad| 7h | - | Jonas, Lukas
+x | React?| Ej påbörjad| 10h | - |  Lukas
+x | Låsa sidan | Ej påbörjad| 3h | - | Alla
+x | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
+x | Göra om till app?| Ej påbörjad| 3h | - | Alla
 
-
-
-
-**Skattad tid**: 37.5h
+**Skattad tid**: 39h
 
 
 **Samlad tidsrapport**
@@ -40,4 +43,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17.5 | 18.5 | 15 | 69.5
+5 | - | - | - | - | -
 Total tid | 46.5 | 46.5 | 48.5 | 44 | 185.5
