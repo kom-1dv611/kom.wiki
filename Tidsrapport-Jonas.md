@@ -86,6 +86,7 @@ Uppgift | Kommentar | Tid (h)
 Gruppmöte | Planering med gruppen | 1
 Handledning| Handledning med Tobias| 0.5
 3.4 Bokning| Skrapa ner information om grupprummet | 6.5
+Bugfixes | Bugfixes | 1.5
 ||
 || **Summa** | **-**
 || **Tid totalt i projektet** | **49.5**
