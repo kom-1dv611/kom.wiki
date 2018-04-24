@@ -22,7 +22,7 @@ Vi kommer använda TimeEditAPI för att skrapa ner schemat för varje grupprum f
 
 
 ## Databas
-* MongoDB (mLab)
+* MongoDB (mLab)<br>
 Vi kommer använda oss av MongoDB för att spara ner timeEdit schemat som vi skrapar ner med hjälp av TimeEditAPI, information om grupprum och bokningar som bokas genom applikationen. 
 
 Vår collection för ett grupprum innehåller information om rummet bland annat rummets namn, i vilken stad grupprummet är och i vilken byggnad.
