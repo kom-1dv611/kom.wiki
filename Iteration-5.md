@@ -27,7 +27,7 @@ x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Kundmöte | Ej påbörjad| 1h | - | Alla
 3.4 | Skrapa ner information om grupprummet | Ej påbörjad| 10h | 11h | Sofia, Alva
 3.6 | Extra server| Påbörjad| 7h | 6.5h | Jonas
-x | Byta till React | Påbörjad| 10h | 9h |  Lukas
+x | Byta till React | Påbörjad| 10h | 11h |  Lukas
 x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
