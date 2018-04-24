@@ -29,7 +29,7 @@ x | Kundmöte | Ej påbörjad| 1h | - | Alla
 3.6 | Extra server| Påbörjad| 7h | 6.5h | Jonas
 x | Byta till React | Påbörjad| 10h | 9h |  Lukas
 x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
-x | Research låsa sidan | Påbörjad| 3h | 1h | Alva, Sofia
+x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
 3.3 | Bugfixes | Slutförd | 0.5h | 1.5h | Jonas
