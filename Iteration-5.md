@@ -33,9 +33,9 @@ x | Research låsa sidan | Påbörjad| 3h | 1h | Alva, Sofia
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
 3.3 | Bugfixes | Slutförd | 0.5h | 1.5h | Jonas
-x | Testning| Påbörjad | 0.5h | 0.5h | Alva, Sofia
+x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
 
-**Skattad tid**: 42h
+**Skattad tid**: 42.5h
 
 
 **Samlad tidsrapport**
