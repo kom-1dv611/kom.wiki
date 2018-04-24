@@ -1,3 +1,7 @@
+
+Hur får man igång en utvecklingsmiljö?
+Hur lär man sig ev. nya tekniker på bästa sätt
+
 ## Kodspråk
 * JavaScript 
 * Node.js
@@ -32,6 +36,14 @@ Vi kommer utföra manuella tester under projektets gång. När ny funktionalitet
 Vi kommer utföra användartester för att vi vill testa användarvänligheten och för att få feedback på om vi uppnår målet med en "enkel och stilren design".
 
 ## Arkitektur
-* Layered n-tier 
+* Layered n-tier (se diagram)
 
 ## Moduler
+
+## Utvecklingsmiljö
+Utvecklingsmiljön som vi använder oss av Visual Studio Code.
+
+## Servrar
+I projektet har vi en applikationsserver, och vi kommer implementera en server som ska hålla applikationen uppdaterad.
+
+
