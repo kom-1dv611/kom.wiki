@@ -28,6 +28,7 @@ x | Kundmöte | Ej påbörjad| 1h | - | Alla
 3.4 | Skrapa ner information om grupprummet | Ej påbörjad| 10h | 7h | Sofia, Alva
 3.6 | Extra server| Ej påbörjad| 7h | 2.5h | Jonas
 x | Byta till React | Påbörjad| 10h | 9h |  Lukas
+x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 1h | Alva, Sofia
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
