@@ -3,24 +3,33 @@ Hur får man igång en utvecklingsmiljö?
 Hur lär man sig ev. nya tekniker på bästa sätt
 
 ## Kodspråk
+För att utveckla applikationen på så bra sätt som möjligt så har vi valt att använda följande kodspråk:
 * JavaScript 
 * Node.js
 * HTML5
 * CSS3
 
 ## Ramverk
+För att förenkla arbetet med applikationen och utveckla den så bra som möjligt så har vi valt att anväda följande ramverk:
 * Express
 * Bootstrap
 * SASS
 * React
 
 ## API:er
-* TimeEdit API
-Vi kommer använda TimeEdit API till att få ner schemat för varje grupprum. Samt få information om rummen.
+* TimeEdit API <br>
+Vi kommer använda TimeEditAPI för att skrapa ner schemat för varje grupprum för de bokningar som finns sparade i TimeEdit. 
 
 
 ## Databas
 * MongoDB (mLab)
+Vi kommer använda oss av MongoDB för att spara ner timeEdit schemat som vi skrapar ner med hjälp av TimeEditAPI, information om grupprum och bokningar som bokas genom applikationen. 
+
+Vår collection för ett grupprum innehåller information om rummet bland annat rummets namn, i vilken stad grupprummet är och i vilken byggnad.
+
+Vår collection för en bokning innehhåller rummets namn, lnu-användarnamn för den person som bokar rummet, vilken tid bokningen startar och hur länge rummet ska vara bokat.
+
+Vår collection för schemat kommer innehålla en kombination av bokningarna som vi skrapar ner från timeEdit med timeEditAPI:et och de bokningar som finns i vår collection för bokningar.
 
 ## Driftsättning
 
