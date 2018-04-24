@@ -70,3 +70,18 @@
  | |Summa|17.5|
  | |Tid totalt i projektet|46.5|
 
+**Iteration 5**
+
+|Uppgift|kommentar|Tid|
+|-------|------|----------:|
+|Handledning|Med Tobias|0.5|
+|Gruppmöte|Planera veckan|1|
+|Dokumentation|Uppdatera dokumentation|1|
+|Testning|Utföra manuella tester|1|
+|Testning|Research låsa sidan|0.5|
+|Information om rummen|Skrapa ner information om gruprummen|11|
+
+|…|…|…|
+ | |Summa|15|
+ | |Tid totalt i projektet|-|
+
