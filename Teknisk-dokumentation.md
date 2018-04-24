@@ -12,6 +12,7 @@ Hur lär man sig ev. nya tekniker på bästa sätt
 * Express
 * Bootstrap
 * SASS
+* React
 
 ## API:er
 * TimeEdit API
