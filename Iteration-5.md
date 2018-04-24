@@ -32,7 +32,7 @@ x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 1h | Alva, Sofia
 2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
-3.3 | Fixa buggar| Slutförd | 0.5h | 1.5h | Jonas
+3.3 | Bugfixes | Slutförd | 0.5h | 1.5h | Jonas
 
 **Skattad tid**: 42h
 
