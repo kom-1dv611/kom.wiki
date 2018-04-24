@@ -84,7 +84,8 @@ Presentation inception | Lyssna på alla grupper och även opponering | 1
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
 Gruppmöte | Planering med gruppen | 1
-3.4 Bokning| Skrapa ner information om grupprummet | -
+Handledning| Handledning med Tobias| 0.5
+3.4 Bokning| Skrapa ner information om grupprummet | 6.5
 ||
 || **Summa** | **-**
 || **Tid totalt i projektet** | **49.5**
