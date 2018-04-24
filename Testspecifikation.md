@@ -4,7 +4,7 @@
 Syftet med testningen är att säkerställa kvalitén på applikationen och att den fungerar utefter de krav vi fått från kunden. Vi prioriterar funktionella krav framför kvalitetskrav.
 
 ### Strategi
-Vi kommer utföra manuella tester under projektets gång. När ny funktionalitet läggs till kommer den testas manuellt innan den anses färdigställd.
+Vi kommer utföra manuella tester under projektets gång. När ny funktionalitet läggs till kommer den testas manuellt innan den anses färdigställd. Vi kommer testa applikationen i master branchen efter varje gång då vi har gjort en merge med backend eller ln222pd-dev för att testa så allt fungerar som det ska.
 
 Vi kommer utföra användartester för att vi vill testa användarvänligheten och för att få feedback på om vi uppnår målet med en "enkel och stilren design".
 
