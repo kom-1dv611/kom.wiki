@@ -3,7 +3,7 @@
 Sammanfattning:
 - Ta bort en förbrukad bokning från databasen.
 - Gör en timeedit skrapa för grupprum som skrapar information om grupprum
-- En route på servern som ansvarar för att hålla bokningsinformationen om grupprummen uppdaterad. Förbrukade bokningar tas bort. Om det uppkommer ny bokningsinformation så skickas det till klienten (med t.ex. Web Sockets). Klienten gör ett anrop till denna route exempelvis varje X minut. 
+- En route på servern som ansvarar för att hålla bokningsinformationen om grupprummen uppdaterad. Förbrukade bokningar tas bort. Om det uppkommer ny bokningsinformation så skickas det till klienten (med t.ex. Web Sockets). Klienten gör ett anrop till denna route exempelvis varje X minut. (Ska finnas en variant för översikt av rum och en för ett specifikt rum, så det blir flera websocket rum)
 
 **Steg för att skrapa information om grupprum:**
 
