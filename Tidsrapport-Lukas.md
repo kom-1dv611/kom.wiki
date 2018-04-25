@@ -61,3 +61,14 @@ Font ändring||30 minuter
 Error Hantering|Bas för error messages| 180 minuter
 --- | --- | ---
 Summa: | 15 | timmar
+
+#### Iteration 4
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Gruppmöte|Möte med gruppen|120 minuter
+Handledarmöte|Möte med Tobias| 30 minuter
+Dokumentation|Wiki edits|60 minuter
+Error Hantering|bugfix| 30 minuter
+React|Konvertera klientsidan till React| 17 timmmar
+--- | --- | ---
+Summa: | 21 | timmar
