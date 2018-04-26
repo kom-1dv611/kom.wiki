@@ -22,5 +22,5 @@ Krav | Beskrivning | Status | Prioritet | Beroende
 Krav | Beskrivning | Status | Prioritet | Beroende
 --- | --- | --- | --- | --- 
 4 - Design | Stilrent och minimalistisk design| Påbörjad | Hög | -
-5 - Tester | Tester för alla use cases | Ej påbörjad | Låg | - 
+5 - Tester | Tester för alla use cases | Påbörjad | Låg | - 
 
