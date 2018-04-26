@@ -78,10 +78,10 @@ Krav | Uppgift | Tid(h)
 Gruppmöte | Planera veckan | 1
 Handledarmöte | Med Tobias | 0.5
 Dokumentation | Uppdatera aktuella dokument | 1
-3.4 | Skrapa ner information om grupprummet | 11
+3.4 | Skrapa ner information om grupprummet | 17.5
 Testning | Testa och skriva rapporter | 1
 Research | Låsa sidan på iPad | 0.5
 ... | ... | ... 
-| | Summa | 15
+| | Summa | 21.5
 | | Tid sedan föregående iteration | 46.5
-| | Total tid i projektet | -
+| | Total tid i projektet | 68
