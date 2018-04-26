@@ -15,6 +15,7 @@ Krav | Beskrivning | Status | Prioritet | Beroende
 3.5 - Bokning | Kunna avbryta en bokning i förtid | Ej Påbörjad| Hög | 3.1
 3.6 - Bokning | Hålla bokningsinformation uppdaterad | Påbörjad| Hög | 3.3
 3.7 - Bokning | Se översikt över alla grupprum på LNU | Påbörjad| Hög | -
+3.7 - Bokning | Se dagens schema för ett specifikt rum | Ej Påbörjad | Hög | -
 
 ## Kvalitétskrav
 
