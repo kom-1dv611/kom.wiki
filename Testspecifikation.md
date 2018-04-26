@@ -26,6 +26,7 @@ ID| Beskrivning|
 3 - Boka med användarnamn| Kunna boka grupprum med sitt lnu-användarnamn | 
 4 - information om grupprum | Se information om grupprum ex. utrustning och antal platser | 
 5 - Avbryta bokning | Kunna avbryta en bokning i förtid | 
+6 - Schema för grupprum | Kunna se dagens schema för ett specifikt grupprum | 
 
 **Test suits användartester**
 
