@@ -70,18 +70,20 @@
  | |Summa|17.5|
  | |Tid totalt i projektet|46.5|
 
-**Iteration 5**
+**Iteration 4**
 
 |Uppgift|kommentar|Tid|
 |-------|------|----------:|
 |Handledning|Med Tobias|0.5|
 |Gruppmöte|Planera veckan|1|
-|Dokumentation|Uppdatera dokumentation|1|
-|Testning|Utföra manuella tester|1|
-|Testning|Research låsa sidan|0.5|
-|Information om rummen|Skrapa ner information om gruprummen|11|
-
+|Dokumentation|Uppdatera dokumentationen|2|
+|Information om grupprum|Skrapa ner information om grupprum|11|
+|Research|Research om låsa sida|0.5|
+|Testning|Manuella tester|1.5|
+|Avbryta bokning|Kunna avbryta bokning i förtid|3|
+|Schema|Se schema för dagen|2.5|
 |…|…|…|
- | |Summa|15|
- | |Tid totalt i projektet|-|
+ | |Summa|22|
+ | |Tid totalt i projektet|68.5|
+
 
