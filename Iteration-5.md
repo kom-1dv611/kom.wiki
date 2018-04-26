@@ -8,7 +8,8 @@ x | Handledarmöte | Slutförd | 1h | 0.5h | Alla
 x | Dokumentation | påbörjad | 3h | 1h | Alva, Sofia
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Kundmöte | Ej påbörjad| 1h | - | Alla
-3.4 | Skrapa ner information om grupprummet | Ej påbörjad| 10h | 11h | Sofia, Alva
+3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 11h | Sofia, Alva
+3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 6.5h | Alva
 3.6 | Hålla bokningsinformation uppdaterat | Påbörjad | 7h | 11h | Jonas
 x | Refaktorering | Påbörjad | 2h | 2h | Jonas
 x | Byta till React | Påbörjad| 10h | 17h |  Lukas
