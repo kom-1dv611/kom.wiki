@@ -1,5 +1,3 @@
-## Anteckningar inför iteration 5
-
 ### Iteration 5
 
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
