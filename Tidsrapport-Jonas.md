@@ -90,5 +90,5 @@ Handledning| Handledning med Tobias| 0.5
 3 | Refaktorering | 5
 Bugfixes | Bugfixes | 3
 ||
-|| **Summa** | **-**
+|| **Summa** | **22.5**
 || **Tid totalt i projektet** | 51.5 + **summa**
