@@ -66,16 +66,16 @@ Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
 Gruppmöte | Planering med gruppen | 1
 Dokumentation | Uppdaterat och ändrat dokumentationen | 1
-3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte (hantering av databas + refaktorering) | 11.5
-3.3 - Bokning | Se vilken tid som grupprummet blir ledigt | 0.5
+3.3 - Bokning | Kunna se om alla grupprum är bokade eller inte (hantering av databas + refaktorering) | 12.5
+3.3 - Bokning | Se vilken tid som grupprummet blir ledigt | 1.5
 Handledarmöte | Handledarmöte med Tobias | 0.5
 Planering | Planering inför iteration 5 | 1.5
 Dokumentation | Göra diagram över arkitekturen | 1
 Dokumentation | Formatera om sidebaren + Home i Github wikin | 1
 Presentation inception | Lyssna på alla grupper och även opponering | 1
 ||
-|| **Summa** | **19.5**
-|| **Tid totalt i projektet** | **49.5**
+|| **Summa** | **21.5**
+|| **Tid totalt i projektet** | **51.5**
 
 ***
 
@@ -84,9 +84,11 @@ Presentation inception | Lyssna på alla grupper och även opponering | 1
 Uppgift | Kommentar | Tid (h)
   ---   |    ---    | ---
 Gruppmöte | Planering med gruppen | 1
+Dokumentation | Dokumentation | 1
 Handledning| Handledning med Tobias| 0.5
-3.4 Bokning| Skrapa ner information om grupprummet | 6.5
-Bugfixes | Bugfixes | 1.5
+3.4 Bokning| Skrapa ner information om grupprummet | 11
+3 | Refaktorering | 3
+Bugfixes | Bugfixes | 3
 ||
-|| **Summa** | **-**
-|| **Tid totalt i projektet** | **49.5**
+|| **Summa** | **19.5**
+|| **Tid totalt i projektet** | **51.5**
