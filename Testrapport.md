@@ -21,5 +21,5 @@ Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av t
 
 
 ### Buggar
-* TimeEdit APIet ger olika antal grupprum varje gång som det körs (spelar dock inte så stor roll då vi sparar alla rum i databasen för tillfället).
+* redirectar inte alltid till bokat när rummet blir bokat. Måste uppdatera sidan själv.
 
