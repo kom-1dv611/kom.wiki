@@ -33,10 +33,11 @@ x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
 3.3 | Bugfixes | Slutförd | 0.5h | 1.5h | Jonas
 x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
-3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| - |  Sofia
-3.5 | Se schema för dagen| Påbörjad | 3h| - |  Sofia
+3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| 2.5 |  Sofia
+3.5 | Se schema för dagen| Påbörjad | 3h| 2h |  Sofia
+x | Testning| Påbörjad | 1h| 0.5 |  Sofia
 
-**Skattad tid**: 49.5h
+**Skattad tid**: 50.5h
 
 
 **Samlad tidsrapport**
