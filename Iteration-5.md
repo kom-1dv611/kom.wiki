@@ -5,23 +5,23 @@
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 x | Handledarmöte | Slutförd | 1h | 0.5h | Alla
-x | Dokumentation | påbörjad | 3h | 1h | Alva, Sofia
+x | Dokumentation | påbörjad | 3h | 2h | Alva, Sofia
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
-x | Kundmöte | Ej påbörjad| 1h | - | Alla
+x | Kundmöte | Inställd | 1h | - | Alla
 3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 11h | Sofia, Alva
 3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 6.5h | Alva
 3.6 | Hålla bokningsinformation uppdaterat | Påbörjad | 7h | 11h | Jonas
-x | Refaktorering | Påbörjad | 2h | 2h | Jonas
+x | Refaktorering | Påbörjad | 2h | 3h | Jonas
 x | Byta till React | Påbörjad| 10h | 17h |  Lukas
 x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
-2.4 | Anpassa och testa på Ipad | Ej påbörjad|3h | - | Alla
+2.4 | Anpassa och testa på Ipad | Ej påbörjad |3h | - | Alla
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
-3.3 | Bugfixes | Slutförd | 0.5h | 2h | Jonas
+3.3 | Bugfixes | Slutförd | 0.5h | 3h | Jonas
 x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
 3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| 2.5 |  Sofia
 3.5 | Se schema för dagen| Påbörjad | 3h| 2h |  Sofia
-x | Testning| Påbörjad | 1h| 0.5 |  Sofia
+x | Testning| Påbörjad | 1h | 0.5 |  Sofia
 
 **Skattad tid**: 52h
 
