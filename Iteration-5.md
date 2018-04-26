@@ -8,7 +8,7 @@ x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Kundmöte | Inställd | 1h | - | Alla
 3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 17.5h | Sofia, Alva
 3.6 | Hålla bokningsinformation uppdaterat | Påbörjad | 7h | 12h | Jonas
-x | Refaktorering | Påbörjad | 2h | 7h | Jonas
+x | Refaktorering | Påbörjad | 2h | 8h | Jonas
 x | Byta till React | Påbörjad| 10h | 17h |  Lukas
 x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
@@ -32,5 +32,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
-5 | 21.5 | 22 | 24.5 | - | -
-Total tid | 68 | 68.5 | 76 | 44 | 186.5
+5 | 21.5 | 22 | 25.5 | - | -
+Total tid | 68 | 68.5 | 77 | 44 | 186.5
