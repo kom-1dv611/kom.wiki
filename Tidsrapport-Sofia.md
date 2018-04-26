@@ -70,7 +70,7 @@
  | |Summa|17.5|
  | |Tid totalt i projektet|46.5|
 
-**Iteration 4**
+**Iteration 5**
 
 |Uppgift|kommentar|Tid|
 |-------|------|----------:|
