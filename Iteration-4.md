@@ -25,7 +25,7 @@ Planering | Planering inför iteration 5 | Slutförd | 3h | 1.5h | Sofia, Jonas
 x | Göra diagram över arkitekturen | Påbörjad | 0.5h | 1h | Jonas
 
 
-**Skattad tid**: 37.5h
+**Skattad tid**: 45.5h
 
 
 **Samlad tidsrapport**
