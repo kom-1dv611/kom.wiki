@@ -47,7 +47,7 @@ Vi kommer utföra användartester för att vi vill testa användarvänligheten o
 Utvecklingsmiljön som vi använder oss av Visual Studio Code.
 
 ## Servrar
-I projektet har vi en applikationsserver, och vi kommer implementera en server som ska hålla applikationen uppdaterad.
+I projektet har vi en Web API Server som ansvarar över bokningar, scheman etc. för grupprum som klienten kommunicerar med.
 
 ## Starta applikationen
 1. Klona ner repot.
