@@ -91,4 +91,4 @@ Handledning| Handledning med Tobias| 0.5
 Bugfixes | Bugfixes | 3
 ||
 || **Summa** | **19.5**
-|| **Tid totalt i projektet** | **51.5**
+|| **Tid totalt i projektet** | 51.5 + **summa**
