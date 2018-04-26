@@ -86,9 +86,9 @@ Uppgift | Kommentar | Tid (h)
 Gruppmöte | Planering med gruppen | 1
 Dokumentation | Dokumentation | 1
 Handledning| Handledning med Tobias| 0.5
-3.4 Bokning| Skrapa ner information om grupprummet | 11
-3 | Refaktorering | 3
+3.4 Bokning| Skrapa ner information om grupprummet | 12
+3 | Refaktorering | 5
 Bugfixes | Bugfixes | 3
 ||
-|| **Summa** | **19.5**
+|| **Summa** | **-**
 || **Tid totalt i projektet** | 51.5 + **summa**
