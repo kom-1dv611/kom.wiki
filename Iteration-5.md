@@ -9,8 +9,8 @@ x | Dokumentation | påbörjad | 3h | 2h | Alva, Sofia, Jonas
 x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
 x | Kundmöte | Inställd | 1h | - | Alla
 3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 17.5h | Sofia, Alva
-3.6 | Hålla bokningsinformation uppdaterat | Påbörjad | 7h | 11h | Jonas
-x | Refaktorering | Påbörjad | 2h | 3h | Jonas
+3.6 | Hålla bokningsinformation uppdaterat | Påbörjad | 7h | 12h | Jonas
+x | Refaktorering | Påbörjad | 2h | 5h | Jonas
 x | Byta till React | Påbörjad| 10h | 17h |  Lukas
 x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
