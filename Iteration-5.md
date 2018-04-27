@@ -14,11 +14,12 @@ x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
 x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
 2.4 | Anpassa och testa på Ipad | Ej påbörjad |3h | - | Alla
 x | Konvertera till app | Ej påbörjad| 3h | - | Alla
-3.3 | Bugfixes | Slutförd | 0.5h | 3h | Jonas
+3.3 | Bugfixes | Slutförd | 0.5h | 5h | Jonas
 x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
 3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| 3h |  Sofia
 3.5 | Se schema för dagen| Påbörjad | 3h| 2.5h |  Sofia
 x | Testning| Påbörjad | 1h | 0.5 |  Sofia
+x | Github release på den senaste "stabila" versionen | 1 | 1 | Jonas
 
 **Skattad tid**: 52h
 
@@ -32,5 +33,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
-5 | 21.5 | 22 | 27.5 | - | -
-Total tid | 68 | 68.5 | 81 | 44 | 186.5
+5 | 21.5 | 22 | 30.5 | - | -
+Total tid | 68 | 68.5 | 84 | 44 | 186.5
