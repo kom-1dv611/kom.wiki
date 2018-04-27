@@ -89,7 +89,7 @@ Handledning| Handledning med Tobias| 0.5
 3.4 Bokning| Skrapa ner information om grupprummet | 13
 3 | Refaktorering | 10
 Bugfixes | Bugfixes | 5
-x | Github release på den senaste "stabila" versionen | Slutförd | 1 | 1 | Jonas
+x | Github release på den senaste "stabila" versionen  | 1 
 ||
 || **Summa** | **31.5**
 || **Tid totalt i projektet** | **85**
