@@ -92,4 +92,4 @@ Bugfixes | Bugfixes | 5
 x | Github release på den senaste "stabila" versionen  | 1 
 ||
 || **Summa** | **31.5**
-|| **Tid totalt i projektet** | **85**
+|| **Tid totalt i projektet** | **83**
