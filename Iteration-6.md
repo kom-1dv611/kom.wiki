@@ -5,3 +5,4 @@
 - Merga och testa allt 
 - Hålla bokningsinfo uppdaterad - Jonas.
 - Ev. automatiska tester - Jonas
+- Uppdatera dokumentation efter feedback från Tobias.
