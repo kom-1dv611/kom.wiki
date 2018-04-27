@@ -87,8 +87,9 @@ Gruppmöte | Planering med gruppen | 1
 Dokumentation | Dokumentation | 1
 Handledning| Handledning med Tobias| 0.5
 3.4 Bokning| Skrapa ner information om grupprummet | 13
-3 | Refaktorering | 9
-Bugfixes | Bugfixes | 3
+3 | Refaktorering | 10
+Bugfixes | Bugfixes | 5
+x | Github release på den senaste "stabila" versionen | Slutförd | 1 | 1 | Jonas
 ||
-|| **Summa** | **27.5**
-|| **Tid totalt i projektet** | **81**
+|| **Summa** | **31.5**
+|| **Tid totalt i projektet** | **85**
