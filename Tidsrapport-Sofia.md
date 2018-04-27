@@ -82,8 +82,9 @@
 |Testning|Manuella tester|1.5|
 |Avbryta bokning|Kunna avbryta bokning i förtid|3|
 |Schema|Se schema för dagen|2.5|
+|Bugg|Bugg vid bokning|1|
 |…|…|…|
  | |Summa|22|
- | |Tid totalt i projektet|68.5|
+ | |Tid totalt i projektet|69.5|
 
 
