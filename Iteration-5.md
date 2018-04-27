@@ -19,7 +19,7 @@ x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
 3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| 3h |  Sofia
 3.5 | Se schema för dagen| Påbörjad | 3h| 2.5h |  Sofia
 x | Testning| Påbörjad | 1h | 0.5 |  Sofia
-x | Github release på den senaste "stabila" versionen | 1 | 1 | Jonas
+x | Github release på den senaste "stabila" versionen | Slutförd | 1 | 1 | Jonas
 
 **Skattad tid**: 52h
 
