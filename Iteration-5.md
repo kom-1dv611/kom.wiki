@@ -19,9 +19,10 @@ x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
 3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| 3h |  Sofia
 3.5 | Se schema för dagen| Påbörjad | 3h| 2.5h |  Sofia
 x | Testning| Påbörjad | 1h | 0.5 |  Sofia
+x | Bugg bokning| Slutförd | 1h | 1h |  Sofia
 x | Github release på den senaste "stabila" versionen | Slutförd | 1 | 1 | Jonas
 
-**Skattad tid**: 52h
+**Skattad tid**: 53h
 
 
 **Samlad tidsrapport**
@@ -33,5 +34,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
-5 | 21.5 | 22 | 31.5 | - | -
-Total tid | 68 | 68.5 | 83 | 44 | 186.5
+5 | 21.5 | 23 | 31.5 | - | -
+Total tid | 68 | 69.5 | 83 | 44 | 186.5
