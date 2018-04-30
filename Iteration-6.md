@@ -1,10 +1,4 @@
-- Research hur man konverterar till en app
-- Få klart skrapan med information om alla grupprum
-- Kundmöte
-- Respons
-- Merga och testa allt 
-- Hålla bokningsinfo uppdaterad - Jonas.
-- Ev. automatiska tester - Jonas
+
 - Postman tester till Web APIet
 - Uppdatera dokumentation efter feedback från Tobias.
 
