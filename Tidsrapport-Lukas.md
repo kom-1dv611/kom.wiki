@@ -69,6 +69,6 @@ Gruppmöte|Möte med gruppen|120 minuter
 Handledarmöte|Möte med Tobias| 30 minuter
 Dokumentation|Wiki edits|60 minuter
 Error Hantering|bugfix| 30 minuter
-React|Konvertera klientsidan till React| 17 timmmar
+React|Konvertera klientsidan till React| 19 timmmar
 --- | --- | ---
-Summa: | 21 | timmar
+Summa: | 23 | timmar
