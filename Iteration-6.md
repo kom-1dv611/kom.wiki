@@ -9,7 +9,7 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 1 | Dokumentation | påbörjad | 3h | - | Alla
 x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| slutförd | 1h | 1h | Alva, Sofia, Lukas
-x | Respons | ej påbörjad | 2h | - | Alla
+x | Respons | ej påbörjad | 2h | 1.5h | Alla
 x | Presentation | ej påbörjad | 1h | - | Alla
 x | Förbereda presentation | ej påbörjad | 2h | - | Lukas, Jonas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | - | Alva, Sofia
