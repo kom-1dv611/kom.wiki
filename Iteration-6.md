@@ -13,14 +13,15 @@ x | Respons | ej påbörjad | 2h | - | Alla
 x | Presentation | ej påbörjad | 1h | - | Alla
 x | Förbereda presentation | ej påbörjad | 2h | - | Lukas, Jonas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | - | Alva, Sofia
+3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
 x | Research hur man konverterar till en app | ej påbörjad | 3h | - | Alla
 x | Mergea| ej påbörjad | 2h | - | Alva, Sofia, Lukas
 x | Testa så allt fungerar| ej påbörjad | 3h | - | Alva, Sofia, Lukas
 2.4 | Testa på iPad | ej påbörjad | 2h | - | Alla
-3.6 | Hålla bokningsinformation uppdateras | påbörjad | 3h | - | Jonas
+3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
 
 
-**Skattad tid**: 28h
+**Skattad tid**: 31h
 
 
 **Samlad tidsrapport**
