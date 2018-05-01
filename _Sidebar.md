@@ -28,5 +28,5 @@
 
 ## Applikation
 [Teknisk Dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)  
-[Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur) 
+[Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur) <br>
 [Arbetsrutiner](https://github.com/kom-1dv611/kom/wiki/Arbetsrutiner) 
