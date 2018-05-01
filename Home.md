@@ -52,6 +52,7 @@
 [Teknisk dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)<br>
 [Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur)<br>
 [Arbetsrutiner](https://github.com/kom-1dv611/kom/wiki/Arbetsrutiner)<br>
+[Starta applikationen](https://github.com/kom-1dv611/kom/blob/master/README.md)<br>
 
 [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1) |
 [Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2) |
