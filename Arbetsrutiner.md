@@ -16,8 +16,8 @@ Vi använder oss av tre branches: master, backend och ln222pd-dev. På backend s
 `$ git checkout backend`
 3. Skriv någon bra kod.
 4. Pusha till branchen: <br>
-`$ git add .`
-`$ git commit -m 'commit message'`
+`$ git add .`<br>
+`$ git commit -m 'commit message'`<br>
 `$ git push`
 
 ### Merga till mastern
