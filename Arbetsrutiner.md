@@ -1,5 +1,5 @@
 ## Veckoplanering
-Varje iteration är en vecka lång. Vi ses i början av varje ny iteration och planerar upp den kommande veckan.Vi försöker då bestämma ungefär vad varje person i gruppen ska göra, och räkna ut så att alla får upp de timmar som behövs. Kommer vi på fler saker som behöver läggas till i iterationsplanen under veckans gång så görs det i samråd med resten av gruppen. 
+Varje iteration är en vecka lång. Vi ses i början av varje ny iteration och planerar upp den kommande veckan. Vi försöker då bestämma ungefär vad varje person i gruppen ska göra, och räkna ut så att alla får upp de timmar som behövs. Kommer vi på fler saker som behöver läggas till i iterationsplanen under veckans gång så görs det i samråd med resten av gruppen. 
 
 ## Kommunikation
 Gruppen ses och jobbar tillsammans i skolan minst två gånger i veckan. Vid behov ses vi flera gånger. När vi inte ses så kommunicerar vi med varandra via Slack.
