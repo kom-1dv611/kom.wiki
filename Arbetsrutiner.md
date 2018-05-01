@@ -7,7 +7,7 @@ Gruppen ses och jobbar tillsammans i skolan minst två gånger i veckan. Vid beh
 ## Versionshantering
 Projektets kod finns i ett repositorie på Github. På projektets Github repositorie hanteras all versionshantering av koden. All tillhörande dokumentation finns samlad på github repositoriets wiki.
 
-Vi använder oss av tre brancher: master, backend och ln222pd-dev. På backend så skrivs all kod på serversidan, på ln222pd-dev skrivs all kod på klientsidan. När koden på backend och ln222pd-dev brancherna är implemnterad och testad så att funktionaliteten är korrekt, så gör vi merge med masterbranchen för att endast ha fungerande kod på master.
+Vi använder oss av tre branches: master, backend och ln222pd-dev. På backend så skrivs all kod på serversidan, på ln222pd-dev skrivs all kod på klientsidan. När koden på backend och ln222pd-dev brancherna är implemnterad och testad så att funktionaliteten är korrekt, så gör vi merge med masterbranchen för att endast ha fungerande kod på master.
 
 ## Jobba i en branch
 1. Klona ner repot:<br>
