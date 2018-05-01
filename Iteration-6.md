@@ -18,10 +18,11 @@ x | Research hur man konverterar till en app | ej påbörjad | 3h | - | Alla
 x | Mergea| ej påbörjad | 2h | - | Alva, Sofia, Lukas
 x | Testa så allt fungerar| ej påbörjad | 3h | - | Alva, Sofia, Lukas
 2.4 | Testa på iPad | ej påbörjad | 2h | - | Alla
+x | Uppdatera dokumentation efter feedback | slutförd | 2h | 2h | Sofia
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
 
 
-**Skattad tid**: 31h
+**Skattad tid**: 33h
 
 
 **Samlad tidsrapport**
