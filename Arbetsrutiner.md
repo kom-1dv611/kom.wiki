@@ -32,4 +32,4 @@ Vi använder oss av tre branches: master, backend och ln222pd-dev. På backend s
 Vill man lägga till ett nytt krav så tar man upp det med resten av gruppen antingen vid gruppmöte eller via Slack. Kravet läggs sedan till i Kravspecifikationen och vi bestämmer tillsammans i gruppen vilken prioritet kravet ska ha.
 
 ## Testning
-Vi utför tester under arbetets gång. Läggs det till ny funktionalitet så testas den manuellt. Efter merge upp till mastern, testas allt igen och för kravet sedan ska anses som färdigställt.
+Vi utför tester under arbetets gång. Läggs det till ny funktionalitet så testas den manuellt. Efter merge upp till mastern, testas allt igen för att kravet sedan ska anses som färdigställt.
