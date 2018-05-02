@@ -12,6 +12,7 @@ x | Möte med gruppen| slutförd | 1h | 1h | Alva, Sofia, Lukas
 x | Respons | ej Slutförd | 2h | 1.5h | Alla
 x | Presentation | ej påbörjad | 1h | - | Alla
 x | Förbereda presentation | ej påbörjad | 2h | - | Lukas, Jonas
+x | React tweaks / cleanup |Påbörjad | 3h | - | Lukas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | - | Alva, Sofia
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
 x | Research hur man konverterar till en app | ej påbörjad | 3h | - | Alla
