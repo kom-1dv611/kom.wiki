@@ -17,7 +17,7 @@ x | React tweaks / cleanup |Påbörjad | 3h | - | Lukas
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
 x | Research hur man konverterar till en app | ej påbörjad | 3h | - | Alla
 x | Mergea| Slutförd | 2h | 1h | Alva, Sofia, Lukas
-x | Testa så allt fungerar| Påbörjad | 3h | - | Alva, Sofia, Lukas
+x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
 2.4 | Testa på iPad | ej påbörjad | 2h | - | Alla
 1 | Uppdatera dokumentation efter feedback | Slutförd | 2h | 2h | Sofia
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
