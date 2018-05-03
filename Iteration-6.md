@@ -5,19 +5,19 @@
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 1 | Dokumentation | påbörjad | 3h | - | Alla
-x | Kundmöte | ej påbörjad | 1h | - | Alla
-x | Möte med gruppen| slutförd | 1h | 1h | Alva, Sofia, Lukas
-x | Respons | ej Slutförd | 2h | 1.5h | Alla
-x | Presentation | ej påbörjad | 1h | - | Alla
-x | Förbereda presentation | Påbörjad | 2h | 1h | Lukas, Jonas
-x | React tweaks / cleanup |Påbörjad | 3h | - | Lukas
+x | Kundmöte | Slutförd | 1h | 1h | Alva, Sofia, Jonas
+x | Möte med gruppen| Slutförd | 1h | 1h | Alva, Sofia, Lukas
+x | Respons | Ej slutförd | 2h | 1.5h | Alla
+x | Presentation | Ej påbörjad | 1h | - | Alla
+x | Förbereda presentation | Påbörjad | 2h | 3h | Lukas, Jonas
+x | React tweaks / cleanup | Påbörjad | 3h | - | Lukas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Alva
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
-x | Research hur man konverterar till en app | ej påbörjad | 3h | - | Alla
+x | Research hur man konverterar till en app | Ej påbörjad | 3h | - | Alla
 x | Mergea| Slutförd | 2h | 1h | Alva, Sofia, Lukas
 x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
-2.4 | Testa på iPad | ej påbörjad | 2h | 1.5h | Alva, Sofia
+2.4 | Testa på iPad | Ej påbörjad | 2h | 1.5h | Alva, Sofia
 1 | Uppdatera dokumentation efter feedback | Slutförd | 2h | 2h | Sofia
 3.5 | Avbryta bokning| Påbörjad | 1h | 1h | Sofia
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
