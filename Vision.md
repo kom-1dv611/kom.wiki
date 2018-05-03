@@ -17,9 +17,9 @@ I nuläget är våra intressenter Linnéuniversitetet, men vi tror att i framtid
 Vad vi vet finns en liknande produkt som ett företag i Malmö tillhandahåller. Inspirationen till detta projekt kommer ifrån deras produkt, men här försöker vi tänka utanför boxen och vill inte bli låsta till deras begränsningar. Vi vill bland annat kunna styra gränssnittet själva. Dessutom skulle deras lösning bli mycket kostsam och med hjälp av detta projektet kan vi förhoppningsvis hålla ned kostnaderna något. 
 
 ## Individuellt numrerade baskrav
-Ett stilrent användargränssnitt där man kan sköta bokningar med så få knapptryck som möjligt. 
-Med hjälp av TimeEdit ska användargränssnittet kunna indikera om grupprummet är tillgängligt eller upptaget och hur länge.
-Är grupprummet tillgängligt ska man kunna boka det med sitt lnu-användarnamn.
-Rummet kommer bli bokningsbart igen om man inte har loggat in med sitt användarnamn inom 15 minuter.
+**1.** Ett stilrent användargränssnitt där man kan sköta bokningar med så få knapptryck som möjligt.  
+**2.** Med hjälp av TimeEdit ska användargränssnittet kunna indikera om grupprummet är tillgängligt eller upptaget och hur länge.  
+**3.** Är grupprummet tillgängligt ska man kunna boka det med sitt lnu-användarnamn.  
+**4.** Rummet kommer bli bokningsbart igen om man inte har loggat in med sitt användarnamn inom 15 minuter.  
 
 _Godkänd av kund 180412_
