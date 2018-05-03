@@ -26,7 +26,7 @@ Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av t
 5 - Kunna avbryta bokning i förtid| 1. Gå in på ett specifikt rum. <br> 2. Välj tid att boka. <br> 3. Klicka på "Confirm". <br> 4. Fyll i användarnamn och klicka på "Book room". <br> 5. Klicka på "Cancel booking" | Rummet ska bli ledigt = bakgrundsfärgen ska ändras till grön och texten ska uppdateras till "Available"| Som förväntat, funkar endast med "våra" bokningar som finns i vår databas. Inte med bokningar gjorda direkt i timeEdit| Delvis godkänd | Manuellt
 
 ### Buggar
-
+- 
 
 ### Slutförda buggar
 * redirectar inte alltid till bokat när rummet blir bokat. Måste uppdatera sidan själv. [**commit**](https://github.com/kom-1dv611/kom/commit/74235b57f29b2459e0057640379a97cad166971a)
