@@ -4,7 +4,7 @@
 ### Dokumentation  
 [Home](https://github.com/kom-1dv611/kom/wiki)  
 [Projektplan](https://github.com/kom-1dv611/kom/wiki/Projektplan)  
-[Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit?usp=sharing)  
+[Vision](https://github.com/kom-1dv611/kom/wiki/Vision)  
 [Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)  
 [Risklista](https://github.com/kom-1dv611/kom/wiki/Risklista)  
 
