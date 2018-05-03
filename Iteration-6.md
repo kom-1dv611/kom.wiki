@@ -1,6 +1,4 @@
-
 - Postman tester till Web APIet
-
 
 ### Iteration 6
 
@@ -11,7 +9,7 @@ x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| slutförd | 1h | 1h | Alva, Sofia, Lukas
 x | Respons | ej Slutförd | 2h | 1.5h | Alla
 x | Presentation | ej påbörjad | 1h | - | Alla
-x | Förbereda presentation | ej påbörjad | 2h | - | Lukas, Jonas
+x | Förbereda presentation | Påbörjad | 2h | 1h | Lukas, Jonas
 x | React tweaks / cleanup |Påbörjad | 3h | - | Lukas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Alva
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
