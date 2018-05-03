@@ -72,3 +72,15 @@ Error Hantering|bugfix| 30 minuter
 React|Konvertera klientsidan till React| 19 timmmar
 --- | --- | ---
 Summa: | 23 | timmar
+
+#### Iteration 6
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Gruppmöte|Möte med gruppen|60 minuter
+Dokumentation|Wiki edits|60 minuter
+Mindre react edits|bugfix| 30 minuter
+Merge||60 minuter
+Uppdatera dokumentation efter feedback|0|30 minuter
+Ikoner till rum sidan|| 30 minuter
+--- | --- | ---
+Summa: | 4.5 | timmar
