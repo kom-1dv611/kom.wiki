@@ -1,4 +1,4 @@
-## Huvudscenario flöde [LNUscraper] (2018-04-19)
+## Huvudscenario flöde med Lnu skrapan (2018-04-19)
 
 LNU skrapan skrapar grupprum från lnu.se (använder för att vi ej har tillgång till någon lista över grupprum från t.ex. TimeEdit)
 
