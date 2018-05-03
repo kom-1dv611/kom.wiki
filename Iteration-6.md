@@ -1,6 +1,4 @@
-
 - Postman tester till Web APIet
-
 
 ### Iteration 6
 
@@ -11,9 +9,10 @@ x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| slutförd | 1h | 1h | Alva, Sofia, Lukas
 x | Respons | ej Slutförd | 2h | 1.5h | Alla
 x | Presentation | ej påbörjad | 1h | - | Alla
-x | Förbereda presentation | ej påbörjad | 2h | - | Lukas, Jonas
+x | Förbereda presentation | Påbörjad | 2h | 1h | Lukas, Jonas
 x | React tweaks / cleanup |Påbörjad | 3h | - | Lukas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Alva
+3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
 x | Research hur man konverterar till en app | ej påbörjad | 3h | - | Alla
 x | Mergea| Slutförd | 2h | 1h | Alva, Sofia, Lukas
@@ -22,6 +21,8 @@ x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
 1 | Uppdatera dokumentation efter feedback | Slutförd | 2h | 2h | Sofia
 3.5 | Avbryta bokning| Påbörjad | 1h | 1h | Sofia
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
+x | Rensat package.json och felsökt npm install error (package-lock.json) | Slutförd| 1h | 1h | Jonas
+Dokumentation | Skapa ett nytt uppdaterat diagram över flödet och arkitekturen | Slutförd | 1h | 1h | Jonas
 
 
 **Skattad tid**: 34h
