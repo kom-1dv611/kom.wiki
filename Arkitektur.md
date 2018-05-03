@@ -11,4 +11,4 @@ LNU skrapan skrapar grupprum från lnu.se (använder för att vi ej har tillgån
 ## Data flow (2018-05-03)
 * infoScraper används för att skrapa information om grupprum från timeedit. 
 
-[[/diagrams/kom arch.JPG]]
+[[/diagrams/1dv611 kom.JPG]]
