@@ -23,3 +23,35 @@ För dokumentation kommer vi använda oss utav GitHub Wiki och Google Docs.
 
 ## Tidplan för projektet, med milstolpar för deadlines
 
+Vecka | Fas | Iterationsplan
+--- | --- | ---
+12 | Uppstart | Iteration 0
+13 | Inception | [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1)
+14 | Inception | [Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2)
+15 | Elaboration | [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3)
+16 | Elaboration | [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4)
+17 | Elaboration | [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5)
+18 | Construction | [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)
+19 | Construction | Iteration 7
+20 | Construction | Iteration 8
+21 | Transition | Iteration 9
+22 | Transition | Iteration 10
+23 | Avslut | 
+
+Projektet kommer genomföras i iterationer där en iteration består av en vecka. I början på varje vecka görs en iterationsplan för arbetet som ska göras under veckan.
+
+
+## Kommunikationsplan                                
+Vi kommer försöka ha ett kundmöte varannan vecka och kanske oftare när vi närmar oss slutskedet i projektet. Vi kommer även ha handledarmöte en gång i veckan för att försäkra oss om att projektet är påväg i rätt riktning. Om vi inte är anträffbara inom gruppen kommer kommunikationen ske via en grupp i Slack. Annars är tanken att vi ska jobba tillsammans i gruppen minst två gånger i veckan och oftare vid behov.
+
+## Projektorganisation
+**Kom** - Sofia, Alva, Jonas, Lukas.
+
+## Ansvarsfördelning
+I gruppen har vi fyra roller: 
+* Projektledare 
+* Testansvarig
+* Tekniskt-ansvarig 
+* Kund/Krav-ansvarig
+
+Vi kom överens om att Sofia skulle vara Projektledare, Jonas Testansvarig, Alva Tekniskt-ansvarig och Lukas Kund/Krav-ansvarig.
