@@ -31,10 +31,10 @@ Vecka | Fas | Iterationsplan
 12 | Uppstart | Iteration 0
 13 | Inception | [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1)
 14 | Inception | [Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2)
-15 | Elaboration | [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3)
+15 | Elaboration | [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3) Leverans till kund
 16 | Elaboration | [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4)
 17 | Elaboration | [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5)
-18 | Construction | [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)
+18 | Construction | [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6) Leverans till kund
 19 | Construction | Iteration 7
 20 | Construction | Iteration 8
 21 | Transition | Iteration 9
