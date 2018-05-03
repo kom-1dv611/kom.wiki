@@ -22,6 +22,8 @@ x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
 1 | Uppdatera dokumentation efter feedback | Slutförd | 2h | 2h | Sofia
 3.5 | Avbryta bokning| Påbörjad | 1h | 1h | Sofia
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
+x | Rensat package.json och felsökt npm install error (package-lock.json) | Slutförd| 1h | 1h | Jonas
+Dokumentation | Skapa ett nytt uppdaterat diagram över flödet och arkitekturen | Slutförd | 1h | 1h | Jonas
 
 
 **Skattad tid**: 34h
