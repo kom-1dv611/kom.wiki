@@ -1,4 +1,3 @@
-# Arkitektur
 
 ## Huvudscenario flöde [LNUscraper] (2018-04-19)
 
