@@ -8,10 +8,10 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 x | Kundmöte | Slutförd | 1h | 1h | Alva, Sofia, Jonas
 x | Möte med gruppen| Slutförd | 1h | 1h | Alva, Sofia, Lukas
 x | Respons | Ej slutförd | 2h | 1.5h | Alla
-x | Presentation | Ej påbörjad | 1h | - | Alla
+x | Presentation | slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Påbörjad | 2h | 3h | Lukas, Jonas
 x | React tweaks / cleanup | Påbörjad | 3h | - | Lukas
-3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Alva
+3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 2h | Alva
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
 x | Research hur man konverterar till en app | Ej påbörjad | 3h | - | Alla
@@ -38,4 +38,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
 5 | 21.5 | 23 | 31.5 | 23 | 99
+6 | - | - | - | - | -
 Total tid | 68 | 69.5 | 83 | 67 | 285.5
