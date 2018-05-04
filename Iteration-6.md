@@ -19,7 +19,8 @@ x | Research hur man konverterar till en app | Ej påbörjad | 3h | - | Alla
 x | Mergea| Slutförd | 2h | 1h | Alva, Sofia, Lukas
 x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
 2.4 | Testa på iPad | Ej påbörjad | 2h | 1.5h | Alva, Sofia
-1 | Uppdatera dokumentation | Påbörjad | 2h | 2h | Sofia
+1 | Uppdatera dokumentation efter feedback| Slutförd | 2h | 2h | Sofia
+1 | Skriva testfall | Påbörjad | 2h | 2h | Sofia
 3.1.1 | Ej dubbelboka grupprum | påbörjad | 2h | 3h | Sofia
 3.5 | Avbryta bokning| Påbörjad | 1h | 1h | Sofia
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | - | Jonas
@@ -27,7 +28,7 @@ x | Rensat package.json och felsökt npm install error (package-lock.json) | Slu
 Dokumentation | Skapa ett nytt uppdaterat diagram över flödet och arkitekturen | Slutförd | 1h | 1h | Jonas
 
 
-**Skattad tid**: 36h
+**Skattad tid**: 38h
 
 
 **Samlad tidsrapport**
