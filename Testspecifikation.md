@@ -4,9 +4,11 @@
 Syftet med testningen är att säkerställa kvalitén på applikationen och att den fungerar utefter de krav vi fått från kunden. Vi prioriterar funktionella krav framför kvalitetskrav.
 
 ### Strategi
-Vi kommer utföra manuella tester under projektets gång. När ny funktionalitet läggs till kommer den testas manuellt. Vi kommer testa applikationen i master branchen efter varje gång då vi har gjort en merge med backend eller ln222pd-dev för att testa så allt fungerar som det ska, och för att funktionaliteten ska anses vara färdigställd.
+Vi kommer utföra manuella tester under projektets gång. När ny funktionalitet läggs till kommer den testas manuellt. Vi kommer testa applikationen i master branchen efter varje gång då vi har gjort en merge med backend eller ln222pd-dev för att testa så allt fungerar som det ska, och för att funktionaliteten ska anses vara färdigställd. 
 
 Vi kommer utföra användartester för att vi vill testa användarvänligheten och för att få feedback på om vi uppnår målet med en "enkel och stilren design".
+
+Vi kommer även att skriva postman-tester för att testa vårt API.
 
 ### Ansvarsfördelning
 Jonas är testansvarig och kommer därmed se till att testspecifikationen uppdateras, testfall skrivs och att resultaten rapporteras. Lukas ansvarar i första hand för manuella tester på klienten. Alva, Sofia och Jonas ansvarar för manuella tester på servern. Alla i gruppen ansvarar för att användartester genomförs.
@@ -34,5 +36,5 @@ ID| Beskrivning|
 --- | --- | 
 6 - designen | Designen ska vara stilren och minimalistisk, lätt att använda | 
 
-
+**Test suits postman**
 
