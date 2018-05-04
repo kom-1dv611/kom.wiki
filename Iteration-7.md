@@ -1,4 +1,6 @@
-### Iteration 6
+### Analys av föregående iteration
+
+### Iteration 7
 
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
