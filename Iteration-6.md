@@ -1,4 +1,4 @@
-- Postman tester till Web APIet
+
 
 ### Iteration 6
 
