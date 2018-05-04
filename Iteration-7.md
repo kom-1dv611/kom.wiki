@@ -1,5 +1,3 @@
-- Postman tester till Web APIet
-
 ### Iteration 6
 
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
