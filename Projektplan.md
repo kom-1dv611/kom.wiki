@@ -58,3 +58,6 @@ I gruppen har vi fyra roller:
 * Kund/Krav-ansvarig
 
 Vi kom överens om att Sofia skulle vara Projektledare, Jonas Testansvarig, Alva Tekniskt-ansvarig och Lukas Kund/Krav-ansvarig.
+
+## Leverans till kund
+Vi har levererat applikationen till kunden vid 2 tillfällen. Se tidsplanen.
