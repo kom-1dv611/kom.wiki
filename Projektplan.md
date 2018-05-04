@@ -1,14 +1,27 @@
+## KOM
+
 ## Kund med kontaktuppgifter
 
-```Ted Durdel  ```  
-```+46480447392 ```  
-```ted.durdel@lnu.se  ```
+Ted Durdel <br>
++46480447392 <br>
+ted.durdel@lnu.se
 
 ## Uppdragstagare med kontaktuppgifter
-* Lukas Nilsson - ```ln222pd@student.lnu.se``` - **Kund/Krav-ansvarig**  
-* Jonas Erixon - ```je222zj@student.lnu.se``` - **Testansvarig**  
-* Sofia Björkesjö - ```sb223fz@student.lnu.se``` - **Projektledare**  
-* Alva Fandrey - ```af222ug@student.lnu.se``` - **Tekniskt-ansvarig**  
+**Kund/Krav-ansvarig** <br>
+Lukas Nilsson <br>
+ln222pd@student.lnu.se <br>
+
+**Testansvarig** <br>
+Jonas Erixon <br>
+je222zj@student.lnu.se <br>
+
+**Projektledare** <br>
+Sofia Björkesjö <br>
+sb223fz@student.lnu.se <br>
+
+**Tekniskt-ansvarig** <br>
+Alva Fandrey <br>
+af222ug@student.lnu.se <br>
 
 ## Bakgrund till projektets uppkomst
 Bakgrunden till detta projekt är att Linnéuniversitetet i Kalmar önskar ett bokningssystem för främst grupprum till de nya lokalerna vid hamnen. I dagsläget kan man boka ett grupprum i förväg via TimeEdit, problemet med att boka via TimeEdit är att kunden anser att det har ett “jobbigt gränssnitt” och är ganska svårt att använda. 
@@ -24,22 +37,25 @@ Resurs Plan
 Vi kommer använda oss utav JavaScript och Node.js för att skapa vårt projekt.
 För dokumentation kommer vi använda oss utav GitHub Wiki och Google Docs.
 
+## Resursplan
+Sammanlagt är tidsresursen för projektet 720 timmar. Vi har 180 timmar per person som ska spenderas ungefär 20 timmar per iteration. 
+
 ## Tidsplan för projektet, med milstolpar för deadlines
 
-Vecka | Fas | Iterationsplan
---- | --- | ---
-12 | Uppstart | Iteration 0
-13 | Inception | [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1)
-14 | Inception | [Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2)
-15 | Elaboration | [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3) Leverans till kund
-16 | Elaboration | [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4)
-17 | Elaboration | [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5)
-18 | Construction | [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6) Leverans till kund
-19 | Construction | Iteration 7
-20 | Construction | Iteration 8
-21 | Transition | Iteration 9
-22 | Transition | Iteration 10
-23 | Avslut | 
+Vecka | Fas | Iterationsplan | Leverans till kund
+--- | --- | --- | ---
+12 | Uppstart | Iteration 0 |
+13 | Inception | [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1) |
+14 | Inception | [Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2) |
+15 | Elaboration | [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3)  | Ja
+16 | Elaboration | [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4) |
+17 | Elaboration | [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5) |
+18 | Construction | [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)  | Ja
+19 | Construction | Iteration 7 |
+20 | Construction | Iteration 8 |
+21 | Transition | Iteration 9 |
+22 | Transition | Iteration 10 |
+23 | Avslut | |
 
 Projektet kommer genomföras i iterationer där en iteration består av en vecka. I början på varje vecka görs en iterationsplan för arbetet som ska göras under veckan.
 
