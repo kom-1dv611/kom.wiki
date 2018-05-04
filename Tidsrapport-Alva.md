@@ -85,3 +85,21 @@ Research | Låsa sidan på iPad | 0.5
 | | Summa | 21.5
 | | Tid sedan föregående iteration | 46.5
 | | Total tid i projektet | 68
+
+**Iteration 6, Vecka 18**
+
+Krav | Uppgift | Tid(h)
+--- | --- | --- 
+Dokumentation | Uppdatera aktuella dokument | 1
+Kundmöte | Leverans av demo applikation | 1
+Gruppmöte | Möte med gruppen för planering | 1
+Respons | Ge feedback för Elaboration-fasen | 1.5
+Presentation | Delta på Elaboration presentation | 1
+3.4 | Skrapa information om grupprum | 6
+Merge | Merge backend/master/ln222pd-dev | 1
+Testning | Testa efter merge så allt fungerar | 2
+2.4 | Testa på iPad | 1.5
+... | ... | ... 
+| | Summa | 16
+| | Tid sedan föregående iteration | 68
+| | Total tid i projektet | 84
