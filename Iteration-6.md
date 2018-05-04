@@ -4,7 +4,7 @@
 
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
-1 | Dokumentation | påbörjad | 3h | - | Alla
+1 | Dokumentation | påbörjad | 3h | 1h | Alva, Sofia, Jonas
 x | Kundmöte | Slutförd | 1h | 1h | Alva, Sofia, Jonas
 x | Möte med gruppen| Slutförd | 1h | 1h | Alva, Sofia, Lukas
 x | Respons | Ej slutförd | 2h | 1.5h | Alla
