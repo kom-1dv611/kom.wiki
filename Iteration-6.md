@@ -26,6 +26,7 @@ x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
 3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | 4h | Jonas
 x | Rensat package.json och felsökt npm install error (package-lock.json) | Slutförd| 1h | 1h | Jonas
 Dokumentation | Skapa ett nytt uppdaterat diagram över flödet och arkitekturen | Slutförd | 1h | 1h | Jonas
+Dokumentation | Konvertera projektplan och visionsdokumentet till markdown format till wikin | Slutförd | 1h | 1h | Jonas
 
 
 **Skattad tid**: 38h
@@ -41,5 +42,5 @@ Iteration | Alva | Sofia | Jonas | Lukas | Totalt
 3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
 4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
 5 | 21.5 | 23 | 31.5 | 23 | 99
-6 | - | - | - | 14.5 | -
-Total tid | 68 | 69.5 | 83 | 67 | 285.5
+6 | - | - | - | 15.5 | -
+Total tid | 68 | 69.5 | 98.5 | 67 | 285.5
