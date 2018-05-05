@@ -19,7 +19,7 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 
 ID| Beskrivning| Testfall
 --- | --- | --- | 
-1 - Tillgänglighet av specifikt rum | Kunna se om grupprum är bokade eller ej | 
+1 - Tillgänglighet av specifikt rum | Kunna se om grupprum är bokade eller ej | 1
 1.1 - Tillgänglighet ska uppdateras vid bokning | När ett rum blir bokat ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 
 1.2 - Tillgänglighet ska uppdateras vid ledigt rum | När ett rum blir ledigt ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 
 1.3 - Tillgänglighet ska uppdateras vid ledigt rum på översikt | När ett rum blir ledigt ska texten "In use" uppdateras till "available" | 
@@ -84,3 +84,76 @@ Krav som testas: 3.3
 1. Gå till översikten för alla rum.
 2. När ett bokat rum blir tillgängligt ska det uppdateras till "Available".
 
+**Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt**
+
+Krav som testas: 3.3
+
+1. Gå till översikten för alla rum.
+2. När ett ledigt rum blir bokat ska det uppdateras till "Unavailable".
+
+**Testfall 7 - Filtrera grupprum**
+
+Krav som testas: 2.3
+
+1. Gå till översikten för alla rum.
+2. Välj en "Location".
+3. Det ska bara visas grupprum som är på den platsen.
+
+**Testfall 8 - information om grupprum**
+
+Krav som testas: 3.4
+
+1. Gå till ett specifikt rum.
+2. Det ska visas ikoner som visar vilken utrustning som finns i just det grupprummet.
+
+**Testfall 9 - Avbryta bokning lyckas**
+
+Krav som testas: 3.5
+
+1. Boka ett rum.
+2. Under tiden av din aktuella bokning, klicka på "Cancek booking".
+3. Fyll i samma användarnamn som du bokade rummet med.
+4. Bokningen av rummet ska avbrytas.
+
+**Testfall 10 - Avbryta bokning misslyckas**
+
+Krav som testas: 3.5
+
+1. Boka ett rum.
+2. Under tiden av din aktuella bokning, klicka på "Cancek booking".
+3. Fyll i ett annat användarnamn än det som du bokade rummet med.
+4. Felmeddelande ska visas.
+5. Bokningen ska inte avbrytas.
+
+**Testfall 11 - Schema för grupprum**
+
+Krav som testas: 3.8
+
+1. Gå till ett specifikt rum.
+2. Klicka på kalenderikonen.
+3. Dagens schema för rummet ska visas.
+
+**Testfall 12 - Boka rum framåt i tiden**
+
+Krav som testas: 3.10
+
+1. Gå till ett specifikt rum.
+2. Välj datum och hur länge du vill boka rummet.
+3. Klicka på "Confirm" och fyll i ditt användarnamn.
+4. Bokningen ska sparas.
+
+**Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter**
+
+Krav som testas: 3.9
+
+1. Boka ett rum framåt i tiden.
+2. När det aktuella bokningen är: logga inte in med ditt användarnamn.
+3. Bokningen tas bort och rummet ska bli bokningsbart igen.
+
+**Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden.**
+
+Krav som testas: 3.9
+
+1. Boka ett rum framåt i tiden.
+2. När det aktuella bokningen är: logga in med ditt användarnamn inom 15 minuter.
+3. Rummet ska bli "Unavailable"
