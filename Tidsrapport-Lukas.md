@@ -83,6 +83,6 @@ Merge||60 minuter
 Uppdatera dokumentation efter feedback|0|30 minuter
 Ikoner till rum sidan|| 30 minuter
 Feedback|til referensgrupp|90 minuter
-Design Update||120 minuter
+Design Update||240 minuter
 --- | --- | ---
-Summa: | 8 | timmar
+Summa: | 10 | timmar
