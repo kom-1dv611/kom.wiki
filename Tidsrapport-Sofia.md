@@ -100,9 +100,9 @@
 |Mergea|Mergea master/backend/ln222pd-dev|1|
 |Testa så allt funkar|Testa så allt funkar efter merge|2|
 |Testa på Ipad|Testa applikationen på Ipad|1.5|
-|Testfall|Skriva testfall|2|
+|Testfall|Skriva testfall|2.5|
 |Bokning|Ej dubbelboka grupprum|3|
 |Avbryta bokning|Avbryta bokning|1|
 |…|…|…|
- | |Summa|18.5|
- | |Tid totalt i projektet|88|
+ | |Summa|19|
+ | |Tid totalt i projektet|88.5|
