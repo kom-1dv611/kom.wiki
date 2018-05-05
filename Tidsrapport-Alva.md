@@ -95,11 +95,12 @@ Kundmöte | Leverans av demo applikation | 1
 Gruppmöte | Möte med gruppen för planering | 1
 Respons | Ge feedback för Elaboration-fasen | 1.5
 Presentation | Delta på Elaboration presentation | 1
-3.4 | Skrapa information om grupprum | 6
+3.4 | Skrapa information om grupprum | 9
 Merge | Merge backend/master/ln222pd-dev | 1
 Testning | Testa efter merge så allt fungerar | 2
+Research | Research hur man konverterar till en app | 1
 2.4 | Testa på iPad | 1.5
 ... | ... | ... 
-| | Summa | 16
+| | Summa | 20
 | | Tid sedan föregående iteration | 68
-| | Total tid i projektet | 84
+| | Total tid i projektet | 88
