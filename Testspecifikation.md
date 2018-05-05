@@ -20,15 +20,17 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 ID| Beskrivning| Testfall
 --- | --- | --- | 
 1 - Tillgänglighet av specifikt rum | Kunna se om grupprum är bokade eller ej | 1
-1.1 - Tillgänglighet ska uppdateras vid bokning | När ett rum blir bokat ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 
-1.2 - Tillgänglighet ska uppdateras vid ledigt rum | När ett rum blir ledigt ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 
-1.3 - Tillgänglighet ska uppdateras vid ledigt rum på översikt | När ett rum blir ledigt ska texten "In use" uppdateras till "available" | 
-1.4 - Tillgänglighet ska uppdateras vid upptaget rum på översikt | När ett rum blir upptaget ska texten "available" uppdateras till "In use" | 
-2 - Filtrera grupprum | Visa grupprum beroende på plats | 
-3 - Boka med användarnamn| Kunna boka grupprum med sitt lnu-användarnamn | 
-4 - information om grupprum | Se information om grupprum ex. utrustning och antal platser | 
-5 - Avbryta bokning | Kunna avbryta en bokning i förtid | 
-6 - Schema för grupprum | Kunna se dagens schema för ett specifikt grupprum | 
+1.1 - Tillgänglighet ska uppdateras vid bokning | När ett rum blir bokat ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 2
+1.2 - Tillgänglighet ska uppdateras vid ledigt rum | När ett rum blir ledigt ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 4
+1.3 - Tillgänglighet ska uppdateras vid ledigt rum på översikt | När ett rum blir ledigt ska texten "In use" uppdateras till "available" | 5
+1.4 - Tillgänglighet ska uppdateras vid upptaget rum på översikt | När ett rum blir upptaget ska texten "available" uppdateras till "In use" | 6
+2 - Filtrera grupprum | Visa grupprum beroende på plats | 7
+3 - Boka med användarnamn| Kunna boka grupprum med sitt lnu-användarnamn | 2, 3
+4 - information om grupprum | Se information om grupprum ex. utrustning och antal platser | 8
+5 - Avbryta bokning | Kunna avbryta en bokning i förtid | 9, 10
+6 - Schema för grupprum | Kunna se dagens schema för ett specifikt grupprum | 11
+7 - Boka framåt i tiden | Kunna boka ett grupprum framåt i tiden | 12
+7.1 - Boka framåt i tiden | Rummet ska bli tillgängligt om man inte loggar in med lnu-användarnamnn efter 15 min | 13, 14
 
 **Test suits användartester**
 
