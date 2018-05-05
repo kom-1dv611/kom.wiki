@@ -93,3 +93,23 @@ x | Github release på den senaste "stabila" versionen  | 1
 ||
 || **Summa** | **31.5**
 || **Tid totalt i projektet** | **83**
+
+***
+
+### Iteration 6 (Vecka 18)
+
+Uppgift | Kommentar | Tid (h)
+  ---   |    ---    | ---
+Dokumentation | Dokumentation | 1
+Kundmöte | Möte med kund | 1
+x | Opponering | 1.5
+x | Presentation | 1
+x | Förbereda presentation | 3
+x | Bilder osv. inför presentation  | 1 
+3.6 | Hålla bokningsinformation uppdaterad | 4
+x | rensat dependecies och felsökt npm install error | 1 
+Dokumentation | arkitektur diagram | 1
+
+||
+|| **Summa** | **14.5**
+|| **Tid totalt i projektet** | **97.5**
