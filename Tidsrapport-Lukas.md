@@ -85,6 +85,6 @@ Ikoner till rum sidan|| 30 minuter
 Feedback|til referensgrupp|90 minuter
 Design Update||240 minuter
 Presentation||60 minuter
-Presentation Förberedning|240 minuter
+Presentation Förberedning||240 minuter
 --- | --- | ---
-Summa: | 10 | timmar
+Summa: | 15 | timmar
