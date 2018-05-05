@@ -109,6 +109,7 @@ x | Bilder osv. inför presentation  | 1
 3.6 | Hålla bokningsinformation uppdaterad | 4
 x | rensat dependecies och felsökt npm install error | 1 
 Dokumentation | Arkitektur diagram | 1
+Dokumentation | Konvertera projektplan och visionsdokumentet till markdown format till wikin | 1h
 ||
-|| **Summa** | **14.5**
-|| **Tid totalt i projektet** | **97.5**
+|| **Summa** | **15.5**
+|| **Tid totalt i projektet** | **98.5**
