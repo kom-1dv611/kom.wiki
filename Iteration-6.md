@@ -7,7 +7,7 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 1 | Dokumentation | påbörjad | 3h | 1h | Alva, Sofia, Jonas
 x | Kundmöte | Slutförd | 1h | 1h | Alva, Sofia, Jonas
 x | Möte med gruppen| Slutförd | 1h | 1h | Alva, Sofia, Lukas
-x | Respons | Ej slutförd | 2h | 1.5h | Alla
+x | Respons | slutförd | 2h | 1.5h | Alla
 x | Presentation | slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Slutförd | 2h | 3h | Lukas, Jonas
 x | Skapa google presentation med bilder osv. | Slutförd | 1h | 1h | Jonas
