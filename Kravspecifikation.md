@@ -17,6 +17,7 @@ Krav | Beskrivning | Baskrav  | Status| Prioritet | Beroende
 3.7 - Bokning | Se översikt över alla grupprum på LNU|2 | Slutförd| Hög | -
 3.8 - Bokning | Se dagens schema för ett specifikt rum|- | Påbörjad | Låg | -
 3.9 - Bokning | Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |4 | Ej Påbörjad | Hög | -
+3.10 - Bokning framåt i tiden | Kunna boka ett rum framåt i tiden|- | påbörjad | Låg | -
 
 ## Kvalitétskrav
 
