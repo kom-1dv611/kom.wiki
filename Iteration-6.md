@@ -15,7 +15,7 @@ x | React tweaks / cleanup | Påbörjad | 3h | - | Lukas
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 6h | Alva
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
-x | Research hur man konverterar till en app | Ej påbörjad | 3h | - | Alla
+x | Research hur man konverterar till en app | Slutförd | 3h | 1h | Alva
 x | Mergea| Slutförd | 2h | 1h | Alva, Sofia, Lukas
 x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
 2.4 | Testa på iPad | Ej påbörjad | 2h | 1.5h | Alva, Sofia
