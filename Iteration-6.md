@@ -12,7 +12,7 @@ x | Presentation | slutförd | 1h | 1h | Alla
 x | Förbereda presentation | Slutförd | 2h | 3h | Lukas, Jonas
 x | Skapa google presentation med bilder osv. | Slutförd | 1h | 1h | Jonas
 x | React tweaks / cleanup | Påbörjad | 3h | - | Lukas
-3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 6h | Alva
+3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 9h | Alva
 3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
 3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
 x | Research hur man konverterar till en app | Slutförd | 3h | 1h | Alva
