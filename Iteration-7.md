@@ -9,7 +9,7 @@ x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| ej påbörjad | 1h | - | Alla
 x | Handledarmöte| ej påbörjad| 1h | - | Alla
 x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
-3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas
+3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
 3.5 | Kunna avbryta en bokning i förtid| påbörjad| 1h | - | Lukas
 3.4 | Skrapa information om grupprum| påbörjad| 2h | - | Alva, Sofia
 3.1.1 | Kolla så vi inte dubbelbokar rum| ej påbörjad| 4h | - | Alva, Sofia, Jonas
