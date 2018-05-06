@@ -17,6 +17,8 @@ x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
 4 | Design| påbörjad| 10h | - | Lukas
 2.2 | Visa schema för dagen| ej påbörjad| 3h | - | Lukas
 3.3 | Indikera när grupprum blir upptaget| påbörjad| 1h | - | Lukas
+Dokumentation | Ändra arkitektur diagram | Ej påbörjad | 1 | - | Jonas
+3 | En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) | Ej påbörjad | 2 | - | Jonas
 
 **Skattad tid**: 35h
 
