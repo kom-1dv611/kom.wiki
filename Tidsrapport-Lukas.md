@@ -86,5 +86,7 @@ Feedback|til referensgrupp|90 minuter
 Design Update||240 minuter
 Presentation||60 minuter
 Presentation Förberedning||240 minuter
+Request fix|bug|30 minuter
+
 --- | --- | ---
-Summa: | 15 | timmar
+Summa: | 15.5 | timmar
