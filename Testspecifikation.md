@@ -56,11 +56,12 @@ Krav som testas: 2.2
 
 Krav som testas: 3.1, 3.6
 
+
 1. Gå in på ett specifikt rum. <br>
-2. Välj tid att boka.
-3. Klicka på "Confirm".
+2. Klicka på "Book now"
+3. Välj tid att boka.
 4. Fyll i ett användarnamn med minst fyra tecken.
-5. Klicka på "Book room".
+5. Klicka på "Book now".
 6. Tillgänglighet ska bli "Unavailable" och bakgrunden röd.
 
 #### Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn
@@ -68,10 +69,10 @@ Krav som testas: 3.1, 3.6
 Krav som testas: 3.1
 
 1. Gå in på ett specifikt rum. <br>
-2. Välj tid att boka.
-3. Klicka på "Confirm".
+2. Klicka på "Book now"
+3. Välj tid att boka.
 4. Fyll i användarnamn med mindre än fyra tecken.
-5. Klicka på "Book room".
+5. Klicka på "Book now".
 6. Felmeddelande ska visas
 
 #### Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum
@@ -114,7 +115,7 @@ Krav som testas: 3.4
 
 Krav som testas: 3.5
 
-1. Boka ett rum.
+1. Boka ett rum.(Se testfall 2)
 2. Under tiden av din aktuella bokning, klicka på "Cancek booking".
 3. Fyll i samma användarnamn som du bokade rummet med.
 4. Bokningen av rummet ska avbrytas.
@@ -123,7 +124,7 @@ Krav som testas: 3.5
 
 Krav som testas: 3.5
 
-1. Boka ett rum.
+1. Boka ett rum. (Se testfall 2)
 2. Under tiden av din aktuella bokning, klicka på "Cancek booking".
 3. Fyll i ett annat användarnamn än det som du bokade rummet med.
 4. Felmeddelande ska visas.
@@ -142,15 +143,17 @@ Krav som testas: 3.8
 Krav som testas: 3.10
 
 1. Gå till ett specifikt rum.
-2. Välj datum och hur länge du vill boka rummet.
-3. Klicka på "Confirm" och fyll i ditt användarnamn.
-4. Bokningen ska sparas.
+2. Klicka på "Book later".
+2. Välj datum, tid och hur länge du vill boka rummet.
+3. Fyll i ett användarnamn på minst 4 tecken.
+4. Klicka på "Book later"
+5. Bokningen ska sparas.
 
 #### Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter
 
 Krav som testas: 3.9
 
-1. Boka ett rum framåt i tiden.
+1. Boka ett rum framåt i tiden. (Se testfall 12)
 2. När det aktuella bokningen är: logga inte in med ditt användarnamn.
 3. Bokningen tas bort och rummet ska bli bokningsbart igen.
 
