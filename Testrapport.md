@@ -24,7 +24,7 @@ Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 7| [Testfall 7 - Filtrera grupprum](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-7---filtrera-grupprum) | Att rummen filtreras efter vald "location"| Som väntat resultat | Godkänd | Manuellt
 2 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-2---tillg%C3%A4nglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-anv%C3%A4ndarnamn)| Det går att boka med vilket namn som helst så länge det är minst 4 tecken | Ej godkänd | Manuellt
 
-Analys: 
+Analys: Vi måste fixa så vi håller sidan uppdaterad med information från bokningar via TimeEdit. Vi måste också fixa ett felmeddelande om  man bokar med ett användarnamn som inte är korrekt ifyllt.
 
 
 <br>
@@ -36,7 +36,7 @@ Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 9| [Testfall 9 - Avbryta bokning lyckas](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-9---avbryta-bokning-lyckas)| Rummet ska bli ledigt = bakgrundsfärgen ska ändras till grön och texten ska uppdateras till "Available"| Som förväntat| Godkänd | Manuellt
 
-Analys: 
+Analys: Funkar bra.
 
 ### Buggar
 - 
