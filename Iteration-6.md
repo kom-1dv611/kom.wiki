@@ -12,8 +12,8 @@
 <sub>x |<sub> Förbereda presentation | <sub>Slutförd | <sub>2h | <sub>3h |<sub> Lukas, Jonas
 <sub>x |<sub> Skapa google presentation med bilder osv. |<sub> Slutförd | <sub>1h |<sub> 1h | <sub>Jonas
 <sub>x | <sub>React tweaks / cleanup | <sub>Påbörjad | <sub>3h |<sub> - |<sub> Lukas
-<sub>3.4 |<sub> Göra klart skrapan information om grupprum<sub>| påbörjad | <sub>3h |<sub> 11h | <sub>Alva
-<sub>3.4 | G<sub>öra klart skrapan information om grupprum|<sub> påbörjad | <sub>3h |<sub> 0.5h |<sub> Sofia
+<sub>3.4 |<sub> Göra klart skrapan information om grupprum|<sub> påbörjad | <sub>3h |<sub> 11h | <sub>Alva
+<sub>3.4 | <sub>Göra klart skrapan information om grupprum|<sub> påbörjad | <sub>3h |<sub> 0.5h |<sub> Sofia
 <sub>3.4 | <sub>Integrera informationsskrapan med nuvarande kodbas | <sub>Ej Påbörjad |<sub> 3h |<sub> - | <sub>Alva, Sofia, Jonas
 <sub>x | <sub>Research hur man konverterar till en app | <sub>Slutförd | <sub>3h |<sub> 1h |<sub> Alva
 <sub>x |<sub> Mergea| <sub>Slutförd | <sub>2h | <sub>1h | <sub>Alva, Sofia, Lukas
