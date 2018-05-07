@@ -16,7 +16,7 @@
 <sub>3.6 - Bokning | <sub>Hålla bokningsinformation uppdaterad|<sub>2 | <sub>Påbörjad| <sub>Hög | <sub>3.3
 <sub>3.7 - Bokning | <sub>Se översikt över alla grupprum på LNU|<sub>2 | <sub>Slutförd|<sub>Hög | -
 <sub>3.8 - Bokning | <sub>Se dagens schema för ett specifikt rum|- | <sub>Påbörjad | <sub>Låg | -
-<sub>3.9 - Bokning |<sub> Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |4 | <sub>Ej Påbörjad |<sub> Hög | -
+<sub>3.9 - Bokning |<sub> Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |<sub>4 | <sub>Ej Påbörjad |<sub> Hög | -
 <sub>3.10 - Bokning framåt i tiden | <sub>Kunna boka ett rum framåt i tiden|- | <sub>påbörjad |<sub> Låg | -
 
 ## Kvalitétskrav
