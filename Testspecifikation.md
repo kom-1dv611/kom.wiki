@@ -19,7 +19,7 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 
 ID| Testfall
 --- | --- | 
-1 | [Testfall 1](#testfall-1)
+1 | [Testfall 1](#Testfall-1---Indikera-tillgänglighet-av-rum)
 1.1  | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning
 1.2 | Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum 
 1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
@@ -44,7 +44,7 @@ ID| Beskrivning|
 
 ## Testfall manuella tester
 
-#### testfall 1 
+#### Testfall 1 - Indikera tillgänglighet av rum
 
 Krav som testas: 2.2
 
