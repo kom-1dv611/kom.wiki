@@ -25,7 +25,7 @@ ID| Testfall
 1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
 1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
 2 | Testfall 7 - Filtrera grupprum
-3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn 
+3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, [Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#testfall-3---bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-användarnamn)
 4 | Testfall 8 - information om grupprum 
 5 | Testfall 9 - Avbryta bokning lyckas, Testfall 10 - Avbryta bokning misslyckas 
 6| Testfall 11 - Schema för grupprum 
@@ -62,7 +62,7 @@ Krav som testas: 3.1, 3.6
 5. Klicka på "Book room".
 6. Tillgänglighet ska bli "Unavailable" och bakgrunden röd.
 
-**[Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#Testfall-3----Bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-anvandarnamn)**
+#### Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn
 
 Krav som testas: 3.1
 
