@@ -1,11 +1,14 @@
 # Testrapport
 
-
 Utförd 2018-04-19
+Version av systemet: 1.
+Testmiljö: Laptop, i webbläsare Chrome.
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 1 | [Testfall 1 - Indikera tillgänglighet av rum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---indikera-tillg%C3%A4nglighet-av-rum)   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
+
+Kommentar: 
 
 <br>
 Utförd 2018-04-24
