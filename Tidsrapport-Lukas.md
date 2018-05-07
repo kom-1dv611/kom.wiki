@@ -89,6 +89,5 @@ Presentation Förberedning||240 minuter
 Request fix|bug|30 minuter
 Book now/later|Omkodning pga design rework|180 minuter
 Cancel||60 minuter
-
 --- | --- | ---
 Summa: | 19.5 | timmar
