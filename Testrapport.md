@@ -3,19 +3,18 @@
 Utförd 2018-04-19 <br>
 Version av systemet: 1 (Handlebars, ej react) <br>
 Testmiljö: Laptop, i webbläsare Chrome.
-Analys: Funkar bra.
+Analys: Funkar bra. 
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 1 | [Testfall 1 - Indikera tillgänglighet av rum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---indikera-tillg%C3%A4nglighet-av-rum)   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
 
 
-
-<br>
 Utförd 2018-04-24
 Version av systemet: 1. (Handlebars, ej react) <br>
 Testmiljö: Laptop, i webbläsare Chrome.<br>
-Analys: Vi måste fixa så vi håller sidan uppdaterad med information från bokningar via TimeEdit. Vi måste också fixa ett felmeddelande om  man bokar med ett användarnamn som inte är korrekt ifyllt.
+Analys: Vi måste fixa så vi håller sidan uppdaterad med information från bokningar via TimeEdit. Vi måste också fixa ett felmeddelande om  man bokar med ett användarnamn som inte är korrekt ifyllt. <br>
+
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
@@ -29,7 +28,7 @@ Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 Utförd 2018-04-26 
 Version av systemet: 1. (Handlebars, ej react)<br>
 Testmiljö: Laptop, i webbläsare Chrome. <br>
-Analys: Funkar bra.
+Analys: Funkar bra. <br>
 
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
