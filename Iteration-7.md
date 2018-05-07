@@ -16,7 +16,7 @@ x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
 3.5 | Avbryta bokning| påbörjad| 2h | - | Sofia
 3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
 3.4 | Skrapa information om grupprum| påbörjad| 2h | 3h | Alva
-3.1.1 | Kolla så vi inte dubbelbokar rum| ej påbörjad| 4h | - | Alva, Sofia, Jonas
+3.1.1 | Kolla så vi inte dubbelbokar rum| påbörjad| 4h | 1h |  Sofia
 3 | Boka ett rum i framtiden| ej påbörjad| 5h | - | Alva, Sofia, Jonas
 4 | Design| påbörjad| 10h | - | Lukas
 2.2 | Visa schema för dagen| ej påbörjad| 3h | - | Lukas
@@ -25,8 +25,8 @@ Dokumentation | Ändra arkitektur diagram | Ej påbörjad | 1h | - | Jonas
 3 | Validering för att kolla ifall en bokning är expired eller ej | Ej påbörjad | 3h | - | Jonas
 Dokumentation | Testspecifikation och testrapport | påbörjad | 2h | 3h | Sofia
 Testning | Manuella tester | påbörjad | 4h | 2h | Sofia
-Dokumentation | Skriva analyser | påbörjad | 2h | - | Sofia
-Dokumentation | Formatera dokumentationen | påbörjad | 2h | - | Sofia
+Dokumentation | Skriva analyser | ej påbörjad | 2h | - | Sofia
+Dokumentation | Formatera dokumentationen | påbörjad | 2h | 2h | Sofia
 3 | En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) | Ej påbörjad | 2h | - | Jonas
 
 **Skattad tid**: 57h
