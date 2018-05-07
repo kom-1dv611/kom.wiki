@@ -1,24 +1,24 @@
 ### Iteration 1
 
-Denna vecka är det mycket fokus på projekt vision och att komma i kontakt med IT-avdelningen angående TimeEdit.
+<sub>Denna vecka är det mycket fokus på projekt vision och att komma i kontakt med IT-avdelningen angående TimeEdit.
 
-Krav | Uppgift | Status | Skattad tid / pers.| Verklig tid / pers.| Ansvar
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers.| <sub>Verklig tid / pers.| <sub>Ansvar
 --- | --- | --- | --- | --- | ---
-x | Handledarmötet | Slutförd | 1h | 1h | Alla
-x | Kontakta IT-avdelning ang. TimeEdit | Slutförd | 1h | 1.5h | Alla
-1 | Skriva Vision | Påbörjad | 2h | 1h | Alla
-1 | Påbörja Teknisk Dokumentation | Påbörjad | 2h | 1h | Alla
-1 | Kravspecifikation | Påbörjad | 2h | 1h | Alla
-1 | Github Wiki | Slutförd | 1h | 1h | Alla
-x | Kundmöte | Slutförd | 1h | 1h | Alla
+<sub>x | <sub>Handledarmötet | <sub>Slutförd |<sub> 1h | <sub>1h |<sub> Alla
+<sub>x |<sub> Kontakta IT-avdelning ang. TimeEdit | <sub>Slutförd |<sub> 1h |<sub> 1.5h |<sub> Alla
+<sub>1 |<sub> Skriva Vision |<sub> Påbörjad |<sub> 2h | <sub>1h | <sub>Alla
+<sub>1 | <sub>Påbörja Teknisk Dokumentation | <sub>Påbörjad |<sub> 2h |<sub> 1h |<sub> Alla
+<sub>1 | <sub>Kravspecifikation | <sub>Påbörjad | <sub>2h |<sub> 1h | <sub>Alla
+<sub>1 | <sub>Github Wiki | <sub>Slutförd |<sub> 1h | <sub>1h |<sub> Alla
+<sub>x | <sub>Kundmöte |<sub> Slutförd | <sub>1h | <sub>1h | <sub>Alla
 
-**Skattad tid**: 10h
+<sub>**Skattad tid**: 10h
 
 
-**Samlad tidsrapport**
+<sub>**Samlad tidsrapport**
 
-Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+<sub>Iteration |<sub> Alva |<sub> Sofia | <sub>Jonas |<sub> Lukas |<sub> Totalt
 --- | --- | --- | --- | --- | --- 
-0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
-1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
-Total tid | 12 | 12 | 12 | 13 | 49
+<sub>0 | <sub>4.5 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 | <sub>18
+<sub>1 | <sub>7.5 |<sub> 7.5 | <sub>7.5 | <sub>8.5 | <sub>31
+<sub>Total tid |<sub> 12 | <sub>12 |<sub> 12 |<sub> 13 | <sub>49
