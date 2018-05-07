@@ -17,26 +17,26 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 
 **Test suits manuella tester**
 
-ID| Beskrivning| Testfall
---- | --- | --- | 
-1 - Tillgänglighet av specifikt rum | Kunna se om grupprum är bokade eller ej | 1
-1.1 - Tillgänglighet ska uppdateras vid bokning | När ett rum blir bokat ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 2
-1.2 - Tillgänglighet ska uppdateras vid ledigt rum | När ett rum blir ledigt ska bakgrunden samt texten ändras utan att sidan behöver uppdateras | 4
-1.3 - Tillgänglighet ska uppdateras vid ledigt rum på översikt | När ett rum blir ledigt ska texten "In use" uppdateras till "available" | 5
-1.4 - Tillgänglighet ska uppdateras vid upptaget rum på översikt | När ett rum blir upptaget ska texten "available" uppdateras till "In use" | 6
-2 - Filtrera grupprum | Visa grupprum beroende på plats | 7
-3 - Boka med användarnamn| Kunna boka grupprum med sitt lnu-användarnamn | 2, 3
-4 - information om grupprum | Se information om grupprum ex. utrustning och antal platser | 8
-5 - Avbryta bokning | Kunna avbryta en bokning i förtid | 9, 10
-6 - Schema för grupprum | Kunna se dagens schema för ett specifikt grupprum | 11
-7 - Boka framåt i tiden | Kunna boka ett grupprum framåt i tiden | 12
-7.1 - Boka framåt i tiden | Rummet ska bli tillgängligt om man inte loggar in med lnu-användarnamnn efter 15 min | 13, 14
+ID| Testfall
+--- | --- | 
+1 | Testfall 1 - Indikera tillgänglighet av rum
+1.1  | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning
+1.2 | Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum 
+1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
+1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
+2 | Testfall 7 - Filtrera grupprum 
+3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn 
+4 | Testfall 8 - information om grupprum 
+5 | Testfall 9 - Avbryta bokning lyckas, Testfall 10 - Avbryta bokning misslyckas 
+6| Testfall 11 - Schema för grupprum 
+7 | Testfall 12 - Boka rum framåt i tiden 
+7.1  | Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter, Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden
 
 **Test suits användartester**
 
 ID| Beskrivning| 
 --- | --- | 
-6 - designen | Designen ska vara stilren och minimalistisk, lätt att använda | 
+8 | Designen ska vara stilren och minimalistisk, lätt att använda | 
 
 **Test suits postman**
 //Skriv test suit för postman tester
@@ -50,7 +50,7 @@ Krav som testas: 2.2
 1. Gå in på ett specifikt rum. <br>
 2. Se tillgänglighet av rum: Antingen "Available" eller "Unavailable".
 
-**Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning**
+**Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn**
 
 Krav som testas: 3.1, 3.6
 
@@ -61,7 +61,7 @@ Krav som testas: 3.1, 3.6
 5. Klicka på "Book room".
 6. Tillgänglighet ska bli "Unavailable" och bakgrunden röd.
 
-**Testfall 3 - Bokning av rum misslyckas**
+**Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn**
 
 Krav som testas: 3.1
 
@@ -152,7 +152,7 @@ Krav som testas: 3.9
 2. När det aktuella bokningen är: logga inte in med ditt användarnamn.
 3. Bokningen tas bort och rummet ska bli bokningsbart igen.
 
-**Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden.**
+**Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden**
 
 Krav som testas: 3.9
 
