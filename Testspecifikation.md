@@ -109,7 +109,7 @@ Krav som testas: 3.4
 1. Gå till ett specifikt rum.
 2. Det ska visas ikoner som visar vilken utrustning som finns i just det grupprummet.
 
-**[Testfall 9 - Avbryta bokning lyckas](#Testfall-9----Avbryta-bokning-misslyckas)**
+**[Testfall 9 - Avbryta bokning lyckas](#Testfall-9----Avbryta-bokning-lyckas)**
 
 Krav som testas: 3.5
 
@@ -118,7 +118,7 @@ Krav som testas: 3.5
 3. Fyll i samma användarnamn som du bokade rummet med.
 4. Bokningen av rummet ska avbrytas.
 
-**Testfall 10 - Avbryta bokning misslyckas**
+**[Testfall 10 - Avbryta bokning misslyckas](#Testfall-10----Avbryta-bokning-misslyckas)**
 
 Krav som testas: 3.5
 
@@ -128,7 +128,7 @@ Krav som testas: 3.5
 4. Felmeddelande ska visas.
 5. Bokningen ska inte avbrytas.
 
-**Testfall 11 - Schema för grupprum**
+**[Testfall 11 - Schema för grupprum](#Testfall-11----Schema-for-grupprum)**
 
 Krav som testas: 3.8
 
@@ -136,7 +136,7 @@ Krav som testas: 3.8
 2. Klicka på kalenderikonen.
 3. Dagens schema för rummet ska visas.
 
-**Testfall 12 - Boka rum framåt i tiden**
+**[Testfall 12 - Boka rum framåt i tiden](#Testfall-12----Boka-rum-framat-i-tiden)**
 
 Krav som testas: 3.10
 
@@ -145,7 +145,7 @@ Krav som testas: 3.10
 3. Klicka på "Confirm" och fyll i ditt användarnamn.
 4. Bokningen ska sparas.
 
-**Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter**
+**[Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter](#Testfall-13----Rummet-ska-bli-bokningsbart-om-man-inte-loggar-in-med-sitt-anvandarnamn-efter-15-minuter)**
 
 Krav som testas: 3.9
 
@@ -153,7 +153,7 @@ Krav som testas: 3.9
 2. När det aktuella bokningen är: logga inte in med ditt användarnamn.
 3. Bokningen tas bort och rummet ska bli bokningsbart igen.
 
-**Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden**
+**[Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden](#Testfall-13----Logga-in-med-anvandarnamn-inom-15-minuter-pa-en-bokning-som-du-bokat-framat-i-tiden)**
 
 Krav som testas: 3.9
 
