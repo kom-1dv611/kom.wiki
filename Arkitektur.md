@@ -9,6 +9,11 @@ LNU skrapan skrapar grupprum från lnu.se (använder för att vi ej har tillgån
 [[/diagrams/1dv611 general data flow_utan skrapa.png]]
 
 ## Data flow (2018-05-03)
-* infoScraper används för att skrapa information om grupprum från timeedit. 
+* infoScraper är en webbskrapa som används för att skrapa information om grupprum från TimeEdit. 
 
-[[/diagrams/1dv611 kom.JPG]]
+1. Få in alla bokningar, både från vårt interna bokningssystem (databasen) och TimeEdit
+2. Få information om varje grupprum (infoScraper)
+3. Validera rummen (Kollar om rummen är bokade eller ej, och lägger till dagens bokningar till objektet)
+4. Skicka ut alla rum till klienten
+
+[[/diagrams/kom1.png]]
