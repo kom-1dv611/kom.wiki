@@ -62,7 +62,7 @@ Krav som testas: 3.1, 3.6
 5. Klicka på "Book room".
 6. Tillgänglighet ska bli "Unavailable" och bakgrunden röd.
 
-**Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn**
+**[Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#Testfall-3----Bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-anvandarnamn)**
 
 Krav som testas: 3.1
 
@@ -73,28 +73,28 @@ Krav som testas: 3.1
 5. Klicka på "Book room".
 6. Felmeddelande ska visas
 
-**Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum**
+**[Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum](#Testfall-4----Tillganglighet-ska-uppdateras-vid-ledigt-rum)**
 
 Krav som testas: 3.3
 
 1. Gå in på ett specifikt rum som är bokat just nu. <br>
 2. När bokningen går ut ska tillgängligheten uppdateras till "Available" och bakgrundsfärgen bli grön.
 
-**Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt**
+**[Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt](#Testfall-5----Tillganglighet-ska-uppdateras-vid-ledigt-rum-pa-oversikt)**
 
 Krav som testas: 3.3
 
 1. Gå till översikten för alla rum.
 2. När ett bokat rum blir tillgängligt ska det uppdateras till "Available".
 
-**Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt**
+**[Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt](#Testfall-6----Tillganglighet-ska-uppdateras-vid-upptaget-rum-pa-oversikt)**
 
 Krav som testas: 3.3
 
 1. Gå till översikten för alla rum.
 2. När ett ledigt rum blir bokat ska det uppdateras till "Unavailable".
 
-**Testfall 7 - Filtrera grupprum**
+**[Testfall 7 - Filtrera grupprum](#Testfall-7----Filtrera-grupprum)**
 
 Krav som testas: 2.3
 
@@ -102,14 +102,14 @@ Krav som testas: 2.3
 2. Välj en "Location".
 3. Det ska bara visas grupprum som är på den platsen.
 
-**Testfall 8 - information om grupprum**
+**[Testfall 8 - information om grupprum](#Testfall-8----Information-om-grupprum)**
 
 Krav som testas: 3.4
 
 1. Gå till ett specifikt rum.
 2. Det ska visas ikoner som visar vilken utrustning som finns i just det grupprummet.
 
-**Testfall 9 - Avbryta bokning lyckas**
+**[Testfall 9 - Avbryta bokning lyckas](#Testfall-9----Avbryta-bokning-misslyckas)**
 
 Krav som testas: 3.5
 
