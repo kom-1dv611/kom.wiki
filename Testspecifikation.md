@@ -44,14 +44,14 @@ ID| Beskrivning|
 
 ## Testfall manuella tester
 
-**Testfall 1 - Indikera tillgänglighet av rum**
+**[Testfall 1 - Indikera tillgänglighet av rum](#Testfall-1----indikera-tillganglighet-av-rum)**
 
 Krav som testas: 2.2
 
 1. Gå in på ett specifikt rum. <br>
 2. Se tillgänglighet av rum: Antingen "Available" eller "Unavailable".
 
-**Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn**
+**[Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#Testfall-2----Tillganglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-anvandarnamn)**
 
 Krav som testas: 3.1, 3.6
 
