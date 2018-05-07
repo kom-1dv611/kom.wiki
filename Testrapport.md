@@ -3,19 +3,19 @@
 Utförd 2018-04-19 <br>
 Version av systemet: 1 (Handlebars, ej react) <br>
 Testmiljö: Laptop, i webbläsare Chrome.
-
+Analys: Funkar bra.
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 1 | [Testfall 1 - Indikera tillgänglighet av rum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---indikera-tillg%C3%A4nglighet-av-rum)   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
 
-Analys: Funkar bra.
+
 
 <br>
 Utförd 2018-04-24
 Version av systemet: 1. (Handlebars, ej react) <br>
 Testmiljö: Laptop, i webbläsare Chrome.<br>
-
+Analys: Vi måste fixa så vi håller sidan uppdaterad med information från bokningar via TimeEdit. Vi måste också fixa ett felmeddelande om  man bokar med ett användarnamn som inte är korrekt ifyllt.
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
@@ -24,19 +24,19 @@ Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 7| [Testfall 7 - Filtrera grupprum](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-7---filtrera-grupprum) | Att rummen filtreras efter vald "location"| Som väntat resultat | Godkänd | Manuellt
 2 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-2---tillg%C3%A4nglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-anv%C3%A4ndarnamn)| Det går att boka med vilket namn som helst så länge det är minst 4 tecken | Ej godkänd | Manuellt
 
-Analys: Vi måste fixa så vi håller sidan uppdaterad med information från bokningar via TimeEdit. Vi måste också fixa ett felmeddelande om  man bokar med ett användarnamn som inte är korrekt ifyllt.
-
 
 <br>
 Utförd 2018-04-26 
 Version av systemet: 1. (Handlebars, ej react)<br>
 Testmiljö: Laptop, i webbläsare Chrome. <br>
+Analys: Funkar bra.
+
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 9| [Testfall 9 - Avbryta bokning lyckas](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-9---avbryta-bokning-lyckas)| Rummet ska bli ledigt = bakgrundsfärgen ska ändras till grön och texten ska uppdateras till "Available"| Som förväntat| Godkänd | Manuellt
 
-Analys: Funkar bra.
+
 
 ### Buggar
 - 
