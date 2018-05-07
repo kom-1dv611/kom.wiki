@@ -22,6 +22,7 @@ x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
 2.2 | Visa schema för dagen| ej påbörjad| 3h | - | Lukas
 3.3 | Indikera när grupprum blir upptaget| påbörjad| 1h | - | Lukas
 Dokumentation | Ändra arkitektur diagram | Ej påbörjad | 1h | - | Jonas
+3 | Validering för att kolla ifall en bokning är expired eller ej | Ej påbörjad | 3h | - | Jonas
 Dokumentation | Testspecifikation och testrapport | påbörjad | 2h | - | Sofia
 Testning | Manuella tester | påbörjad | 4h | - | Sofia
 Dokumentation | Skriva analyser | påbörjad | 2h | - | Sofia
