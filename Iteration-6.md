@@ -2,45 +2,45 @@
 
 ### Iteration 6
 
-Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
-1 | Dokumentation | påbörjad | 3h | 1h | Alva, Sofia, Jonas
-x | Kundmöte | Slutförd | 1h | 1h | Alva, Sofia, Jonas
-x | Möte med gruppen| Slutförd | 1h | 1h | Alva, Sofia, Lukas
-x | Respons | slutförd | 2h | 1.5h | Alla
-x | Presentation | slutförd | 1h | 1h | Alla
-x | Förbereda presentation | Slutförd | 2h | 3h | Lukas, Jonas
-x | Skapa google presentation med bilder osv. | Slutförd | 1h | 1h | Jonas
-x | React tweaks / cleanup | Påbörjad | 3h | - | Lukas
-3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 11h | Alva
-3.4 | Göra klart skrapan information om grupprum| påbörjad | 3h | 0.5h | Sofia
-3.4 | Integrera informationsskrapan med nuvarande kodbas | Ej Påbörjad | 3h | - | Alva, Sofia, Jonas
-x | Research hur man konverterar till en app | Slutförd | 3h | 1h | Alva
-x | Mergea| Slutförd | 2h | 1h | Alva, Sofia, Lukas
-x | Testa så allt fungerar| Påbörjad | 3h | 2h | Alva, Sofia, Lukas
-2.4 | Testa på iPad | Ej påbörjad | 2h | 1.5h | Alva, Sofia
-1 | Uppdatera dokumentation efter feedback| Slutförd | 2h | 2h | Sofia
-1 | Skriva testfall | Påbörjad | 2h | 2.5h | Sofia
-3.1.1 | Ej dubbelboka grupprum | påbörjad | 2h | 3h | Sofia
-3.5 | Avbryta bokning| Påbörjad | 1h | 1h | Sofia
-3.6 | Hålla bokningsinformation uppdaterad och skicka ut till klienten | Påbörjad | 3h | 4h | Jonas
-x | Rensat package.json och felsökt npm install error (package-lock.json) | Slutförd| 1h | 1h | Jonas
-Dokumentation | Skapa ett nytt uppdaterat diagram över flödet och arkitekturen | Slutförd | 1h | 1h | Jonas
-Dokumentation | Konvertera projektplan och visionsdokumentet till markdown format till wikin | Slutförd | 1h | 1h | Jonas
+<sub>1 | <sub>Dokumentation | <sub>påbörjad | <sub>3h | <sub>1h | <sub>Alva, Sofia, Jonas
+<sub>x | <sub>Kundmöte | <sub>Slutförd |<sub> 1h | <sub>1h | <sub>Alva, Sofia, Jonas
+<sub>x |<sub> Möte med gruppen|<sub> Slutförd |<sub> 1h |<sub> 1h |<sub> Alva, Sofia, Lukas
+<sub>x | <sub>Respons | <sub>slutförd | <sub>2h | <sub>1.5h |<sub> Alla
+<sub>x | <sub>Presentation | <sub>slutförd |<sub> 1h |<sub> 1h |<sub> Alla
+<sub>x |<sub> Förbereda presentation | <sub>Slutförd | <sub>2h | <sub>3h |<sub> Lukas, Jonas
+<sub>x |<sub> Skapa google presentation med bilder osv. |<sub> Slutförd | <sub>1h |<sub> 1h | <sub>Jonas
+<sub>x | <sub>React tweaks / cleanup | <sub>Påbörjad | <sub>3h |<sub> - |<sub> Lukas
+<sub>3.4 |<sub> Göra klart skrapan information om grupprum<sub>| påbörjad | <sub>3h |<sub> 11h | <sub>Alva
+<sub>3.4 | G<sub>öra klart skrapan information om grupprum|<sub> påbörjad | <sub>3h |<sub> 0.5h |<sub> Sofia
+<sub>3.4 | <sub>Integrera informationsskrapan med nuvarande kodbas | <sub>Ej Påbörjad |<sub> 3h |<sub> - | <sub>Alva, Sofia, Jonas
+<sub>x | <sub>Research hur man konverterar till en app | <sub>Slutförd | <sub>3h |<sub> 1h |<sub> Alva
+<sub>x |<sub> Mergea| <sub>Slutförd | <sub>2h | <sub>1h | <sub>Alva, Sofia, Lukas
+<sub>x | <sub>Testa så allt fungerar|<sub> Påbörjad |<sub> 3h | <sub>2h |<sub> Alva, Sofia, Lukas
+<sub>2.4 | <sub>Testa på iPad | <sub>Ej påbörjad |<sub> 2h | <sub>1.5h |<sub> Alva, Sofia
+<sub>1 |<sub> Uppdatera dokumentation efter feedback|<sub> Slutförd |<sub> 2h |<sub> 2h |<sub> Sofia
+<sub>1 |<sub> Skriva testfall |<sub> Påbörjad |<sub> 2h |<sub> 2.5h | <sub>Sofia
+<sub>3.1.1 |<sub> Ej dubbelboka grupprum |<sub> påbörjad |<sub> 2h |<sub> 3h |<sub> Sofia
+<sub>3.5 |<sub> Avbryta bokning|<sub> Påbörjad |<sub> 1h |<sub> 1h |<sub> Sofia
+<sub>3.6 |<sub> Hålla bokningsinformation uppdaterad och skicka ut till klienten |<sub> Påbörjad |<sub> 3h |<sub> 4h |<sub> Jonas
+<sub>x |<sub> Rensat package.json och felsökt npm install error (package-lock.json) | <sub>Slutförd| <sub>1h | <sub>1h | <sub>Jonas
+<sub>Dokumentation | <sub>Skapa ett nytt uppdaterat diagram över flödet och arkitekturen | <sub>Slutförd | <sub>1h |<sub> 1h | <sub>Jonas
+<sub>Dokumentation | <sub>Konvertera projektplan och visionsdokumentet till markdown format till wikin | <sub>Slutförd |<sub> 1h | <sub>1h | <sub>Jonas
 
 
-**Skattad tid**: 38h
+<sub>**Skattad tid**: 38h
 
 
-**Samlad tidsrapport**
+<sub>**Samlad tidsrapport**
 
-Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+<sub>Iteration | <sub>Alva | <sub>Sofia | <sub>Jonas | <sub>Lukas | <sub>Totalt
 --- | --- | --- | --- | --- | --- 
-0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
-1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
-2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
-3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
-4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
-5 | 21.5 | 23 | 31.5 | 23 | 99
-6 | 22 | 19 | 15.5 | - | -
-Total tid | 90 | 88.5 | 98.5 | 67 | 285.5
+<sub>0 |<sub> 4.5 | <sub>4.5 | <sub>4.5 | <sub>4.5 |<sub> 18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 |<sub> 8.5 |<sub> 31
+<sub>2 |<sub> 6.5 | <sub>7.5 |<sub> 7.5 |<sub> 3 |<sub> 24.5
+<sub>3 | <sub>9.5 | <sub>9.5 | <sub>10.5 |<sub> 13 | <sub>42.5
+<sub>4 |<sub> 18.5 |<sub> 17.5 | <sub>21.5 |<sub> 15 |<sub> 69.5
+<sub>5 | <sub>21.5 | <sub>23 |<sub> 31.5 | <sub>23 |<sub> 99
+<sub>6 | <sub>22 |<sub> 19 |<sub> 15.5 | <sub>- | <sub>-
+<sub>Total tid |<sub> 90 | <sub>88.5 |<sub> 98.5 | <sub>67 | <sub>285.5
