@@ -20,7 +20,7 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 ID| Testfall
 --- | --- | 
 1 | [Testfall 1](#testfall-1---indikera-tillgänglighet-av-rum)
-1.1  | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning
+1.1  | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn)
 1.2 | Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum 
 1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
 1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
@@ -51,7 +51,7 @@ Krav som testas: 2.2
 1. Gå in på ett specifikt rum. <br>
 2. Se tillgänglighet av rum: Antingen "Available" eller "Unavailable".
 
-**[Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#Testfall-2----Tillganglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-anvandarnamn)**
+#### Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn]
 
 Krav som testas: 3.1, 3.6
 
