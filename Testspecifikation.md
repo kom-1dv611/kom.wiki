@@ -24,7 +24,7 @@ ID| Testfall
 1.2 | Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum 
 1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
 1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
-2 | Testfall 7 - Filtrera grupprum 
+2 | [Testfall 7 - Filtrera grupprum](#Testfall-7----Filtrera-grupprum)
 3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn 
 4 | Testfall 8 - information om grupprum 
 5 | Testfall 9 - Avbryta bokning lyckas, Testfall 10 - Avbryta bokning misslyckas 
@@ -44,7 +44,7 @@ ID| Beskrivning|
 
 ## Testfall manuella tester
 
-## [Testfall 1 - Indikera tillgänglighet av rum](#testfall-1----indikera-tillganglighet-av-rum)
+#### [Testfall 1 - Indikera tillgänglighet av rum](#testfall-1----indikera-tillganglighet-av-rum)
 
 Krav som testas: 2.2
 
@@ -94,7 +94,7 @@ Krav som testas: 3.3
 1. Gå till översikten för alla rum.
 2. När ett ledigt rum blir bokat ska det uppdateras till "Unavailable".
 
-**[Testfall 7 - Filtrera grupprum](#Testfall-7----Filtrera-grupprum)**
+#### [Testfall 7 - Filtrera grupprum](#Testfall-7----Filtrera-grupprum)
 
 Krav som testas: 2.3
 
