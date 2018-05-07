@@ -2,27 +2,27 @@
 
 ## Funktionella krav
 
-Krav | Beskrivning | Baskrav  | Status| Prioritet | Beroende
+<sub>Krav | <sub>Beskrivning | <sub>Baskrav  | <sub>Status| <sub>Prioritet | <sub>Beroende
 --- | --- | --- | --- | --- | --- 
-1 - Dokumentation| Skriva all dokumentation|-| Påbörjad | Hög | -
-2.1 - Användargränssnitt | Så få knapptryck som möjligt. |1 |Påbörjad | Hög | -
-2.2 - Användargränssnitt | Indikera tillgänglighet av rum | 1| Slutförd | Hög| 3.3
-2.3 - Användargränssnitt | Kunna filtrera grupprum|- | Slutförd  | Medium | -
-2.4 - Användargränssnitt | Anpassad till Ipad |- | Påbörjad  | Hög | -
-3.1 - Bokning | Boka med användarnamn|3 | Slutförd| Medium | - 
-3.3 - Bokning | Kunna se om ett grupprum är tillgängligt eller ej |2| Slutförd| Hög | -
-3.4 - Bokning | Kunna se information om grupprummet (ex. antal personer, projektor)|- | Påbörjad| Medium | -
-3.5 - Bokning | Kunna avbryta en bokning i förtid|- | Påbörjad| Hög | 3.1
-3.6 - Bokning | Hålla bokningsinformation uppdaterad|2 | Påbörjad| Hög | 3.3
-3.7 - Bokning | Se översikt över alla grupprum på LNU|2 | Slutförd| Hög | -
-3.8 - Bokning | Se dagens schema för ett specifikt rum|- | Påbörjad | Låg | -
-3.9 - Bokning | Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |4 | Ej Påbörjad | Hög | -
-3.10 - Bokning framåt i tiden | Kunna boka ett rum framåt i tiden|- | påbörjad | Låg | -
+<sub>1 - Dokumentation| <sub>Skriva all dokumentation|-| <sub>Påbörjad | <sub>Hög | -
+<sub>2.1 - Användargränssnitt | <sub>Så få knapptryck som möjligt. |<sub>1 |<sub>Påbörjad | <sub>Hög | -
+<sub>2.2 - Användargränssnitt | <sub>Indikera tillgänglighet av rum | <sub>1| <sub>Slutförd | <sub>Hög| <sub>3.3
+<sub>2.3 - Användargränssnitt | <sub>Kunna filtrera grupprum|- | <sub>Slutförd  | <sub>Medium | -
+<sub>2.4 - Användargränssnitt | <sub>Anpassad till Ipad |- | <sub>Påbörjad  | <sub>Hög | -
+<sub>3.1 - Bokning | <sub>Boka med användarnamn|<sub>3 | <sub>Slutförd|<sub> Medium | - 
+<sub>3.3 - Bokning | <sub>Kunna se om ett grupprum är tillgängligt eller ej |<sub>2| <sub>Slutförd| <sub>Hög | -
+<sub>3.4 - Bokning | Kunna se information om grupprummet (ex. antal personer, projektor)|- | <sub>Påbörjad| <sub>Medium | -
+<sub>3.5 - Bokning | <sub>Kunna avbryta en bokning i förtid|- | <sub>Påbörjad| <sub>Hög | <sub>3.1
+<sub>3.6 - Bokning | <sub>Hålla bokningsinformation uppdaterad|<sub>2 | <sub>Påbörjad| <sub>Hög | <sub>3.3
+<sub>3.7 - Bokning | <sub>Se översikt över alla grupprum på LNU|<sub>2 | <sub>Slutförd|<sub>Hög | -
+<sub>3.8 - Bokning | <sub>Se dagens schema för ett specifikt rum|- | <sub>Påbörjad | <sub>Låg | -
+<sub>3.9 - Bokning |<sub> Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |4 | <sub>Ej Påbörjad |<sub> Hög | -
+<sub>3.10 - Bokning framåt i tiden | <sub>Kunna boka ett rum framåt i tiden|- | <sub>påbörjad |<sub> Låg | -
 
 ## Kvalitétskrav
 
-Krav | Beskrivning | Baskrav | Status | Prioritet | Beroende
+<sub>Krav | <sub>Beskrivning | <sub>Baskrav | <sub>Status | <sub>Prioritet | <sub>Beroende
 --- | --- | --- | --- | --- | --- 
-4 - Design | Stilrent och minimalistisk design |1 | Påbörjad | Hög | -
-5 - Tester | Tester för alla use cases | -| Påbörjad | Låg | - 
+<sub>4 - Design | <sub>Stilrent och minimalistisk design |<sub>1 | <sub>Påbörjad |<sub> Hög | -
+<sub>5 - Tester |<sub> Tester för alla use cases | -| <sub>Påbörjad | <sub>Låg | - 
 
