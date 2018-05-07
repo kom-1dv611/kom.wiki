@@ -1,38 +1,38 @@
 ### Iteration 5
 
-Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. | <sub>Ansvar
 --- | --- | --- | --- | --- | ---
-x | Handledarmöte | Slutförd | 1h | 0.5h | Alla
-x | Dokumentation | påbörjad | 3h | 2h | Alva, Sofia, Jonas
-x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
-x | Kundmöte | Inställd | 1h | - | Alla
-3.4 | Skrapa ner information om grupprummet | Påbörjad| 10h | 17.5h | Sofia, Alva
-3.6 | Hålla bokningsinformation uppdaterat | Påbörjad | 7h | 13h | Jonas
-x | Refaktorering av backend | Påbörjad | 2h | 10h | Jonas
-x | Byta till React | Påbörjad| 10h | 19h |  Lukas
-x | Validate bugfix | Slutförd | 1h | 0.5h| Lukas
-x | Research låsa sidan | Påbörjad| 3h | 0.5h | Alva, Sofia
-2.4 | Anpassa och testa på Ipad | Ej påbörjad |3h | - | Alla
-x | Konvertera till app | Ej påbörjad| 3h | - | Alla
-3.3 | Bugfixes | Slutförd | 0.5h | 5h | Jonas
-x | Testning| Påbörjad | 0.5h | 1h | Alva, Sofia
-3.5 | Kunna avbryta en bokning i förtid| Påbörjad | 4h| 3h |  Sofia
-3.5 | Se schema för dagen| Påbörjad | 3h| 2.5h |  Sofia
-x | Testning| Påbörjad | 1h | 0.5 |  Sofia
-x | Bugg bokning| Slutförd | 1h | 1h |  Sofia
-x | Github release på den senaste "stabila" versionen | Slutförd | 1 | 1 | Jonas
+<sub>x | <sub>Handledarmöte | <sub>Slutförd |<sub> 1h | <sub>0.5h |<sub> Alla
+<sub>x |<sub> Dokumentation | <sub>påbörjad |<sub> 3h |<sub> 2h |<sub> Alva, Sofia, Jonas
+<sub>x |<sub> Gruppmöte, planera veckan | <sub>Slutförd | <sub>1h | <sub>1h | <sub>Alla
+<sub>x | <sub>Kundmöte |<sub> Inställd |<sub> 1h | <sub>- | <sub>Alla
+<sub>3.4 | <sub>Skrapa ner information om grupprummet | <sub>Påbörjad| <sub>10h | <sub>17.5h | <sub>Sofia, Alva
+<sub>3.6 |<sub> Hålla bokningsinformation uppdaterat |<sub> Påbörjad |<sub> 7h |<sub> 13h | <sub>Jonas
+<sub>x |<sub> Refaktorering av backend | <sub>Påbörjad | <sub>2h |<sub> 10h | <sub>Jonas
+<sub>x | <sub>Byta till React |<sub> Påbörjad|<sub> 10h |<sub> 19h |<sub>  Lukas
+<sub>x | <sub>Validate bugfix |<sub> Slutförd |<sub> 1h | <sub>0.5h|<sub> Lukas
+<sub>x |<sub> Research låsa sidan | <sub>Påbörjad|<sub> 3h |<sub> 0.5h |<sub> Alva, Sofia
+<sub>2.4 | <sub>Anpassa och testa på Ipad | <sub>Ej påbörjad |<sub>3h | <sub>- | <sub>Alla
+<sub>x | <sub>Konvertera till app |<sub> Ej påbörjad| <sub>3h |<sub> - |<sub> Alla
+<sub>3.3 | <sub>Bugfixes | <sub>Slutförd | <sub>0.5h | <sub>5h | <sub>Jonas
+<sub>x | <sub>Testning| <sub>Påbörjad | <sub>0.5h | <sub>1h | <sub>Alva, Sofia
+<sub>3.5 | <sub>Kunna avbryta en bokning i förtid| <sub>Påbörjad |<sub> 4h|<sub> 3h | <sub> Sofia
+<sub>3.5 | <sub>Se schema för dagen| Påbörjad |<sub> 3h|<sub> 2.5h |<sub>  Sofia
+<sub>x |<sub> Testning|<sub> Påbörjad |<sub> 1h |<sub> 0.5 |<sub>  Sofia
+<sub>x | <sub>Bugg bokning| <sub>Slutförd | <sub>1h |<sub> 1h |<sub>  Sofia
+<sub>x |<sub> Github release på den senaste "stabila" versionen |<sub> Slutförd |<sub> 1 | <sub>1 |<sub> Jonas
 
-**Skattad tid**: 53h
+<sub>**Skattad tid**: 53h
 
 
-**Samlad tidsrapport**
+<sub>**Samlad tidsrapport**
 
-Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+<sub>Iteration | <sub>Alva | <sub>Sofia | <sub>Jonas | <sub>Lukas | <sub>Totalt
 --- | --- | --- | --- | --- | --- 
-0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
-1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
-2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
-3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
-4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
-5 | 21.5 | 23 | 31.5 | - | -
-Total tid | 68 | 69.5 | 83 | 44 | 186.5
+<sub>0 | <sub>4.5 | <sub>4.5 | <sub>4.5 |<sub> 4.5 |<sub> 18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 |<sub> 8.5 |<sub> 31
+<sub>2 | <sub>6.5 | <sub>7.5 | <sub>7.5 |<sub> 3 | <sub>24.5
+<sub>3 |<sub> 9.5 | <sub>9.5 |<sub> 10.5 | <sub>13 |<sub> 42.5
+<sub>4 | <sub>18.5 |<sub> 17.5 | <sub>21.5 | <sub>15 | <sub>69.5
+<sub>5 |<sub> 21.5 |<sub> 23 | <sub>31.5 |<sub> - |<sub> -
+<sub>Total tid |<sub> 68 |<sub> 69.5 |<sub> 83 |<sub> 44 | <sub>186.5
