@@ -87,4 +87,22 @@
  | |Summa|22|
  | |Tid totalt i projektet|69.5|
 
+**Iteration 6**
 
+|Uppgift|kommentar|Tid|
+|-------|------|----------:|
+|Gruppmöte|Planera veckan|1|
+|Dokumentation|Uppdatera dokumentationen|3|
+|Kundmöte|Möte med kund|1|
+|Respons|Respons elaboration|1.5|
+|Presentation|Delta på presentation av elaboration|1|
+|Skrapa information|Skrapa information om grupprum|0.5|
+|Mergea|Mergea master/backend/ln222pd-dev|1|
+|Testa så allt funkar|Testa så allt funkar efter merge|2|
+|Testa på Ipad|Testa applikationen på Ipad|1.5|
+|Testfall|Skriva testfall|2.5|
+|Bokning|Ej dubbelboka grupprum|3|
+|Avbryta bokning|Avbryta bokning|1|
+|…|…|…|
+ | |Summa|19|
+ | |Tid totalt i projektet|88.5|

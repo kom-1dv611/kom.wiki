@@ -14,7 +14,8 @@
   * [Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3)  
   * [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4)  
   * [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5)  
-  * [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)  
+  * [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6) 
+  * [Iteration 7](https://github.com/kom-1dv611/kom/wiki/Iteration-7) 
 * **[Personliga tidsrapporter](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport-(Personlig))**
 
   * [Alva](https://github.com/sofiabjorkesjo/kom/wiki/Tidsrapport-Alva)

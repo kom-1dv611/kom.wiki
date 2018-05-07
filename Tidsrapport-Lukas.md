@@ -80,9 +80,14 @@ Gruppmöte|Möte med gruppen|60 minuter
 Dokumentation|Wiki edits|60 minuter
 Mindre react edits|bugfix| 30 minuter
 Merge||60 minuter
-Uppdatera dokumentation efter feedback|0|30 minuter
+Uppdatera dokumentation efter feedback||30 minuter
 Ikoner till rum sidan|| 30 minuter
 Feedback|til referensgrupp|90 minuter
-Kundmöre|Möte med ted|60 minuter
+Design Update||240 minuter
+Presentation||60 minuter
+Presentation Förberedning||240 minuter
+Request fix|bug|30 minuter
+Book now/later|Omkodning pga design rework|180 minuter
+Cancel||60 minuter
 --- | --- | ---
-Summa: | 7 | timmar
+Summa: | 19.5 | timmar

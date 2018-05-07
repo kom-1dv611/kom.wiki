@@ -50,8 +50,11 @@ Utvecklingsmiljön som vi använder oss av Visual Studio Code.
 I projektet har vi en Web API Server som ansvarar över bokningar, scheman etc. för grupprum som klienten kommunicerar med.
 
 ## Starta applikationen
-1. Klona ner repot.
-2. Skriv npm install
-3. Starta genom att skriva node app.js
+
+1. Klona repositoriet
+2. cd till repositoriet
+3. Kör ```npm install```
+4. Starta applikationen med ```npm run kom```
+
 
 
