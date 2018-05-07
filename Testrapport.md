@@ -19,10 +19,10 @@ Testmiljö: Laptop, i webbläsare Chrome.<br>
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
-2 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn)| Texten visar unavailable och bakgrunden är röd| Texten visar unavailable och bakgrunden är röd. (funkar dock bara om vi bokar ett rum själva, inte om någon annan bokar ett rum via TimeEdit) | Delvis godkänd | Manuellt
-6| [Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt](#testfall-6---tillgänglighet-ska-uppdateras-vid-upptaget-rum-på-översikt) |Att det står "in use" på rummet| Som väntat men det fungar endast när vi bokar själva, inte om någon annan bokar via timeEdit | Delvis godkänd | Manuellt
-7| [Testfall 7 - Filtrera grupprum](#testfall-7---filtrera-grupprum) | Att rummen filtreras efter vald "location"| Som väntat resultat | Godkänd | Manuellt
-2 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn)| Det går att boka med vilket namn som helst så länge det är minst 4 tecken | Ej godkänd | Manuellt
+2 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-2---tillg%C3%A4nglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-anv%C3%A4ndarnamn)| Texten visar unavailable och bakgrunden är röd| Texten visar unavailable och bakgrunden är röd. (funkar dock bara om vi bokar ett rum själva, inte om någon annan bokar ett rum via TimeEdit) | Delvis godkänd | Manuellt
+6| [Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-6---tillg%C3%A4nglighet-ska-uppdateras-vid-upptaget-rum-p%C3%A5-%C3%B6versikt) |Att det står "in use" på rummet| Som väntat men det fungar endast när vi bokar själva, inte om någon annan bokar via timeEdit | Delvis godkänd | Manuellt
+7| [Testfall 7 - Filtrera grupprum](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-7---filtrera-grupprum) | Att rummen filtreras efter vald "location"| Som väntat resultat | Godkänd | Manuellt
+2 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-2---tillg%C3%A4nglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-anv%C3%A4ndarnamn)| Det går att boka med vilket namn som helst så länge det är minst 4 tecken | Ej godkänd | Manuellt
 
 Analys: 
 
@@ -34,7 +34,7 @@ Testmiljö: Laptop, i webbläsare Chrome. <br>
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
-9| [Testfall 9 - Avbryta bokning lyckas](#testfall-9---avbryta-bokning-lyckas)| Rummet ska bli ledigt = bakgrundsfärgen ska ändras till grön och texten ska uppdateras till "Available"| Som förväntat| Godkänd | Manuellt
+9| [Testfall 9 - Avbryta bokning lyckas](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-9---avbryta-bokning-lyckas)| Rummet ska bli ledigt = bakgrundsfärgen ska ändras till grön och texten ska uppdateras till "Available"| Som förväntat| Godkänd | Manuellt
 
 Analys: 
 
