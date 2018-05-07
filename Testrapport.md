@@ -25,6 +25,7 @@ Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 
 
 <br>
+
 _Utförd 2018-04-26_ <br>
 **Version av systemet:** 1. (Handlebars, ej react)<br>
 **Testmiljö:** Laptop, i webbläsare Chrome. <br>
