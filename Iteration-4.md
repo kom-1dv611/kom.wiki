@@ -1,40 +1,40 @@
 ### Iteration 4
 
-Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. |<sub> Verklig tid / pers. | <sub>Ansvar
 --- | --- | --- | --- | --- | ---
-x | Handledarmöte | Slutförd | 1h | 0.5 | Alla
-x | Gruppmöte, planera veckan | Slutförd | 1h | 1h | Alla
-x | Förbereda presentation | Slutförd | 1h | 1.5h | Alla
-x | Presentation Inception | Slutförd | 1h | 1h | Alla
-3.3 | Se om alla grupprum är bokade eller ej (Hantering med databas) | Påbörjad | 4h | 12.5h | Jonas
-3.3 | Se om alla grupprum är bokade eller ej | Påbörjad | 4h | 4h | Alva
-3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 5h | Alva
-3.3 | Se om specifikt grupprum är bokat eller ej | Påbörjad | 4h | 6.5h | Sofia
-3.3 | Se vilken tid som grupprummet blir ledigt | Slutförd| 0.5h | 1.5h | Jonas
-4 | Lägg till logga och ikoner på klienten| Slutförd | 2h | 0.5h | Lukas
-4 | Ändra bakgrundsfärg | Slutförd | 2h | 1h | Lukas
-2 | Skicka input till server| Slutförd| 4h | 4h | Lukas
-3.6 | Uppdatera schemat var femte minut| Ej påbörjad | 2h | - | Alva, Sofia, Jonas
-3.1 | Validera bokning| Påbörjad | 2h | 4h | Alva, Sofia
-3.1 | Lägga in felmeddelande vid bokning| Påbörjad | 2h | 0.5h | Alva, Sofia
-4 | Anpassa till Ipad | Ej påbörjad | 3h | - | Alla
-x | Dokumentation| Påbörjad | 3h | 1h | Alla
-5 | Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| påbörjad | 3h | 0.5h | Sofia, Jonas
-Planering | Planering inför iteration 5 | Slutförd | 3h | 1.5h | Sofia, Jonas
-4 | Hitta en ny text font | Slutförd | 0.5h | 0.5h | Lukas
-x | Göra diagram över arkitekturen | Påbörjad | 0.5h | 1h | Jonas
+<sub>x | <sub>Handledarmöte | <sub>Slutförd |<sub> 1h |<sub> 0.5 |<sub> Alla
+<sub>x |<sub> Gruppmöte, planera veckan |<sub> Slutförd |<sub> 1h |<sub> 1h |<sub> Alla
+<sub>x | <sub>Förbereda presentation | <sub>Slutförd | <sub>1h |<sub> 1.5h |<sub> Alla
+<sub>x |<sub> Presentation Inception |<sub> Slutförd |<sub> 1h |<sub> 1h |<sub> Alla
+<sub>3.3 |<sub> Se om alla grupprum är bokade eller ej (Hantering med databas) |<sub> Påbörjad |<sub> 4h |<sub> 12.5h | <sub>Jonas
+<sub>3.3 |<sub> Se om alla grupprum är bokade eller ej |<sub> Påbörjad |<sub> 4h |<sub>4h |<sub> Alva
+<sub>3.3 |<sub> Se om specifikt grupprum är bokat eller ej | <sub>Påbörjad |<sub> 4h |<sub> 5h |<sub> Alva
+<sub>3.3 |<sub> Se om specifikt grupprum är bokat eller ej |<sub> Påbörjad | <sub>4h | <sub>6.5h |<sub> Sofia
+<sub>3.3 |<sub> Se vilken tid som grupprummet blir ledigt |<sub> Slutförd| <sub>0.5h | <sub>1.5h |<sub> Jonas
+<sub>4 |<sub> Lägg till logga och ikoner på klienten| <sub>Slutförd |<sub> 2h |<sub> 0.5h |<sub> Lukas
+<sub>4 | <sub>Ändra bakgrundsfärg |<sub> Slutförd |<sub> 2h |<sub> 1h |<sub> Lukas
+<sub>2 |<sub> Skicka input till server|<sub> Slutförd|<sub> 4h |<sub> 4h |<sub> Lukas
+<sub>3.6 |<sub> Uppdatera schemat var femte minut| <sub>Ej påbörjad |<sub> 2h | <sub>- |<sub> Alva, Sofia, Jonas
+<sub>3.1 | <sub>Validera bokning| <sub>Påbörjad |<sub> 2h | <sub>4h | <sub>Alva, Sofia
+<sub>3.1 |<sub> Lägga in felmeddelande vid bokning|<sub> Påbörjad |<sub> 2h |<sub> 0.5h | <sub>Alva, Sofia
+<sub>4 |<sub> Anpassa till Ipad |<sub> Ej påbörjad |<sub> 3h |<sub> - |<sub> Alla
+<sub>x |<sub> Dokumentation|<sub> Påbörjad |<sub> 3h |<sub> 1h |<sub> Alla
+<sub>5 | <sub>Tester och testplan (ex. automatiskt test för att se om alla grupprum har hämtats)| <sub>påbörjad |<sub> 3h |<sub> 0.5h |<sub> Sofia, Jonas
+<sub>Planering |<sub> Planering inför iteration 5 | <sub>Slutförd |<sub> 3h | <sub>1.5h |<sub> Sofia, Jonas
+<sub>4 | <sub>Hitta en ny text font |<sub> Slutförd | <sub>0.5h |<sub> 0.5h |<sub> Lukas
+<sub>x |<sub> Göra diagram över arkitekturen | <sub>Påbörjad |<sub> 0.5h | <sub>1h |<sub> Jonas
 
 
-**Skattad tid**: 45.5h
+<sub>**Skattad tid**: 45.5h
 
 
-**Samlad tidsrapport**
+<sub>**Samlad tidsrapport**
 
-Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+<sub>Iteration | <sub>Alva |<sub> Sofia | <sub>Jonas | <sub>Lukas | <sub>Totalt
 --- | --- | --- | --- | --- | --- 
-0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
-1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
-2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
-3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
-4 | 18.5 | 17.5 | 18.5 | 21.5 | 69.5
-Total tid | 46.5 | 46.5 | 51.5 | 44 | 186.5
+<sub>0 | <sub>4.5 | <sub>4.5 | <sub>4.5 | <sub>4.5 |<sub> 18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 |<sub> 8.5 | <sub>31
+<sub>2 |<sub> 6.5 | <sub>7.5 |<sub> 7.5 | <sub>3 |<sub> 24.5
+<sub>3 |<sub> 9.5 | <sub>9.5 | <sub>10.5 | <sub>13 |<sub> 42.5
+<sub>4 |<sub> 18.5 | <sub>17.5 | <sub>18.5 | <sub>21.5 | <sub>69.5
+<sub>Total tid | <sub>46.5 | <sub>46.5 | <sub>51.5 |<sub> 44 | <sub>186.5
