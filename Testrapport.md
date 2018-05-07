@@ -1,7 +1,7 @@
 # Testrapport
 
 Utförd 2018-04-19 <br>
-Version av systemet: 1. <br>
+Version av systemet: 1 (Handlebars, ej react) <br>
 Testmiljö: Laptop, i webbläsare Chrome.
 
 
@@ -9,11 +9,11 @@ Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 1 | [Testfall 1 - Indikera tillgänglighet av rum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---indikera-tillg%C3%A4nglighet-av-rum)   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
 
-Analys: 
+Analys: Funkar bra.
 
 <br>
 Utförd 2018-04-24
-Version av systemet: 1. <br>
+Version av systemet: 1. (Handlebars, ej react) <br>
 Testmiljö: Laptop, i webbläsare Chrome.<br>
 
 
@@ -28,8 +28,8 @@ Analys:
 
 
 <br>
-Utförd 2018-04-26
-Version av systemet: 1. <br>
+Utförd 2018-04-26 
+Version av systemet: 1. (Handlebars, ej react)<br>
 Testmiljö: Laptop, i webbläsare Chrome. <br>
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
