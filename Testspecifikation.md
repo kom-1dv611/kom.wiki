@@ -19,12 +19,12 @@ Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pus
 
 ID| Testfall
 --- | --- | 
-1 | <sub>[Testfall 1 -Indikera tillgänglighet av rum](https://github.com/kom-1dv611/kom/wiki/Testspecifikation/#testfall-1----indikera-tillganglighet-av-rum)</sub>
+1 | Testfall 1 -Indikera tillgänglighet av rum
 1.1  | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning
 1.2 | Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum 
 1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
 1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
-2 | [Testfall 7 - Filtrera grupprum](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-7---filtrera-grupprumm)
+2 | Testfall 7 - Filtrera grupprum
 3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn 
 4 | Testfall 8 - information om grupprum 
 5 | Testfall 9 - Avbryta bokning lyckas, Testfall 10 - Avbryta bokning misslyckas 
