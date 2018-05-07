@@ -1,5 +1,7 @@
 ### Analys av föregående iteration
 
+Skicka med value från cancelButton knappen så vi vet om det är det som postas från klienten.
+
 ### Iteration 7
 
 Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
