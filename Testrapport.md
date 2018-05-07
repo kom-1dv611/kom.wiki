@@ -1,17 +1,19 @@
 # Testrapport
 
-Utförd 2018-04-19
-Version av systemet: 1.
+Utförd 2018-04-19 <br>
+Version av systemet: 1. <br>
 Testmiljö: Laptop, i webbläsare Chrome.
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 1 | [Testfall 1 - Indikera tillgänglighet av rum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---indikera-tillg%C3%A4nglighet-av-rum)   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
 
-Kommentar: 
+Analys: 
 
 <br>
 Utförd 2018-04-24
+Version av systemet: 1. <br>
+Testmiljö: Laptop, i webbläsare Chrome.
 
 Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
@@ -20,12 +22,19 @@ Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av t
 2 - Filtrera grupprum | 1. Starta applikationen <br> 2. Välj önskad "location" i dropdown menyn uppe till höger på sidan <br> 3. Kolla så att rummen filtreras efter vald "location" | Att rummen filtreras efter vald "location"| Som väntat resultat | Godkänd | Manuellt
 3 - Boka med användarnamn| 1. Välj önskat rum <br> 2. välj tid och klicka confirm <br> 3. fyll i användarnamn | Att man endast ska kunna boka med lnu-användarnamn| Det går att boka med vilket namn som helst så länge det är minst 4 tecken | Ej godkänd | Manuellt
 
+Analys: 
+
+
 <br>
 Utförd 2018-04-26
+Version av systemet: 1. <br>
+Testmiljö: Laptop, i webbläsare Chrome.
 
 Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
 5 - Kunna avbryta bokning i förtid| 1. Gå in på ett specifikt rum. <br> 2. Välj tid att boka. <br> 3. Klicka på "Confirm". <br> 4. Fyll i användarnamn och klicka på "Book room". <br> 5. Klicka på "Cancel booking" | Rummet ska bli ledigt = bakgrundsfärgen ska ändras till grön och texten ska uppdateras till "Available"| Som förväntat| Godkänd | Manuellt
+
+Analys: 
 
 ### Buggar
 - 
