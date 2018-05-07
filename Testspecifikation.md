@@ -23,11 +23,11 @@ ID| Testfall
 1.1  | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn)
 1.2 | [Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum](#testfall-4---tillgänglighet-ska-uppdateras-vid-ledigt-rum)
 1.3  | [Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt](#testfall-5---tillgänglighet-ska-uppdateras-vid-ledigt-rum-på-översikt)
-1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
-2 | Testfall 7 - Filtrera grupprum
-3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, [Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#testfall-3---bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-användarnamn)
-4 | Testfall 8 - information om grupprum 
-5 | Testfall 9 - Avbryta bokning lyckas, Testfall 10 - Avbryta bokning misslyckas 
+1.4  | [Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt](#testfall-6---tillgänglighet-ska-uppdateras-vid-upptaget-rum-på-översikt) 
+2 | [Testfall 7 - Filtrera grupprum](#testfall-7---filtrera-grupprum)
+3 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn), [Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#testfall-3---bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-användarnamn)
+4 | [Testfall 8 - information om grupprum](#testfall-8---Information-om-grupprum)
+5 | [Testfall 9 - Avbryta bokning lyckas](#testfall-9---avbryta-bokning-lyckas)
 6| Testfall 11 - Schema för grupprum 
 7 | Testfall 12 - Boka rum framåt i tiden 
 7.1  | Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter, Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden
@@ -87,14 +87,14 @@ Krav som testas: 3.3
 1. Gå till översikten för alla rum.
 2. När ett bokat rum blir tillgängligt ska det uppdateras till "Available".
 
-**[Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt](#Testfall-6----Tillganglighet-ska-uppdateras-vid-upptaget-rum-pa-oversikt)**
+#### Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt
 
 Krav som testas: 3.3
 
 1. Gå till översikten för alla rum.
 2. När ett ledigt rum blir bokat ska det uppdateras till "Unavailable".
 
-#### [Testfall 7 - Filtrera grupprum](#Testfall-7----Filtrera-grupprum)
+#### Testfall 7 - Filtrera grupprum
 
 Krav som testas: 2.3
 
@@ -102,7 +102,7 @@ Krav som testas: 2.3
 2. Välj en "Location".
 3. Det ska bara visas grupprum som är på den platsen.
 
-**[Testfall 8 - information om grupprum](#Testfall-8----Information-om-grupprum)**
+#### Testfall 8 - information om grupprum
 
 Krav som testas: 3.4
 
