@@ -104,3 +104,13 @@ Research | Research hur man konverterar till en app | 1
 | | Summa | 22
 | | Tid sedan föregående iteration | 68
 | | Total tid i projektet | 90
+
+**Iteration 7, Vecka 19**
+
+Krav | Uppgift | Tid(h)
+--- | --- | --- 
+3.4 | Skrapa information om grupprum | 3
+... | ... | ... 
+| | Summa | -
+| | Tid sedan föregående iteration | 90
+| | Total tid i projektet | 90
