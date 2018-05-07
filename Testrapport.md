@@ -14,7 +14,7 @@ Analys:
 <br>
 Utförd 2018-04-24
 Version av systemet: 1. <br>
-Testmiljö: Laptop, i webbläsare Chrome.
+Testmiljö: Laptop, i webbläsare Chrome.<br>
 
 
 Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av test
@@ -30,7 +30,7 @@ Analys:
 <br>
 Utförd 2018-04-26
 Version av systemet: 1. <br>
-Testmiljö: Laptop, i webbläsare Chrome.
+Testmiljö: Laptop, i webbläsare Chrome. <br>
 
 Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
