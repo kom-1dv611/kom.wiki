@@ -44,7 +44,7 @@ ID| Beskrivning|
 
 ## Testfall manuella tester
 
-**[Testfall 1 - Indikera tillgänglighet av rum](#testfall-1----indikera-tillganglighet-av-rum)**
+## [Testfall 1 - Indikera tillgänglighet av rum](#testfall-1----indikera-tillganglighet-av-rum)
 
 Krav som testas: 2.2
 
