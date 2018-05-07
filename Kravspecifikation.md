@@ -11,7 +11,7 @@
 <sub>2.4 - Användargränssnitt | <sub>Anpassad till Ipad |- | <sub>Påbörjad  | <sub>Hög | -
 <sub>3.1 - Bokning | <sub>Boka med användarnamn|<sub>3 | <sub>Slutförd|<sub> Medium | - 
 <sub>3.3 - Bokning | <sub>Kunna se om ett grupprum är tillgängligt eller ej |<sub>2| <sub>Slutförd| <sub>Hög | -
-<sub>3.4 - Bokning | Kunna se information om grupprummet (ex. antal personer, projektor)|- | <sub>Påbörjad| <sub>Medium | -
+<sub>3.4 - Bokning | <sub>Kunna se information om grupprummet (ex. antal personer, projektor)|- | <sub>Påbörjad| <sub>Medium | -
 <sub>3.5 - Bokning | <sub>Kunna avbryta en bokning i förtid|- | <sub>Påbörjad| <sub>Hög | <sub>3.1
 <sub>3.6 - Bokning | <sub>Hålla bokningsinformation uppdaterad|<sub>2 | <sub>Påbörjad| <sub>Hög | <sub>3.3
 <sub>3.7 - Bokning | <sub>Se översikt över alla grupprum på LNU|<sub>2 | <sub>Slutförd|<sub>Hög | -
