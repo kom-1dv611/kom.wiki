@@ -2,7 +2,7 @@
 
 _Utförd 2018-04-19_ <br>
 **Version av systemet:** 1 (Handlebars, ej react) <br>
-**Testmiljö:** Laptop, i webbläsare Chrome.
+**Testmiljö:** Laptop, i webbläsare Chrome.<br>
 **Analys:** Funkar bra. 
 
 Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
