@@ -26,7 +26,7 @@ ID| Testfall
 1.4  | [Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt](#testfall-6---tillgänglighet-ska-uppdateras-vid-upptaget-rum-på-översikt) 
 2 | [Testfall 7 - Filtrera grupprum](#testfall-7---filtrera-grupprum)
 3 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn), [Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#testfall-3---bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-användarnamn)
-4 | [Testfall 8 - information om grupprum](#testfall-8---Information-om-grupprum)
+4 | [Testfall 8 - information om grupprum](#testfall-8---information-om-grupprum)
 5 | [Testfall 9 - Avbryta bokning lyckas](#testfall-9---avbryta-bokning-lyckas)
 6| Testfall 11 - Schema för grupprum 
 7 | Testfall 12 - Boka rum framåt i tiden 
@@ -109,7 +109,7 @@ Krav som testas: 3.4
 1. Gå till ett specifikt rum.
 2. Det ska visas ikoner som visar vilken utrustning som finns i just det grupprummet.
 
-**[Testfall 9 - Avbryta bokning lyckas](#Testfall-9----Avbryta-bokning-lyckas)**
+#### Testfall 9 - Avbryta bokning lyckas
 
 Krav som testas: 3.5
 
@@ -118,7 +118,7 @@ Krav som testas: 3.5
 3. Fyll i samma användarnamn som du bokade rummet med.
 4. Bokningen av rummet ska avbrytas.
 
-**[Testfall 10 - Avbryta bokning misslyckas](#Testfall-10----Avbryta-bokning-misslyckas)**
+#### Testfall 10 - Avbryta bokning misslyckas
 
 Krav som testas: 3.5
 
