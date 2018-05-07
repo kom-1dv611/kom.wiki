@@ -3,9 +3,9 @@
 
 Utförd 2018-04-19
 
-Testfall | Teststeg| Förväntat resultat | Verkligt resultat| Status | Typ av test
+Testfall | Namn| Förväntat resultat | Verkligt resultat| Status | Typ av test
 --- | --- | --- | --- | --- | --- 
-1 - Tillgänglighet av specifikt rum | 1. Gå in på ett rum <br> 2. Se tillgänglighet av rum   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
+1 | [Testfall 1 - Indikera tillgänglighet av rum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---indikera-tillg%C3%A4nglighet-av-rum)   | Ledigt = grön bakgrund och texten Available| Rummet indikerar att det är ledigt | Godkänd | Manuellt
 
 <br>
 Utförd 2018-04-24
