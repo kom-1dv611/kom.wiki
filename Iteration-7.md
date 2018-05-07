@@ -9,6 +9,8 @@ x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| ej påbörjad | 1h | - | Alla
 x | Handledarmöte| ej påbörjad| 1h | - | Alla
 x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
+3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
+3.5 | Avbryta bokning| påbörjad| 2h | - | Sofia
 3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
 3.4 | Skrapa information om grupprum| påbörjad| 2h | - | Alva, Sofia
 3.1.1 | Kolla så vi inte dubbelbokar rum| ej påbörjad| 4h | - | Alva, Sofia, Jonas
@@ -16,13 +18,13 @@ x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
 4 | Design| påbörjad| 10h | - | Lukas
 2.2 | Visa schema för dagen| ej påbörjad| 3h | - | Lukas
 3.3 | Indikera när grupprum blir upptaget| påbörjad| 1h | - | Lukas
-Dokumentation | Ändra arkitektur diagram | Ej påbörjad | 1 | - | Jonas
-Dokumentation | Testspecifikation och testrapport | påbörjad | 2 | - | Sofia
-Testning | Manuella tester | påbörjad | 4 | - | Sofia
-Dokumentation | Skriva analyser | påbörjad | 2 | - | Sofia
-3 | En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) | Ej påbörjad | 2 | - | Jonas
+Dokumentation | Ändra arkitektur diagram | Ej påbörjad | 1h | - | Jonas
+Dokumentation | Testspecifikation och testrapport | påbörjad | 2h | - | Sofia
+Testning | Manuella tester | påbörjad | 4h | - | Sofia
+Dokumentation | Skriva analyser | påbörjad | 2h | - | Sofia
+3 | En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) | Ej påbörjad | 2h | - | Jonas
 
-**Skattad tid**: 35h
+**Skattad tid**: 55h
 
 
 **Samlad tidsrapport**
