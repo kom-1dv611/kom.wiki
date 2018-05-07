@@ -28,9 +28,10 @@ ID| Testfall
 3 | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn), [Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#testfall-3---bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-användarnamn)
 4 | [Testfall 8 - information om grupprum](#testfall-8---information-om-grupprum)
 5 | [Testfall 9 - Avbryta bokning lyckas](#testfall-9---avbryta-bokning-lyckas)
-6| Testfall 11 - Schema för grupprum 
-7 | Testfall 12 - Boka rum framåt i tiden 
-7.1  | Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter, Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden
+5.1 | [Testfall 10 - - Avbryta bokning misslyckas](#testfall-10---avbryta-bokning-misslyckas)
+6| [Testfall 11 - Schema för grupprum](#testfall-11---schema-för-grupprum)
+7 | [Testfall 12 - Boka rum framåt i tiden](#testfall-12---boka-rum-framåt-i-tiden)
+7.1  | [Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter](#testfall-13---rummet-ska-bli-bokningsbart-om-man-inte-loggar-in-med-sitt-användarnamn-efter-15-minuter), [Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden](#testfall-14---logga-in-med-användarnamn-inom-15-minuter-på-en-bokning-som-du-bokat-framåt-i-tiden)
 
 **Test suits användartester**
 
@@ -128,7 +129,7 @@ Krav som testas: 3.5
 4. Felmeddelande ska visas.
 5. Bokningen ska inte avbrytas.
 
-**[Testfall 11 - Schema för grupprum](#Testfall-11----Schema-for-grupprum)**
+#### Testfall 11 - Schema för grupprum
 
 Krav som testas: 3.8
 
@@ -136,7 +137,7 @@ Krav som testas: 3.8
 2. Klicka på kalenderikonen.
 3. Dagens schema för rummet ska visas.
 
-**[Testfall 12 - Boka rum framåt i tiden](#Testfall-12----Boka-rum-framat-i-tiden)**
+#### Testfall 12 - Boka rum framåt i tiden
 
 Krav som testas: 3.10
 
@@ -145,7 +146,7 @@ Krav som testas: 3.10
 3. Klicka på "Confirm" och fyll i ditt användarnamn.
 4. Bokningen ska sparas.
 
-**[Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter](#Testfall-13----Rummet-ska-bli-bokningsbart-om-man-inte-loggar-in-med-sitt-anvandarnamn-efter-15-minuter)**
+#### Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter
 
 Krav som testas: 3.9
 
@@ -153,7 +154,7 @@ Krav som testas: 3.9
 2. När det aktuella bokningen är: logga inte in med ditt användarnamn.
 3. Bokningen tas bort och rummet ska bli bokningsbart igen.
 
-**[Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden](#Testfall-13----Logga-in-med-anvandarnamn-inom-15-minuter-pa-en-bokning-som-du-bokat-framat-i-tiden)**
+#### Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden
 
 Krav som testas: 3.9
 
