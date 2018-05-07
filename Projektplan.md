@@ -51,7 +51,7 @@ För dokumentation kommer vi använda oss utav GitHub Wiki och Google Docs.
 <sub>16 | <sub>Elaboration | <sub>[Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4) |
 <sub>17 | <sub>Elaboration | <sub>[Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5) |
 <sub>18 | <sub>Construction | <sub>[Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)  | <sub>Ja
-<sub>19 | <sub>Construction | <sub>Iteration 7 |
+<sub>19 | <sub>Construction | <sub>[Iteration 7](https://github.com/kom-1dv611/kom/wiki/Iteration-7) |
 <sub>20 | <sub>Construction | <sub>Iteration 8 |
 <sub>21 | <sub>Transition | <sub>Iteration 9 |
 <sub>22 |<sub> Transition | <sub>Iteration 10 |
