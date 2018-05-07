@@ -21,8 +21,8 @@ ID| Testfall
 --- | --- | 
 1 | [Testfall 1](#testfall-1---indikera-tillgänglighet-av-rum)
 1.1  | [Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn](#testfall-2---tillgänglighet-av-rum-ska-uppdateras-vid-bokning-med-korrekt-ifyllt-användarnamn)
-1.2 | Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum 
-1.3  | Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt 
+1.2 | [Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum](#testfall-4---tillgänglighet-ska-uppdateras-vid-ledigt-rum)
+1.3  | [Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt](#testfall-5---tillgänglighet-ska-uppdateras-vid-ledigt-rum-på-översikt)
 1.4  | Testfall 6 - Tillgänglighet ska uppdateras vid upptaget rum på översikt 
 2 | Testfall 7 - Filtrera grupprum
 3 | Testfall 2 - Tillgänglighet av rum ska uppdateras vid bokning med korrekt ifyllt användarnamn, [Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn](#testfall-3---bokning-av-rum-misslyckas-med-icke-korrekt-ifyllt-användarnamn)
@@ -73,14 +73,14 @@ Krav som testas: 3.1
 5. Klicka på "Book room".
 6. Felmeddelande ska visas
 
-**[Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum](#Testfall-4----Tillganglighet-ska-uppdateras-vid-ledigt-rum)**
+#### Testfall 4 - Tillgänglighet ska uppdateras vid ledigt rum
 
 Krav som testas: 3.3
 
 1. Gå in på ett specifikt rum som är bokat just nu. <br>
 2. När bokningen går ut ska tillgängligheten uppdateras till "Available" och bakgrundsfärgen bli grön.
 
-**[Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt](#Testfall-5----Tillganglighet-ska-uppdateras-vid-ledigt-rum-pa-oversikt)**
+#### Testfall 5 - Tillgänglighet ska uppdateras vid ledigt rum på översikt
 
 Krav som testas: 3.3
 
