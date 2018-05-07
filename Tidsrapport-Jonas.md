@@ -113,3 +113,18 @@ Dokumentation | Konvertera projektplan och visionsdokumentet till markdown forma
 ||
 || **Summa** | **15.5**
 || **Tid totalt i projektet** | **98.5**
+
+***
+
+### Iteration 7 (Vecka 19)
+
+Uppgift | Kommentar | Tid (h)
+  ---   |    ---    | ---
+Kundmöte | Möte med kund | -
+3 | Refaktorera om och rensa kod | 2
+3 | Validering för att kolla ifall en bokning är expired eller ej | 3
+Dokumentation | Ändra arkitektur diagram | 1
+3 | Boka ett rum i framtiden | 2
+||
+|| **Summa** | **-**
+|| **Tid totalt i projektet** | **-**
