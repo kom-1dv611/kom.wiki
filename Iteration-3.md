@@ -1,25 +1,25 @@
 ### Iteration 3
 
-Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. |<sub> Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
-x | Handledarmöte | Slutförd | 1h | 0.5 h | Alla
-x | Kundmöte | Slutförd | 1h | 1h | Alla
-x | Koppla ihop server och klient | Slutförd | 2h | 2h | Alla
-Dokumentation | Förbättra dokumentation efter feedback | Slutförd | 2h | 1h | Alla
-x | Ge feedback till referensgrupp | Slutförd | 3h | 2h | Alla
-2.1 - Användargränssnitt | Fortsätta med implementationen klient | Slutförd | 3h | 3h | Lukas
-2.1 - Användargränssnitt efter feedback | Slutför gränssnitt | Slutförd | 2h | 2h | Lukas
-3 - Bokning | Skrapa grupprum från lnu.se | Påbörjad | 3h | 4h | Jonas
-3 - Bokning | Spara bokning i databas från webbsida | Påbörjad| 3h | 3h | Sofia, Alva
+<sub>x | <sub>Handledarmöte |<sub> Slutförd | <sub>1h | <sub>0.5 h | <sub>Alla
+<sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
+<sub>x | <sub>Koppla ihop server och klient |<sub> Slutförd | <sub>2h |<sub> 2h | <sub>Alla
+<sub>Dokumentation | <sub>Förbättra dokumentation efter feedback | <sub>Slutförd |<sub> 2h |<sub> 1h | <sub>Alla
+<sub>x | <sub>Ge feedback till referensgrupp | <sub>Slutförd | <sub>3h |<sub> 2h | <sub>Alla
+<sub>2.1 - Användargränssnitt | <sub>Fortsätta med implementationen klient | <sub>Slutförd |<sub> 3h | <sub>3h | <sub>Lukas
+<sub>2.1 - Användargränssnitt efter feedback | <sub>Slutför gränssnitt | <sub>Slutförd |<sub> 2h | <sub>2h | <sub>Lukas
+<sub>3 - Bokning |<sub> Skrapa grupprum från lnu.se | <sub>Påbörjad |<sub> 3h |<sub> 4h | <sub>Jonas
+<sub>3 - Bokning |<sub> Spara bokning i databas från webbsida | <sub>Påbörjad|<sub> 3h |<sub> 3h |<sub> Sofia, Alva
 
-**Skattad tid**: 20h
+<sub>**Skattad tid**: 20h
 
-**Samlad tidsrapport*
+<sub>**Samlad tidsrapport*
 
-Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+<sub>Iteration |<sub> Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
 --- | --- | --- | --- | --- | --- 
-0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
-1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
-2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
-3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
-Total tid | 28 | 29 | 30 | 29 | 116
+<sub>0 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 |<sub> 8.5 | <sub>31
+<sub>2 | <sub>6.5 |<sub> 7.5 | <sub>7.5 |<sub> 3 | <sub>24.5
+<sub>3 |<sub> 9.5 |<sub> 9.5 |<sub> 10.5 |<sub> 13 |<sub> 42.5
+<sub>Total tid |<sub> 28 | <sub>29 |<sub> 30 |<sub> 29 | <sub>116
