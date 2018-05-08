@@ -55,13 +55,6 @@
 <sub>7| [<sub>Testfall 7 - Filtrera grupprum](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-7---filtrera-grupprum)|<sub>Grupprummen ska filtreras efter location| <sub>Som förväntat| <sub>Godkänd | <sub>Manuellt
 <sub>9| [<sub>Testfall 9 - Avbryta bokning lyckas](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-9---avbryta-bokning-lyckas)|<sub>Rummet ska bli ledigt| <sub>Rummet är fortfarande bokat| <sub>Ej godkänd | <sub>Manuellt
 
-### Buggar
-- 
-
-### Slutförda buggar
-* <sub>redirectar inte alltid till bokat när rummet blir bokat. Måste uppdatera sidan själv. 
-* <sub>endTimeBooking() funkar ej vid sena timmar (ex. 24:55 istället för 00:55) [**commit**](https://github.com/kom-1dv611/kom/commit/4c1e32069276b8588d79ef4717a17a607faf1a1e)
-
 <sub>Bugg |<sub>Status
 --- | --- 
 <sub> Klienten redirectas inte alltid tillbaks till specific room vyn efter en bokning. Måste uppdateras manuellt. | <sub> Löst 2018-04-26 [**(commit)**](https://github.com/kom-1dv611/kom/commit/74235b57f29b2459e0057640379a97cad166971a)
