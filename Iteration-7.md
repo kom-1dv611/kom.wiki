@@ -7,7 +7,7 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 1 | Dokumentation | påbörjad | 3h | - | Alla
 x | Kundmöte | ej påbörjad | 1h | - | Alla
-x | Möte med gruppen| ej påbörjad | 1h | 1h | Sofia, Jonas, Lukas
+x | Möte med gruppen| slutförd | 1h | 1h | Sofia, Jonas, Lukas
 x | Handledarmöte| ej påbörjad| 1h | - | Alla
 x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
 3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
