@@ -9,10 +9,10 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| slutförd | 1h | 1h | Sofia, Jonas, Lukas
 x | Handledarmöte| ej påbörjad| 1h | 0.5h | Sofia, Jonas, Lukas
-x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
+x | Research/förbereda användartester | ej påbörjad | 3h | - | Alla
 3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
 3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
-3.4 | Skrapa information om grupprum| påbörjad| 2h | 3h | Alva
+3.4 | Skrapa information om grupprum| påbörjad| 2h | 5h | Alva
 3.1.1 | Kolla så vi inte dubbelbokar rum| påbörjad| 4h | 6.5h |  Sofia
 3 | Boka ett rum i framtiden | Påbörjad| 5h | 2h | Jonas
 4 | Design| påbörjad| 10h | - | Lukas
