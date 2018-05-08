@@ -1,7 +1,5 @@
 ### Analys av föregående iteration
 
-### Möte imorgon
-Skicka med value från cancelButton knappen så vi vet om det är det som postas från klienten. - avbryta bokning
 
 ### Iteration 7
 
@@ -9,11 +7,10 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 --- | --- | --- | --- | --- | ---
 1 | Dokumentation | påbörjad | 3h | - | Alla
 x | Kundmöte | ej påbörjad | 1h | - | Alla
-x | Möte med gruppen| ej påbörjad | 1h | - | Alla
+x | Möte med gruppen| ej påbörjad | 1h | 1h | Sofia, Jonas, Lukas
 x | Handledarmöte| ej påbörjad| 1h | - | Alla
 x | Research om att utföra användartester | ej påbörjad | 3h | - | Alla
 3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
-3.5 | Avbryta bokning| påbörjad| 2h | - | Sofia
 3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
 3.4 | Skrapa information om grupprum| påbörjad| 2h | 3h | Alva
 3.1.1 | Kolla så vi inte dubbelbokar rum| påbörjad| 4h | 1h |  Sofia
