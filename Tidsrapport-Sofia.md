@@ -103,6 +103,7 @@
 |Testfall|Skriva testfall|2.5|
 |Bokning|Ej dubbelboka grupprum|3|
 |Avbryta bokning|Avbryta bokning|1|
+|Research|Research konvertera till app|1|
 |…|…|…|
- | |Summa|19|
- | |Tid totalt i projektet|88.5|
+ | |Summa|20|
+ | |Tid totalt i projektet|89.5|
