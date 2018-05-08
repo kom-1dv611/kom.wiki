@@ -61,3 +61,4 @@
 --- | --- 
 <sub> Klienten redirectas inte alltid tillbaks till specific room vyn efter en bokning. Måste uppdateras manuellt. | <sub> Löst 2018-04-26 [**(commit)**](https://github.com/kom-1dv611/kom/commit/74235b57f29b2459e0057640379a97cad166971a)
 <sub> endTimeBooking metoden funkar ej vid sena timmar (Ex. den visar 24:55 istället för 00:55) | <sub> Löst 2018-04-27 [**(commit)**](https://github.com/kom-1dv611/kom/commit/4c1e32069276b8588d79ef4717a17a607faf1a1e)
+<sub> Bokning som skapas innan midnatt och som har sluttid efter midnatt fungerar ej | <sub> Ej löst 2018-05-08
