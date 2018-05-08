@@ -91,3 +91,13 @@ Book now/later|Omkodning pga design rework|180 minuter
 Cancel||60 minuter
 --- | --- | ---
 Summa: | 19.5 | timmar
+
+#### Iteration 7
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Gruppmöte|Möte med gruppen|60 minuter
+Handledarmöte|Möte med Tobias|60 minuter
+Dokumentation|Wiki edits|60 minuter
+State bugfix|knappar funkade inte efter state change|60 minuter
+--- | --- | ---
+Summa: | 4 | timmar
