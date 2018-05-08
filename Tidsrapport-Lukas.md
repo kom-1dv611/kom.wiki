@@ -99,5 +99,6 @@ Gruppmöte|Möte med gruppen|60 minuter
 Handledarmöte|Möte med Tobias|60 minuter
 Dokumentation|Wiki edits|60 minuter
 State bugfix|knappar funkade inte efter state change|60 minuter
+Visual cancel/book switch|Bara cancel funkade innan, man kunde inte byta mellan dom|120 minuter
 --- | --- | ---
-Summa: | 4 | timmar
+Summa: | 6 | timmar
