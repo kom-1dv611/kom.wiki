@@ -43,4 +43,4 @@
 <sub>4 |<sub> 18.5 |<sub> 17.5 | <sub>21.5 |<sub> 15 |<sub> 69.5
 <sub>5 | <sub>21.5 | <sub>23 |<sub> 31.5 | <sub>23 |<sub> 99
 <sub>6 | <sub>22 |<sub> 20 |<sub> 15.5 | <sub>19.5 | <sub>76
-<sub>Total tid |<sub> 90 | <sub>89.5 |<sub> 98.5 | <sub>86.5 | <sub>361.5
+<sub>Total tid |<sub> 90 | <sub>89.5 |<sub> 98.5 | <sub>86.5 | <sub>362.5
