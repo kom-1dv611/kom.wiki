@@ -109,7 +109,7 @@ Research | Research hur man konverterar till en app | 1
 
 Krav | Uppgift | Tid(h)
 --- | --- | --- 
-3.4 | Skrapa information om grupprum | 5
+3.4 | Skrapa information om grupprum | 9
 ... | ... | ... 
 | | Summa | -
 | | Tid sedan föregående iteration | 90
