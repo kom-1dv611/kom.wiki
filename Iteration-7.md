@@ -13,7 +13,7 @@ x | Research/förbereda användartester | ej påbörjad | 3h | - | Alla
 3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
 3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
 3.4 | Skrapa information om grupprum| påbörjad| 2h | 5h | Alva
-3.1.1 | Kolla så vi inte dubbelbokar rum| påbörjad| 4h | 6.5h |  Sofia
+3.1.1 | Kolla så vi inte dubbelbokar rum| påbörjad| 4h | 8.5h |  Sofia
 3 | Boka ett rum i framtiden | Påbörjad| 5h | 4h | Jonas
 4 | Design| påbörjad| 10h | - | Lukas
 2.2 | Visa schema för dagen| ej påbörjad| 3h | - | Lukas
