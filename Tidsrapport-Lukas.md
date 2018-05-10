@@ -103,4 +103,4 @@ Visual cancel/book switch|Bara cancel funkade innan, man kunde inte byta mellan 
 Available in X|Enkelt ändring men jag testade flera olika lösningar|120 minuter
 Countdown|Tiden räknas även ner|60 minuter
 --- | --- | ---
-Summa: | 8 | timmar
+Summa: | 9 | timmar
