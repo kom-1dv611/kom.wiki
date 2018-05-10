@@ -102,5 +102,6 @@ State bugfix|knappar funkade inte efter state change|60 minuter
 Visual cancel/book switch|Bara cancel funkade innan, man kunde inte byta mellan dom|120 minuter
 Available in X|Enkelt ändring men jag testade flera olika lösningar|120 minuter
 Countdown|Tiden räknas även ner|60 minuter
+Dynamist Färgändring|Misslyckades|180 minuter
 --- | --- | ---
-Summa: | 9 | timmar
+Summa: | 12 | timmar
