@@ -3,43 +3,43 @@
 
 ### Iteration 7
 
-Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
-1 | Dokumentation | påbörjad | 3h | - | Alla
-x | Kundmöte | ej påbörjad | 1h | - | Alla
-x | Möte med gruppen| slutförd | 1h | 1h | Sofia, Jonas, Lukas
-x | Handledarmöte| ej påbörjad| 1h | 0.5h | Sofia, Jonas, Lukas
-x | Research/förbereda användartester | ej påbörjad | 3h | 0.5 | Sofia
-3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
-3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
-3.4 | Skrapa information om grupprum| påbörjad| 2h | 5h | Alva
-3.1.1 | Kolla så vi inte dubbelbokar rum| påbörjad| 4h | 8.5h |  Sofia
-3 | Boka ett rum i framtiden | Påbörjad| 5h | 4h | Jonas
-4 | Design| påbörjad| 10h | - | Lukas
-2.2 | Visa schema för dagen| ej påbörjad| 3h | - | Lukas
-3.3 | Indikera när grupprum blir upptaget| påbörjad| 1h | - | Lukas
-Dokumentation | Ändra arkitektur diagram | Påbörjad | 1h | 1h | Jonas
-3 | Validering för att kolla ifall en bokning är expired eller ej | Påbörjad | 3h | 5h | Jonas
-Dokumentation | Testspecifikation och testrapport | påbörjad | 2h | 3.5h | Sofia
-Testning | Manuella tester | påbörjad | 4h | 2h | Sofia
-Dokumentation | Skriva analyser | ej påbörjad | 2h | - | Sofia
-Dokumentation | Formatera dokumentationen | påbörjad | 2h | 2h | Sofia
-3 | En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) | Ej påbörjad | 2h | - | Jonas
-3 | Refaktorera om och rensa kod | Påbörjad | 1h | 3h | Jonas
+<sub>1 | <sub>Dokumentation | <sub>påbörjad | <sub>3h |<sub> - |<sub> Alla
+<sub>x | <sub>Kundmöte | <sub>ej påbörjad | <sub>1h |<sub> - |<sub> Alla
+<sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Sofia, Jonas, Lukas
+<sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub>0.5h | <sub>Sofia, Jonas, Lukas
+<sub>x | <sub>Research/förbereda användartester |<sub> ej påbörjad |<sub> 3h |<sub> 0.5 |<sub> Sofia
+<sub>3.1 |<sub> Validering och felhantering bokning med användarnamn|<sub> ej påbörjad|<sub> 3h |<sub> - |<sub> Alla
+<sub>3.6 |<sub> Hålla klienten uppdaterad|<sub> påbörjad|<sub> 5h |<sub> - | <sub>Jonas, Lukas
+<sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 2h |<sub> 5h |<sub> Alva
+<sub>3.1.1 |<sub> Kolla så vi inte dubbelbokar rum|<sub> påbörjad|<sub> 4h |<sub> 8.5h |<sub>  Sofia
+<sub>3 |<sub> Boka ett rum i framtiden |<sub> Påbörjad|<sub> 5h |<sub> 4h |<sub> Jonas
+<sub>4 |<sub> Design| <sub>påbörjad|<sub> 10h |<sub> - |<sub> Lukas
+<sub>2.2 |<sub> Visa schema för dagen|<sub> ej påbörjad|<sub> 3h |<sub> - |<sub> Lukas
+<sub>3.3 |<sub> Indikera när grupprum blir upptaget| <sub>påbörjad|<sub> 1h |<sub> - |<sub> Lukas
+<sub>Dokumentation |<sub> Ändra arkitektur diagram | <sub>Påbörjad |<sub> 1h |<sub> 1h |<sub> Jonas
+<sub>3 |<sub> Validering för att kolla ifall en bokning är expired eller ej |<sub> Påbörjad |<sub> 3h |<sub> 5h | <sub>Jonas
+<sub>Dokumentation |<sub> Testspecifikation och testrapport |<sub> påbörjad |<sub> 2h | <sub>3.5h |<sub> Sofia
+<sub>Testning |<sub> Manuella tester | <sub>påbörjad |<sub> 4h |<sub> 2h | <sub>Sofia
+<sub>Dokumentation |<sub> Skriva analyser |<sub> ej påbörjad |<sub> 2h |<sub> - | <sub>Sofia
+<sub>Dokumentation |<sub> Formatera dokumentationen |<sub> påbörjad |<sub> 2h |<sub> 2h |<sub> Sofia
+<sub>3 |<sub> En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) |<sub> Ej påbörjad |<sub> 2h | <sub>- |<sub> Jonas
+<sub>3 |<sub> Refaktorera om och rensa kod |<sub> Påbörjad |<sub> 1h |<sub> 3h |<sub> Jonas
 
 **Skattad tid**: 57h
 
 
 **Samlad tidsrapport**
 
-Iteration | Alva | Sofia | Jonas | Lukas | Totalt
+<sub>Iteration | <sub>Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
 --- | --- | --- | --- | --- | --- 
-0 | 4.5 | 4.5 | 4.5 | 4.5 | 18
-1 | 7.5 | 7.5 | 7.5 | 8.5 | 31
-2 | 6.5 | 7.5 | 7.5 | 3 | 24.5
-3 | 9.5 | 9.5 | 10.5 | 13 | 42.5
-4 | 18.5 | 17.5 | 21.5 | 15 | 69.5
-5 | 21.5 | 23 | 31.5 | 23 | 99
-6 | 22 | 20 | 15.5 | 19.5 | 76
-7 | - | - | - | - | -
-Total tid | 90 | 89.5 | 98.5 | 86.5 | 362.5
+<sub>0 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 | <sub>8.5 |<sub> 31
+<sub>2 | <sub>6.5 |<sub> 7.5 |<sub> 7.5 |<sub> 3 | <sub>24.5
+<sub>3 |<sub> 9.5 |<sub> 9.5 |<sub> 10.5 |<sub> 13 |<sub> 42.5
+<sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 69.5
+<sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
+<sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>76
+<sub>7 |<sub><sub> - | <sub>- | <sub>- |<sub> - |<sub> -
+Total tid | <sub>90 |<sub> 89.5 |<sub> 98.5 | <sub>86.5 |<sub> 362.5<sub>
