@@ -83,7 +83,7 @@
 <sub>Research | <sub>Låsa sidan på iPad | <sub>0.5
 ... | ... | ... 
 | |<sub> Summa |<sub> 21.5
-| | <sub>Tid sedan föregående iteration | v46.5
+| | <sub>Tid sedan föregående iteration | <sub>v46.5
 | | <sub>Total tid i projektet |<sub> 68
 
 **Iteration 6, Vecka 18**
