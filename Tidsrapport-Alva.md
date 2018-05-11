@@ -14,6 +14,8 @@
 | | <sub>Tid sedan föregående iteration | <sub>0
 | | <sub>Total tid i projektet | <sub>4.5
 
+***
+
 **Iteration 1, Vecka 13**
 
 <sub>Krav | <sub>Uppgift | <sub>Tid(h)
@@ -27,6 +29,8 @@
 | | <sub>Tid sedan föregående iteration | <sub>4.5
 | | <sub>Total tid i projektet | <sub>12
 
+***
+
 **Iteration 2, Vecka 14**
 
 <sub>Krav | <sub>Uppgift |<sub> Tid(h)
@@ -39,6 +43,8 @@
 | | <sub>Summa |<sub> 6.5
 | | <sub>Tid sedan föregående iteration |<sub> 12
 | | <sub>Total tid i projektet |<sub> 18.5
+
+***
 
 **Iteration 3, Vecka 15**
 
@@ -54,6 +60,8 @@
 | |<sub> Summa | <sub>9.5
 | |<sub> Tid sedan föregående iteration | <sub>18.5
 | |<sub> Total tid i projektet |<sub> 28
+
+***
 
 **Iteration 4, Vecka 16**
 
@@ -71,6 +79,8 @@
 | | <sub>Tid sedan föregående iteration |<sub> 28
 | | <sub>Total tid i projektet | <sub>46.5
 
+***
+
 **Iteration 5, Vecka 17**
 
 <sub>Krav |<sub> Uppgift | <sub>Tid(h)
@@ -85,6 +95,8 @@
 | |<sub> Summa |<sub> 21.5
 | | <sub>Tid sedan föregående iteration | <sub>v46.5
 | | <sub>Total tid i projektet |<sub> 68
+
+***
 
 **Iteration 6, Vecka 18**
 
@@ -104,6 +116,8 @@
 | | <sub>Summa | <sub>22
 | | <sub>Tid sedan föregående iteration |<sub> 68
 | | <sub>Total tid i projektet |<sub> 90
+
+***
 
 **Iteration 7, Vecka 19**
 
