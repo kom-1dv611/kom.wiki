@@ -21,7 +21,7 @@
 <sub>3.3 |<sub> Indikera när grupprum blir upptaget| <sub>påbörjad|<sub> 1h |<sub> - |<sub> Lukas
 <sub>Dokumentation |<sub> Ändra arkitektur diagram | <sub>Påbörjad |<sub> 1h |<sub> 1h |<sub> Jonas
 <sub>3 |<sub> Validering för att kolla ifall en bokning är expired eller ej |<sub> Påbörjad |<sub> 3h |<sub> 5h | <sub>Jonas
-<sub>Dokumentation |<sub> Testspecifikation och testrapport |<sub> påbörjad |<sub> 2h | <sub>3.5h |<sub> Sofia
+<sub>Dokumentation |<sub> Testspecifikation och testrapport |<sub> påbörjad |<sub> 2h | <sub>4h |<sub> Sofia
 <sub>Testning |<sub> Manuella tester | <sub>påbörjad |<sub> 4h |<sub> 2h | <sub>Sofia
 <sub>Dokumentation |<sub> Skriva analyser |<sub> ej påbörjad |<sub> 2h |<sub> - | <sub>Sofia
 <sub>Dokumentation |<sub> Formatera dokumentationen |<sub> påbörjad |<sub> 2h |<sub> 2.5h |<sub> Sofia
@@ -43,5 +43,5 @@
 <sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 69.5
 <sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>76
-<sub>7 |<sub><sub> - | <sub>21.5 | <sub>- |<sub> - |<sub> -
-Total tid | <sub>90 |<sub> 111 |<sub> 98.5 | <sub>86.5 |<sub> 362.5<sub>
+<sub>7 |<sub><sub> - | <sub>22 | <sub>- |<sub> - |<sub> -
+Total tid | <sub>90 |<sub> 111.5 |<sub> 98.5 | <sub>86.5 |<sub> 362.5<sub>
