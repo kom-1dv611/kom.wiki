@@ -107,3 +107,21 @@
 |…|…|…|
  | |<sub>Summa|<sub>20|
  | |<sub>Tid totalt i projektet|<sub>89.5|
+
+
+**Iteration 7**
+
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
+|-------|------|----------:|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1|
+|<sub>Handledarmöte|<sub>Handledarmöte med Tobias|<sub>0.5|
+|<sub>Användartester|<sub>Research/förbereda användartester|<sub>1|
+|<sub>Dubbelbokning|<sub>Kolla så vi inte dubbelbokar rum|<sub>10.5|
+|<sub>Testsepcifikation & testrapport|<sub>Uppdatera och skriva testfall|<sub>4|
+|<sub>Testning|<sub>Manuella tester|<sub>2.5|
+|<sub>Dokumentation|<sub>Formatera dokumentationen|<sub>2.5|
+|<sub>Slutdatum|<sub>Ändra slutdatum för bokning|<sub>0.5|
+|…|…|…|
+ | |<sub>Summa|<sub>22.5|
+ | |<sub>Tid totalt i projektet|<sub>112|
+
