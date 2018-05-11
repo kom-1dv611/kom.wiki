@@ -2,115 +2,115 @@
 
 **Iteration 0, Vecka 12**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
-Kursintroduktion | Kursintroduktion med gruppindelning | 1
-Gruppmöte | Fördela roller, gå igenom uppgifter för veckan | 1.5
-Dokumentation | Påbörja projektplan, gör iterationsplan för nästa vecka | 1
-Projektrapport | Läsa minst en projektrapport från föregående år | 0.5
-Kundmöte | Första kundmötet med Johan | 0.5
+<sub>Kursintroduktion |<sub> Kursintroduktion med gruppindelning |<sub> 1
+<sub>Gruppmöte |<sub> Fördela roller, gå igenom uppgifter för veckan |<sub> 1.5
+<sub>Dokumentation |<sub> Påbörja projektplan, gör iterationsplan för nästa vecka | <sub>1
+<sub>Projektrapport |<sub> Läsa minst en projektrapport från föregående år |<sub> 0.5
+<sub>Kundmöte | <sub>Första kundmötet med Johan |<sub> 0.5
 ... | ... | ... 
-| | Summa | 4.5
-| | Tid sedan föregående iteration | 0
-| | Total tid i projektet | 4.5
+| |<sub> Summa |<sub> 4.5
+| | <sub>Tid sedan föregående iteration | <sub>0
+| | <sub>Total tid i projektet | <sub>4.5
 
 **Iteration 1, Vecka 13**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
-Handledarmöte | Handledarmöte med Tobias | 1
-Dokumentation | Vision, Teknisk Dokumentation, Kravspecifikation | 4
-Kundmöte | Kundmöte med Ted | 1
-TimeEdit | Kontakta IT-avdelningen | 1.5
+<sub>Handledarmöte |<sub> Handledarmöte med Tobias | <sub>1
+<sub>Dokumentation |<sub> Vision, Teknisk Dokumentation, Kravspecifikation | <sub>4
+<sub>Kundmöte | <sub>Kundmöte med Ted |<sub> 1
+<sub>TimeEdit |<sub> Kontakta IT-avdelningen |<sub> 1.5
 ... | ... | ... 
-| | Summa | 7.5
-| | Tid sedan föregående iteration | 4.5
-| | Total tid i projektet | 12
+| | <sub>Summa |<sub> 7.5
+| | <sub>Tid sedan föregående iteration | <sub>4.5
+| | <sub>Total tid i projektet | <sub>12
 
 **Iteration 2, Vecka 14**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav | <sub>Uppgift |<sub> Tid(h)
 --- | --- | --- 
-4 | Hantera bokningar | 2
-Dokumentation | Fortsätta på Visionsdokumentet | 1
-Dokumentation | Projektplan, testspecifikation etc. | 3
-Handledarmöte | Handledarmöte med Tobias | 0.5
+<sub>4 | <sub>Hantera bokningar |<sub> 2
+<sub>Dokumentation | <sub>Fortsätta på Visionsdokumentet | <sub>1
+<sub>Dokumentation |<sub> Projektplan, testspecifikation etc. |<sub> 3
+<sub>Handledarmöte | <sub>Handledarmöte med Tobias | <sub>0.5
 ... | ... | ... 
-| | Summa | 6.5
-| | Tid sedan föregående iteration | 12
-| | Total tid i projektet | 18.5
+| | <sub>Summa |<sub> 6.5
+| | <sub>Tid sedan föregående iteration |<sub> 12
+| | <sub>Total tid i projektet |<sub> 18.5
 
 **Iteration 3, Vecka 15**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav |<sub> Uppgift |<sub> Tid(h)
 --- | --- | --- 
-Handledarmöte | Handledarmöte med Tobias | 0.5
-Kundmöte | Kundmöte med Ted | 1
-Merge | Koppla ihop server och klient | 2
-Dokumentation | Uppdatera efter feedback | 1
-x | Feedback till referensgrupp | 2
-3 - Bokning | Spara bokning i databas | 3
+<sub>Handledarmöte |<sub> Handledarmöte med Tobias | <sub>0.5
+<sub>Kundmöte |<sub> Kundmöte med Ted | <sub>1
+<sub>Merge |<sub> Koppla ihop server och klient | <sub>2
+<sub>Dokumentation | <sub>Uppdatera efter feedback | <sub>1
+<sub>x |<sub> Feedback till referensgrupp | <sub>2
+<sub>3 - Bokning | <sub>Spara bokning i databas |<sub> 3
 ... | ... | ... 
-| | Summa | 9.5
-| | Tid sedan föregående iteration | 18.5
-| | Total tid i projektet | 28
+| |<sub> Summa | <sub>9.5
+| |<sub> Tid sedan föregående iteration | <sub>18.5
+| |<sub> Total tid i projektet |<sub> 28
 
 **Iteration 4, Vecka 16**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav |<sub> Uppgift |<sub> Tid(h)
 --- | --- | --- 
-Handledarmöte | Handledarmöte med Tobias | 0.5
-Gruppmöte | Planera veckan | 1
-Presentation | Förbereda & Presentera | 2.5
-3.3 | Se om alla grupprum är bokade eller ej | 4
-3.3 | Se om specifikt grupprum är bokat eller ej | 5
-3.1 | Validera bokning och felmeddelanden | 4.5
-Dokumentation | Uppdatera dokumentation | 1
+<sub>Handledarmöte |<sub> Handledarmöte med Tobias | <sub>0.5
+<sub>Gruppmöte |<sub> Planera veckan |<sub> 1
+<sub>Presentation | <sub>Förbereda & Presentera | <sub>2.5
+<sub>3.3 |<sub> Se om alla grupprum är bokade eller ej | <sub>4
+<sub>3.3 | <sub>Se om specifikt grupprum är bokat eller ej | <sub>5
+<sub>3.1 | <sub>Validera bokning och felmeddelanden |<sub> 4.5
+<sub>Dokumentation | <sub>Uppdatera dokumentation | <sub>1
 ... | ... | ... 
-| | Summa | 18.5
-| | Tid sedan föregående iteration | 28
-| | Total tid i projektet | 46.5
+| | <sub>Summa | <sub>18.5
+| | <sub>Tid sedan föregående iteration |<sub> 28
+| | <sub>Total tid i projektet | <sub>46.5
 
 **Iteration 5, Vecka 17**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav |<sub> Uppgift | <sub>Tid(h)
 --- | --- | --- 
-Gruppmöte | Planera veckan | 1
-Handledarmöte | Med Tobias | 0.5
-Dokumentation | Uppdatera aktuella dokument | 1
-3.4 | Skrapa ner information om grupprummet | 17.5
-Testning | Testa och skriva rapporter | 1
-Research | Låsa sidan på iPad | 0.5
+<sub>Gruppmöte |<sub> Planera veckan |<sub> 1
+<sub>Handledarmöte | <sub>Med Tobias |<sub> 0.5
+<sub>Dokumentation | <sub>Uppdatera aktuella dokument | <sub>1
+<sub>3.4 |<sub> Skrapa ner information om grupprummet |<sub> 17.5
+<sub>Testning | <sub>Testa och skriva rapporter |<sub> 1
+<sub>Research | <sub>Låsa sidan på iPad | <sub>0.5
 ... | ... | ... 
-| | Summa | 21.5
-| | Tid sedan föregående iteration | 46.5
-| | Total tid i projektet | 68
+| |<sub> Summa |<sub> 21.5
+| | <sub>Tid sedan föregående iteration | v46.5
+| | <sub>Total tid i projektet |<sub> 68
 
 **Iteration 6, Vecka 18**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav | <sub>Uppgift |<sub> Tid(h)
 --- | --- | --- 
-Dokumentation | Uppdatera aktuella dokument | 1
-Kundmöte | Leverans av demo applikation | 1
-Gruppmöte | Möte med gruppen för planering | 1
-Respons | Ge feedback för Elaboration-fasen | 1.5
-Presentation | Delta på Elaboration presentation | 1
-3.4 | Skrapa information om grupprum | 11
-Merge | Merge backend/master/ln222pd-dev | 1
-Testning | Testa efter merge så allt fungerar | 2
-Research | Research hur man konverterar till en app | 1
-2.4 | Testa på iPad | 1.5
+<sub>Dokumentation | <sub>Uppdatera aktuella dokument | <sub>1
+<sub>Kundmöte | <sub>Leverans av demo applikation | <sub>1
+<sub>Gruppmöte |<sub> Möte med gruppen för planering | <sub>1
+<sub>Respons |<sub> Ge feedback för Elaboration-fasen |<sub> 1.5
+<sub>Presentation | <sub>Delta på Elaboration presentation |<sub> 1
+<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 11
+<sub>Merge | <sub>Merge backend/master/ln222pd-dev |<sub> 1
+<sub>Testning |<sub> Testa efter merge så allt fungerar | <sub>2
+<sub>Research |<sub> Research hur man konverterar till en app |<sub> 1
+<sub>2.4 | <sub>Testa på iPad |<sub> 1.5
 ... | ... | ... 
-| | Summa | 22
-| | Tid sedan föregående iteration | 68
-| | Total tid i projektet | 90
+| | <sub>Summa | <sub>22
+| | <sub>Tid sedan föregående iteration |<sub> 68
+| | <sub>Total tid i projektet |<sub> 90
 
 **Iteration 7, Vecka 19**
 
-Krav | Uppgift | Tid(h)
+<sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
-3.4 | Skrapa information om grupprum | 9
+<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 9
 ... | ... | ... 
-| | Summa | -
-| | Tid sedan föregående iteration | 90
-| | Total tid i projektet | 90
+| | <sub>Summa |<sub> -
+| | <sub>Tid sedan föregående iteration |<sub> 90
+| | <sub>Total tid i projektet |<sub> 90
