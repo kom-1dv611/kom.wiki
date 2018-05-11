@@ -9,7 +9,8 @@
 <sub>x | <sub>Kundmöte | <sub>Inställt | <sub>1h |<sub> 1h |<sub> Jonas, Lukas
 <sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Sofia, Jonas, Lukas
 <sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub>0.5h | <sub>Sofia, Jonas, Lukas
-<sub>x | <sub>Research/förbereda användartester |<sub> ej påbörjad |<sub> 3h |<sub> 0.5 |<sub> Sofia
+<sub>x | <sub>Research/förbereda användartester |<sub> påbörjad |<sub> 3h |<sub> 0.5 |<sub> Sofia
+<sub>x | <sub>Research/förbereda användartester |<sub> påbörjad |<sub> 3h |<sub> 2 |<sub> Alva
 <sub>3.1 |<sub> Validering och felhantering bokning med användarnamn|<sub> ej påbörjad|<sub> 3h |<sub> - |<sub> Alla
 <sub>3.6 |<sub> Hålla klienten uppdaterad|<sub> påbörjad|<sub> 5h |<sub> - | <sub>Jonas, Lukas
 <sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 2h |<sub> 14h |<sub> Alva
