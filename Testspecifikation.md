@@ -173,10 +173,49 @@ ID| Beskrivning| Testfall
 
 <sub>Utrustning: Ipad med applikationen som körs i webbläsaren.
 
-Vi förklarar följande scenario för användaren och låter sedan användaren utföra en bokning:
+<sub>Vi förklarar följande scenario för användaren och låter sedan användaren utföra en bokning:
 
 <sub>1. Du sitter i ett klassrum och arbetar tillsammans med din grupp på ett grupparbete. Ni vill gå iväg till ett grupprum för att kunna arbeta ostört<br>
 2. Ni går förbi ett grupprum som indikerar att det är ledigt.<br>
 3. Du bokar grupprummet via Ipaden som sitter utanför.
+
+#### Testfall 2 - Avbryta en bokning
+
+<sub>Krav som testas: 2.1, 4
+
+<sub>Utrustning: Ipad med applikationen som körs i webbläsaren.
+
+<sub>Förkrav: Testfall 1, användartester
+
+<sub>Vi förklarar följande scenario för användaren och låter sedan användaren avbryta en bokning:
+
+<sub>1. Ni sitter och jobbar i ett grupprum<br>
+2. Ni blir klara innan er bokning har gått ut och vill därför avbryta er bokning<br>
+3. Avbryt bokningen
+
+#### Testfall 3 - Boka ett grupprum längre fram
+
+<sub>Krav som testas: 2.1, 4
+
+<sub>Utrustning: Ipad med applikationen som körs i webbläsaren.
+
+<sub>Vi förklarar följande scenario för användaren och låter sedan användaren utföra en bokning:
+
+<sub>1. Du planerar att sitta i ett grupprum och jobba under morgondagen<br>
+2. Du går förbi ett grupprum för att se om det är ledigt under morgondagen.<br>
+3. Du kollar schema för grupprummet på en ipad som sitter utanför rummet.<br>
+3. Är det ledigt den tiden du vill boka, boka grupprummet till morgondagen.
+
+#### Testfall 4 - Översikt för alla grupprum
+
+<sub>Krav som testas: 2.1, 4
+
+<sub>Utrustning: Ipad med applikationen som körs i webbläsaren.
+
+<sub>Vi förklarar följande scenario för användaren och låter sedan användaren kolla på översikten för alla grupprum:
+
+<sub>1. Du planerar att sitta i ett grupprum och jobba under dagen<br>
+2. Du går in i loobyn på universitetet och kollar översikten för alla grupprum för att se vilka som är tillgängliga.<br>
+3. Du går till det grupprummet.
 
 
