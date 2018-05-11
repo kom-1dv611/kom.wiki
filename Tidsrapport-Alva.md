@@ -110,7 +110,8 @@
 <sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
 <sub>3.4 |<sub> Skrapa information om grupprum |<sub> 14
+<sub>x |<sub> Research/förbereda användartester |<sub> 2
 ... | ... | ... 
-| | <sub>Summa |<sub> -
+| | <sub>Summa |<sub> 16
 | | <sub>Tid sedan föregående iteration |<sub> 90
-| | <sub>Total tid i projektet |<sub> 90
+| | <sub>Total tid i projektet |<sub> 106
