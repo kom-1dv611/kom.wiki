@@ -36,7 +36,7 @@ ID| Testfall
 **<sub>Test suits användartester**
 
 ID| Beskrivning| Testfall 
---- | --- | 
+--- | --- | --- | 
 <sub>8 | <sub>Designen ska vara stilren och minimalistisk, lätt att använda | <sub> Testfall |
 
 **Test suits postman**
