@@ -6,7 +6,7 @@
 <sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
 <sub>1 | <sub>Dokumentation | <sub>påbörjad | <sub>3h |<sub> - |<sub> Alla
-<sub>x | <sub>Kundmöte | <sub>ej påbörjad | <sub>1h |<sub> - |<sub> Alla
+<sub>x | <sub>Kundmöte | <sub>Inställt | <sub>1h |<sub> 1h |<sub> Jonas, Lukas
 <sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Sofia, Jonas, Lukas
 <sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub>0.5h | <sub>Sofia, Jonas, Lukas
 <sub>x | <sub>Research/förbereda användartester |<sub> ej påbörjad |<sub> 3h |<sub> 0.5 |<sub> Sofia
