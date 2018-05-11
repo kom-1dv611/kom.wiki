@@ -26,7 +26,7 @@
 <sub>Dokumentation |<sub> Formatera dokumentationen |<sub> slutförd |<sub> 2h |<sub> 2.5h |<sub> Sofia
 <sub>x|<sub> Ändra slutdatum |<sub> slutförd |<sub> 0.5h |<sub> 0.5h |<sub> Sofia
 <sub>3 |<sub> En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) |<sub> Ej påbörjad |<sub> 2h | <sub>- |<sub> Jonas
-<sub>3 |<sub> Refaktorera om och rensa kod |<sub> Påbörjad |<sub> 1h |<sub> 3h |<sub> Jonas
+<sub>3 |<sub> Refaktorera om och rensa kod |<sub> Påbörjad |<sub> 1h |<sub> 9h |<sub> Jonas
 
 **Skattad tid**: 57h
 
