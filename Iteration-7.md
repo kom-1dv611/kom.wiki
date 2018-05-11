@@ -23,7 +23,7 @@
 <sub>Dokumentation |<sub> Testspecifikation och testrapport |<sub> påbörjad |<sub> 2h | <sub>3.5h |<sub> Sofia
 <sub>Testning |<sub> Manuella tester | <sub>påbörjad |<sub> 4h |<sub> 2h | <sub>Sofia
 <sub>Dokumentation |<sub> Skriva analyser |<sub> ej påbörjad |<sub> 2h |<sub> - | <sub>Sofia
-<sub>Dokumentation |<sub> Formatera dokumentationen |<sub> påbörjad |<sub> 2h |<sub> 2h |<sub> Sofia
+<sub>Dokumentation |<sub> Formatera dokumentationen |<sub> påbörjad |<sub> 2h |<sub> 2.5h |<sub> Sofia
 <sub>3 |<sub> En annan (säkrare) lösning för hur det går till vid valideringen av rum (sortering av timeedit bokningar) |<sub> Ej påbörjad |<sub> 2h | <sub>- |<sub> Jonas
 <sub>3 |<sub> Refaktorera om och rensa kod |<sub> Påbörjad |<sub> 1h |<sub> 3h |<sub> Jonas
 
