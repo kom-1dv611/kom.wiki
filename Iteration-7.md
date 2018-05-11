@@ -12,7 +12,7 @@
 <sub>x | <sub>Research/förbereda användartester |<sub> ej påbörjad |<sub> 3h |<sub> 0.5 |<sub> Sofia
 <sub>3.1 |<sub> Validering och felhantering bokning med användarnamn|<sub> ej påbörjad|<sub> 3h |<sub> - |<sub> Alla
 <sub>3.6 |<sub> Hålla klienten uppdaterad|<sub> påbörjad|<sub> 5h |<sub> - | <sub>Jonas, Lukas
-<sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 2h |<sub> 5h |<sub> Alva
+<sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 2h |<sub> 14h |<sub> Alva
 <sub>3.1.1 |<sub> Kolla så vi inte dubbelbokar rum|<sub> påbörjad|<sub> 4h |<sub> 8.5h |<sub>  Sofia
 <sub>3 |<sub> Boka ett rum i framtiden |<sub> Påbörjad|<sub> 5h |<sub> 4h |<sub> Jonas
 <sub>4 |<sub> Design| <sub>påbörjad|<sub> 10h |<sub> - |<sub> Lukas
