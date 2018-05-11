@@ -109,7 +109,7 @@
 
 <sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
-<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 9
+<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 14
 ... | ... | ... 
 | | <sub>Summa |<sub> -
 | | <sub>Tid sedan föregående iteration |<sub> 90
