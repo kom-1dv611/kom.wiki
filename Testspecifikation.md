@@ -35,9 +35,9 @@ ID| Testfall
 
 **<sub>Test suits användartester**
 
-ID| Beskrivning| 
+ID| Beskrivning| Testfall 
 --- | --- | 
-<sub>8 | <sub>Designen ska vara stilren och minimalistisk, lätt att använda | 
+<sub>8 | <sub>Designen ska vara stilren och minimalistisk, lätt att använda | <sub> Testfall |
 
 **Test suits postman**
 
@@ -164,3 +164,19 @@ ID| Beskrivning|
 <sub>1. Boka ett rum framåt i tiden.<br>
 2. När det aktuella bokningen är: logga in med ditt användarnamn inom 15 minuter.<br>
 3. Rummet ska bli "Unavailable"
+
+## Testfall användartester
+
+#### Testfall 1 - Boka ett grupprum
+
+<sub>Krav som testas: 2.1, 4
+
+<sub>Utrustning: Ipad med applikationen som körs i webbläsaren.
+
+Vi förklarar följande scenario för användaren och låter sedan användaren utföra en bokning:
+
+<sub>1. Du sitter i ett klassrum och arbetar tillsammans med din grupp på ett grupparbete. Ni vill gå iväg till ett grupprum för att kunna arbeta ostört<br>
+2. Ni går förbi ett grupprum som indikerar att det är ledigt.<br>
+3. Du bokar grupprummet via Ipaden som sitter utanför.
+
+
