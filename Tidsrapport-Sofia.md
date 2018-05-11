@@ -2,108 +2,108 @@
 
 **Iteration 0**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Kursintroduktion|Kursintroduktion med gruppindelning|1|
-|Dokumentation|Påbörja projektplan, gör iterationsplan för nästa vecka|1|
-|Projektrapport|Läsa minst en projektrapport från föregående år|0.5|
-|Gruppmöte|Fördela roller, gå igenom uppgifter för veckan|1.5|
-|Kundmöte|Första kundmöte med Johan|0.5|
+|<sub>Kursintroduktion|<sub>Kursintroduktion med gruppindelning|<sub>1|
+|<sub>Dokumentation|<sub>Påbörja projektplan, gör iterationsplan för nästa vecka|<sub>1|
+|<sub>Projektrapport|<sub>Läsa minst en projektrapport från föregående år|<sub>0.5|
+|<sub>Gruppmöte|<sub>Fördela roller, gå igenom uppgifter för veckan|<sub>1.5|
+|<sub>Kundmöte|<sub>Första kundmöte med Johan|<sub>0.5|
 |…|…|…|
- | |Summa|4.5|
- | |Tid totalt i projektet|4.5 |
+ | |<sub>Summa|<sub>4.5|
+ | |<sub>Tid totalt i projektet|<sub>4.5 |
 
 **Iteration 1**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Handledning|Med Tobias|1|
-|Dokumentation|Teknisk dokumentation, Visionen, Projektplan|2|
-|IT-avdelningen|Kontakta IT-avdelningen|1.5|
-|Dokumentation|Kravspecifikation|1|
-|Github wiki|Fixa med wikin|1|
-|Kundmöte|Möte med kunden|1|
+|<sub>Handledning|<sub>Med Tobias|<sub>1|
+|<sub>Dokumentation|<sub>Teknisk dokumentation, Visionen, Projektplan|<sub>2|
+|<sub>IT-avdelningen|<sub>Kontakta IT-avdelningen|<sub>1.5|
+|<sub>Dokumentation|<sub>Kravspecifikation|<sub>1|
+|<sub>Github wiki|<sub>Fixa med wikin|<sub>1|
+|<sub>Kundmöte|<sub>Möte med kunden|<sub>1|
 |…|…|…|
- | |Summa|7.5|
- | |Tid totalt i projektet|12|
+ | |<sub>Summa|<sub>7.5|
+ | |<sub>Tid totalt i projektet|<sub>12|
 
 **Iteration 2**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Handledning|Med Tobias|0.5|
-|Påbörja implementationen|Hantera bokning|5|
-|Dokumentation|Fortsätta med vision, projektrapport, risklista|2|
+|<sub>Handledning|<sub>Med Tobias|<sub>0.5|
+|<sub>Påbörja implementationen|<sub>Hantera bokning|<sub>5|
+|<sub>Dokumentation|<sub>Fortsätta med vision, projektrapport, risklista|<sub>2|
 |…|…|…|
- | |Summa|7.5|
- | |Tid totalt i projektet|19.5|
+ | |<sub>Summa|<sub>7.5|
+ | |<sub>Tid totalt i projektet|<sub>19.5|
 
 **Iteration 3**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Handledning|Med Tobias|0.5|
-|Ge feedback till refernsgrupp|Hantera bokning|2|
-|Koppla ihop server och klient|server och klient ska kopplas ihop|2|
-|Implementation|Spara ner bokning i databas|3|
-|Kundmöte|möte med kunden|1|
-|Dokumentation|Förbättra dokumentation efter feedback|1|
+|<sub>Handledning|<sub>Med Tobias|<sub>0.5|
+|<sub>Ge feedback till refernsgrupp|<sub>Hantera bokning|<sub>2|
+|<sub>Koppla ihop server och klient|<sub>server och klient ska kopplas ihop|<sub>2|
+|<sub>Implementation|<sub>Spara ner bokning i databas|<sub>3|
+|<sub>Kundmöte|<sub>möte med kunden|<sub>1|
+|<sub>Dokumentation|<sub>Förbättra dokumentation efter feedback|<sub>1|
 |…|…|…|
- | |Summa|9.5|
- | |Tid totalt i projektet|29|
+ | |<sub>Summa|<sub>9.5|
+ | |<sub>Tid totalt i projektet|<sub>29|
 
 
 **Iteration 4**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Handledning|Med Tobias|0.5|
-|Gruppmöte|Planera veckan|1|
-|Bokning|validera bokning|4|
-|Bokning|Se om specifikt grupprum är bokat eller ej|6.5|
-|Presentation|Förbereda presentation|1.5|
-|Presentation|Presentation Inception|1|
-|Dokumentation|Uppdatera dokummentation|1|
-|Testning|Tester och testplan|0.5|
-|Planering|Planering inför iteration 5|1.5|
+|<sub>Handledning|<sub>Med Tobias|<sub>0.5|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1|
+|<sub>Bokning|<sub>validera bokning|<sub>4|
+|<sub>Bokning|<sub>Se om specifikt grupprum är bokat eller ej|<sub>6.5|
+|<sub>Presentation|<sub>Förbereda presentation|<sub>1.5|
+|<sub>Presentation|<sub>Presentation Inception|<sub>1|
+|<sub>Dokumentation|<sub>Uppdatera dokummentation|<sub>1|
+|<sub>Testning|<sub>Tester och testplan|<sub>0.5|
+|<sub>Planering|<sub>Planering inför iteration 5|<sub>1.5|
 |…|…|…|
- | |Summa|17.5|
- | |Tid totalt i projektet|46.5|
+ | |<sub>Summa|<sub>17.5|
+ | |<sub>Tid totalt i projektet|<sub>46.5|
 
 **Iteration 5**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Handledning|Med Tobias|0.5|
-|Gruppmöte|Planera veckan|1|
-|Dokumentation|Uppdatera dokumentationen|2|
-|Information om grupprum|Skrapa ner information om grupprum|11|
-|Research|Research om låsa sida|0.5|
-|Testning|Manuella tester|1.5|
-|Avbryta bokning|Kunna avbryta bokning i förtid|3|
-|Schema|Se schema för dagen|2.5|
-|Bugg|Bugg vid bokning|1|
+|<sub>Handledning|<sub>Med Tobias|<sub>0.5|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1|
+|<sub>Dokumentation|<sub>Uppdatera dokumentationen|2<sub>|
+|<sub>Information om grupprum|<sub>Skrapa ner information om grupprum|<sub>11|
+|<sub>Research|<sub>Research om låsa sida|<sub>0.5|
+|<sub>Testning|<sub>Manuella tester|<sub>1.5|
+|<sub>Avbryta bokning|<sub>Kunna avbryta bokning i förtid|<sub>3|
+|<sub>Schema|<sub>Se schema för dagen|<sub>2.5|
+|<sub>Bugg|<sub>Bugg vid bokning|<sub>1|
 |…|…|…|
- | |Summa|22|
- | |Tid totalt i projektet|69.5|
+ | |<sub>Summa|<sub>22|
+ | |<sub>Tid totalt i projektet|<sub>69.5|
 
 **Iteration 6**
 
-|Uppgift|kommentar|Tid|
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
 |-------|------|----------:|
-|Gruppmöte|Planera veckan|1|
-|Dokumentation|Uppdatera dokumentationen|3|
-|Kundmöte|Möte med kund|1|
-|Respons|Respons elaboration|1.5|
-|Presentation|Delta på presentation av elaboration|1|
-|Skrapa information|Skrapa information om grupprum|0.5|
-|Mergea|Mergea master/backend/ln222pd-dev|1|
-|Testa så allt funkar|Testa så allt funkar efter merge|2|
-|Testa på Ipad|Testa applikationen på Ipad|1.5|
-|Testfall|Skriva testfall|2.5|
-|Bokning|Ej dubbelboka grupprum|3|
-|Avbryta bokning|Avbryta bokning|1|
-|Research|Research konvertera till app|1|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1|
+|<sub>Dokumentation|<sub>Uppdatera dokumentationen|<sub>3|
+|<sub>Kundmöte|<sub>Möte med kund|<sub>1|
+|<sub>Respons|<sub>Respons elaboration|<sub>1.5|
+|<sub>Presentation|<sub>Delta på presentation av elaboration|<sub>1|
+|<sub>Skrapa information|<sub>Skrapa information om grupprum|<sub>0.5|
+|<sub>Mergea|<sub>Mergea master/backend/ln222pd-dev|<sub>1|
+|<sub>Testa så allt funkar|<sub>Testa så allt funkar efter merge|<sub>2|
+|<sub>Testa på Ipad|<sub>Testa applikationen på Ipad|<sub>1.5|
+|<sub>Testfall|<sub>Skriva testfall|<sub>2.5|
+|<sub>Bokning|<sub>Ej dubbelboka grupprum|<sub>3|
+|<sub>Avbryta bokning|<sub>Avbryta bokning|<sub>1|
+|<sub>Research|<sub>Research konvertera till app|<sub>1|
 |…|…|…|
- | |Summa|20|
- | |Tid totalt i projektet|89.5|
+ | |<sub>Summa|<sub>20|
+ | |<sub>Tid totalt i projektet|<sub>89.5|
