@@ -9,7 +9,7 @@ Krav | Uppgift | Status | Skattad tid / pers. | Verklig tid / pers. | Ansvar
 x | Kundmöte | ej påbörjad | 1h | - | Alla
 x | Möte med gruppen| slutförd | 1h | 1h | Sofia, Jonas, Lukas
 x | Handledarmöte| ej påbörjad| 1h | 0.5h | Sofia, Jonas, Lukas
-x | Research/förbereda användartester | ej påbörjad | 3h | - | Alla
+x | Research/förbereda användartester | ej påbörjad | 3h | 0.5 | Sofia
 3.1 | Validering och felhantering bokning med användarnamn| ej påbörjad| 3h | - | Alla
 3.6 | Hålla klienten uppdaterad| påbörjad| 5h | - | Jonas, Lukas
 3.4 | Skrapa information om grupprum| påbörjad| 2h | 5h | Alva
@@ -20,7 +20,7 @@ x | Research/förbereda användartester | ej påbörjad | 3h | - | Alla
 3.3 | Indikera när grupprum blir upptaget| påbörjad| 1h | - | Lukas
 Dokumentation | Ändra arkitektur diagram | Påbörjad | 1h | 1h | Jonas
 3 | Validering för att kolla ifall en bokning är expired eller ej | Påbörjad | 3h | 5h | Jonas
-Dokumentation | Testspecifikation och testrapport | påbörjad | 2h | 3h | Sofia
+Dokumentation | Testspecifikation och testrapport | påbörjad | 2h | 3.5h | Sofia
 Testning | Manuella tester | påbörjad | 4h | 2h | Sofia
 Dokumentation | Skriva analyser | ej påbörjad | 2h | - | Sofia
 Dokumentation | Formatera dokumentationen | påbörjad | 2h | 2h | Sofia
