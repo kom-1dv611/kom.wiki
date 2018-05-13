@@ -105,8 +105,9 @@ Countdown|Tiden räknas även ner|60 minuter
 Dynamisk Färgändring|Misslyckades|180 minuter
 Kundmöte|Inställed|120 minuter
 Syncning|Påbörjad|240 minuter
+Visa Dagens Schema|Påbörjad|120 minuter
 --- | --- | ---
-Summa: | 18 | timmar
+Summa: | 20 | timmar
 
 #### Reflektion
 Mycket WIP denna vecka då mycket hänger på att jag får ut viss data från servern.
