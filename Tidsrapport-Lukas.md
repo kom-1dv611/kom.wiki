@@ -107,3 +107,7 @@ Kundmöte|Inställed|120 minuter
 Syncning|Påbörjad|240 minuter
 --- | --- | ---
 Summa: | 18 | timmar
+
+#### Reflektion
+Mycket WIP denna vecka då mycket hänger på att jag får ut viss data från servern.
+Jag var tvungen att sluta arbeta innan jag får ut datan jag behöver för att testa.
