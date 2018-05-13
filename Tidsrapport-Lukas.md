@@ -104,5 +104,6 @@ Available in X|Enkelt ändring men jag testade flera olika lösningar|120 minute
 Countdown|Tiden räknas även ner|60 minuter
 Dynamisk Färgändring|Misslyckades|180 minuter
 Kundmöte|Inställed|120 minuter
+Syncning|Påbörjad|240 minuter
 --- | --- | ---
-Summa: | 14 | timmar
+Summa: | 18 | timmar
