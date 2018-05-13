@@ -15,7 +15,7 @@
 <sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 2h |<sub> 14h |<sub> Alva
 <sub>3.1.1 |<sub> Kolla så vi inte dubbelbokar rum|<sub> slutförd|<sub> 4h |<sub> 10.5h |<sub>  Sofia
 <sub>3 |<sub> Boka ett rum i framtiden |<sub> Påbörjad|<sub> 5h |<sub> 4h |<sub> Jonas
-<sub>2.2 |<sub> Visa schema för dagen|<sub> ej påbörjad|<sub> 3h |<sub> 2h |<sub> Lukas
+<sub>2.2 |<sub> Visa schema för dagen|<sub> Påbörjad|<sub> 3h |<sub> 2h |<sub> Lukas
 <sub>3.3 |<sub> Indikera när grupprum blir upptaget| <sub>påbörjad|<sub> 1h |<sub> 4h |<sub> Lukas
 <sub>Dokumentation |<sub> Ändra arkitektur diagram | <sub>Påbörjad |<sub> 1h |<sub> 1h |<sub> Jonas
 <sub>3 |<sub> Validering för att kolla ifall en bokning är expired eller ej |<sub> Påbörjad |<sub> 3h |<sub> 5h | <sub>Jonas
