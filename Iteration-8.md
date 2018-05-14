@@ -6,22 +6,22 @@
 <sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
 <sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
-<sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Alla
-<sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
+<sub>x | <sub>Möte med gruppen|<sub> Slutförd | <sub>1h | <sub>1h | <sub>Alla
+<sub>x |<sub> Handledarmöte|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
 <sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> Slutförd |<sub> 2h | <sub> 1h | <sub>Lukas, Jonas
 <sub>3.8 |<sub> Dagens schema|<sub> Påbörjad|<sub> 1h | <sub> - | <sub>Lukas
 <sub>3.8 |<sub> Skicka ut dagens schema till klienten |<sub> Slutförd |<sub> 1h | <sub> 2h | <sub>Jonas
-<sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
-<sub>3.4 |<sub> Information om grupprum|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
-<sub>x |<sub> Postman tester|<sub> ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
-<sub>x |<sub> Användartester|<sub> ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
-<sub>x |<sub> Påbörja rapporten|<sub> ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
-<sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
-<sub>3.5 |<sub> Analys av iteration|<sub> påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
-<sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
-<sub>x |<sub> Felmeddelande|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
-<sub>4 |<sub> Design|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
-<sub>x |<sub> Dokumentation|<sub> påbörjad|<sub> 3h | <sub> - | <sub>Alla
+<sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> Ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
+<sub>3.4 |<sub> Information om grupprum|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
+<sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
+<sub>x |<sub> Användartester|<sub> Ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
+<sub>x |<sub> Påbörja rapporten|<sub> Ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
+<sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> Påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
+<sub>3.5 |<sub> Analys av iteration|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
+<sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> Påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
+<sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
+<sub>4 |<sub> Design|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
+<sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 3h | <sub> - | <sub>Alla
 
 **Skattad tid**: 37h
 
