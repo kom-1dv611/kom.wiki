@@ -8,7 +8,7 @@ Det som tog mycket tid i interation 7 var att dels skrapa ut information för al
 <sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Alla
 <sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
-<sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> ej påbörjad|<sub> 2h | <sub> 1h | <sub>Lukas, Jonas
+<sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> Slutförd |<sub> 2h | <sub> 1h | <sub>Lukas, Jonas
 <sub>3.8 |<sub> Dagens schema|<sub> Påbörjad|<sub> 1h | <sub> - | <sub>Lukas
 <sub>3.8 |<sub> Skicka ut dagens schema till klienten |<sub> Slutförd |<sub> 1h | <sub> 1h | <sub>Jonas
 <sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
