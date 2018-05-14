@@ -1,5 +1,5 @@
 ### Analys av föregående iteration
-
+Det som tog mest tid under föregående iteration är att skrapa ner information om grupprummen från timeEdit. Det är svårt att få ut de element som vi behöver från timeEdit för att kunna skrapa ner informationen. Annar har vi hållit vår tidsplanering rätt bra under iteration 6.
 
 ### Iteration 7
 
