@@ -8,7 +8,7 @@
 <sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Alla
 <sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
-<sub>x |<sub> Bugg available alltid true (l[länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
+<sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
 <sub>x |<sub> Dagens schema|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Jonas, Lukas
 <sub>x |<sub>Bokning tas bort om man inte checkar in = book later|<sub> ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
 <sub>x |<sub> Information om grupprum|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
