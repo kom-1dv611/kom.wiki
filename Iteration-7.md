@@ -41,5 +41,5 @@
 <sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 69.5
 <sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>76
-<sub>7 |<sub><sub> - | <sub>22.5 | <sub>21.5 |<sub> - |<sub> -
-Total tid | <sub>90 |<sub> 112 |<sub> 120 | <sub>86.5 |<sub> 362.5<sub>
+<sub>7 |<sub><sub> 16 | <sub>22.5 | <sub>21.5 |<sub> - |<sub> -
+Total tid | <sub>106 |<sub> 112 |<sub> 120 | <sub>86.5 |<sub> 362.5<sub>
