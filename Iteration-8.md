@@ -15,7 +15,8 @@ Det som tog mycket tid i interation 7 var att dels skrapa ut information för al
 <sub>x |<sub> Postman tester|<sub> ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
 <sub>x |<sub> Användartester|<sub> ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
 <sub>x |<sub> Påbörja rapporten|<sub> ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
-<sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Jonas, Alva
+<sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
+<sub>2.2 |<sub> Fixa buggar|<sub> påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Jonas
 <sub>x |<sub> Felmeddelande|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
 <sub>4 |<sub> Design|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Dokumentation|<sub> påbörjad|<sub> 3h | <sub> - | <sub>Alla
