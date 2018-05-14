@@ -1,5 +1,5 @@
 ### Analys av föregående iteration
-
+Det som tog mycket tid i interation 7 var att dels skrapa ut information för alla grupprum, då vi testat att få ut informationen på olika sätt, dels att kolla så vi inte dubbelbokar rum, då det blev komplicerat att kolla bland både våra egna bokningar, samt de bokningar som finns i timeEdit och refaktoraera och rensa koden eftersom vi ville förbättra hur vi hanterar bokningar i vårt bokningssystem. Annars har vi hållt tidsplaneringen rätt bra under föregående iteration.
 
 ### Iteration 8
 
