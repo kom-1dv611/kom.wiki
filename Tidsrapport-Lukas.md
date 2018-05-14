@@ -118,7 +118,7 @@ Jag var tvungen att sluta arbeta innan jag får ut datan jag behöver för att t
 Uppgift | Kommentar | Tid|
 --- | --- | ---
 Gruppmöte|Möte med gruppen|60 minuter
-Handledarmöte|Möte med Tobias|60 minuter
 Dokumentation|Wiki edits|60 minuter
+Sync prep bugfix|Ändrat kod för hantering av info ifrån annan route|120 minuter
 --- | --- | ---
-Summa: | 3 | timmar
+Summa: | 4 | timmar
