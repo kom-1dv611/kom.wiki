@@ -12,7 +12,7 @@
 <sub>x | <sub>Research/förbereda användartester |<sub> påbörjad |<sub> 3h |<sub> 2h |<sub> Alva
 <sub>3.1 |<sub> Validering och felhantering bokning med användarnamn|<sub> ej påbörjad|<sub> 3h |<sub> - |<sub> Alla
 <sub>3.6 |<sub> Hålla klienten uppdaterad|<sub> påbörjad|<sub> 5h |<sub> 4h | <sub>Jonas, Lukas
-<sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 2h |<sub> 14h |<sub> Alva
+<sub>3.4 |<sub> Skrapa information om grupprum|<sub> påbörjad|<sub> 10h |<sub> 14h |<sub> Alva
 <sub>3.1.1 |<sub> Kolla så vi inte dubbelbokar rum|<sub> slutförd|<sub> 4h |<sub> 10.5h |<sub>  Sofia
 <sub>3 |<sub> Boka ett rum i framtiden |<sub> Påbörjad|<sub> 5h |<sub> 4h |<sub> Jonas
 <sub>2.2 |<sub> Visa schema för dagen|<sub> Påbörjad|<sub> 3h |<sub> 2h |<sub> Lukas
@@ -41,5 +41,5 @@
 <sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 69.5
 <sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>76
-<sub>7 |<sub><sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
+<sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
 Total tid | <sub>106 |<sub> 112 |<sub> 120 | <sub>86.5 |<sub> 443.5<sub>
