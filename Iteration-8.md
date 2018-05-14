@@ -8,8 +8,8 @@ Det som tog mycket tid i interation 7 var att dels skrapa ut information för al
 <sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Alla
 <sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
-<sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
-<sub>3.8 |<sub> Dagens schema|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Jonas, Lukas
+<sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> ej påbörjad|<sub> 2h | <sub> 1h | <sub>Lukas, Jonas
+<sub>3.8 |<sub> Dagens schema|<sub> Påbörjad|<sub> 1h | <sub> 0.5 | <sub>Jonas, Lukas
 <sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
 <sub>3.4 |<sub> Information om grupprum|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Postman tester|<sub> ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
@@ -17,7 +17,7 @@ Det som tog mycket tid i interation 7 var att dels skrapa ut information för al
 <sub>x |<sub> Påbörja rapporten|<sub> ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
 <sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
 <sub>3.5 |<sub> Analys av iteration|<sub> påbörjad|<sub> 1h | <sub> 1h | <sub>Sofia
-<sub>2.2 |<sub> Fixa buggar|<sub> påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
+<sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
 <sub>x |<sub> Felmeddelande|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
 <sub>4 |<sub> Design|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Dokumentation|<sub> påbörjad|<sub> 3h | <sub> - | <sub>Alla
