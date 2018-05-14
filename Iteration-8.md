@@ -1,0 +1,38 @@
+### Analys av föregående iteration
+
+
+### Iteration 8
+
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
+--- | --- | --- | --- | --- | ---
+<sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
+<sub>x | <sub>Möte med gruppen|<sub> slutförd | <sub>1h | <sub>1h | <sub>Alla
+<sub>x |<sub> Handledarmöte|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
+<sub>x |<sub> Bugg available alltid true (l[länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
+<sub>x |<sub> Dagens schema|<sub> ej påbörjad|<sub> 1h | <sub> - | <sub>Jonas, Lukas
+<sub>x |<sub>Bokning tas bort om man inte checkar in = book later|<sub> ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
+<sub>x |<sub> Information om grupprum|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
+<sub>x |<sub> Postman tester|<sub> ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
+<sub>x |<sub> Användartester|<sub> ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
+<sub>x |<sub> Påbörja rapporten|<sub> ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
+<sub>x |<sub> Avbryta bokning - den aktuella|<sub> påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Jonas, Alva
+<sub>x |<sub> Felmeddelande|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
+<sub>x |<sub> Design|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
+<sub>x |<sub> Dokumentation|<sub> påbörjad|<sub> 3h | <sub> - | <sub>Alla
+
+**Skattad tid**: 37h
+
+
+**Samlad tidsrapport**
+
+<sub>Iteration | <sub>Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
+--- | --- | --- | --- | --- | --- 
+<sub>0 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 | <sub>8.5 |<sub> 31
+<sub>2 | <sub>6.5 |<sub> 7.5 |<sub> 7.5 |<sub> 3 | <sub>24.5
+<sub>3 |<sub> 9.5 |<sub> 9.5 |<sub> 10.5 |<sub> 13 |<sub> 42.5
+<sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 69.5
+<sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
+<sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>76
+<sub>7 |<sub><sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
+Total tid | <sub>106 |<sub> 112 |<sub> 120 | <sub>86.5 |<sub> 443.5<sub>
