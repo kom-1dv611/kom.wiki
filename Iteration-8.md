@@ -16,7 +16,7 @@ Det som tog mycket tid i interation 7 var att dels skrapa ut information för al
 <sub>x |<sub> Användartester|<sub> ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
 <sub>x |<sub> Påbörja rapporten|<sub> ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
 <sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
-<sub>3.5 |<sub> Analys av iteration|<sub> påbörjad|<sub> 1h | <sub> 1h | <sub>Sofia
+<sub>3.5 |<sub> Analys av iteration|<sub> påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
 <sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
 <sub>x |<sub> Felmeddelande|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
 <sub>4 |<sub> Design|<sub> ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
