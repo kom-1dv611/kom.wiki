@@ -129,3 +129,16 @@
 | | <sub>Summa |<sub> 16
 | | <sub>Tid sedan föregående iteration |<sub> 90
 | | <sub>Total tid i projektet |<sub> 106
+
+***
+
+**Iteration 8, Vecka 20**
+
+<sub>Krav | <sub>Uppgift | <sub>Tid(h)
+--- | --- | --- 
+<sub>x |<sub> Kundmöte |<sub> 1
+<sub>x |<sub> Gruppmöte |<sub> 1
+... | ... | ... 
+| | <sub>Summa |<sub> -
+| | <sub>Tid sedan föregående iteration |<sub> 106
+| | <sub>Total tid i projektet |<sub> -
