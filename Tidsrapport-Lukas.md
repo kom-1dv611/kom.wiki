@@ -113,3 +113,12 @@ Summa: | 21 | timmar
 #### Reflektion
 Mycket WIP denna vecka då mycket hänger på att jag får ut viss data från servern.
 Jag var tvungen att sluta arbeta innan jag får ut datan jag behöver för att testa.
+
+#### Iteration 8
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Gruppmöte|Möte med gruppen|60 minuter
+Handledarmöte|Möte med Tobias|60 minuter
+Dokumentation|Wiki edits|60 minuter
+--- | --- | ---
+Summa: | 3 | timmar
