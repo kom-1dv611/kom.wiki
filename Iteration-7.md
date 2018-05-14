@@ -42,4 +42,4 @@
 <sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>76
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
-Total tid | <sub>106 |<sub> 112 |<sub> 120 | <sub> 107.5 |<sub> 443.5<sub>
+<sub>Total tid | <sub>106 |<sub> 112 |<sub> 120 | <sub> 107.5 |<sub> 443.5<sub>
