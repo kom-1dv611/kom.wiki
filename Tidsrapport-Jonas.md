@@ -120,11 +120,29 @@
 
 <sub>Uppgift | <sub>Kommentar |<sub> Tid (h)
   ---   |    ---    | ---
-<sub>Kundmöte | <sub>Möte med kund | <sub>-
-<sub>3 |<sub> Refaktorera om och rensa kod |<sub> 2
-<sub>3 | <sub>Validering för att kolla ifall en bokning är expired eller ej |<sub> 3
+<sub>Kundmöte | <sub>Möte med kund | <sub> 1
+<sub>Gruppmöte| <sub>Möte med gruppen| <sub> 1
+<sub>Handledarmöte | <sub>Möte med Tobias | <sub> 0.5
+<sub>3 |<sub> Refaktorera om och rensa kod, blev dock rätt misslyckat |<sub> 9
+<sub>3 | <sub>Validering för att kolla ifall en bokning är expired eller ej |<sub> 5
 <sub>Dokumentation | <sub>Ändra arkitektur diagram | <sub>1
-<sub>3 | <sub>Boka ett rum i framtiden |<sub> 2
+<sub>3 | <sub>Boka ett rum i framtiden |<sub> 4
+||
+||<sub> **Summa** | <sub>**21.5**
+|| <sub>**Tid totalt i projektet** | <sub>**120**
+
+***
+
+### Iteration 8 (Vecka 20)
+
+<sub>Uppgift | <sub>Kommentar |<sub> Tid (h)
+  ---   |    ---    | ---
+<sub>Kundmöte | <sub>Möte med kund | <sub> 1
+<sub>Gruppmöte| <sub>Möte med gruppen| <sub> 1
+<sub>Handledarmöte | <sub>Möte med Tobias | <sub> 0.5
+<sub>3.8 | <sub>Skicka ut dagens schema till klienten | <sub>2 
+<sub>3.3 | <sub>Fixa bugg med indikation av tillgängliga grupprum |<sub> 2.5
+<sub>Bugg | <sub>Bugg, available alltid true i specifikt rum |<sub> 1
 ||
 ||<sub> **Summa** | <sub>**-**
 || <sub>**Tid totalt i projektet** | <sub>**-**
