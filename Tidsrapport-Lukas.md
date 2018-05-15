@@ -121,5 +121,6 @@ Gruppmöte|Möte med gruppen|60 minuter
 Dokumentation|Wiki edits|60 minuter
 Sync prep bugfix|Ändrat kod för hantering av info ifrån annan route|120 minuter
 Sync Specfic Room||120 minuter
+Schedule Fix|Krashade efter en updatering i routes|30 minuter
 --- | --- | ---
-Summa: | 6 | timmar
+Summa: | 6.5 | timmar
