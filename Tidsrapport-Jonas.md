@@ -145,5 +145,5 @@
 <sub>Refaktorera| <sub>Rensade utdaterade och oanvända metoder, refaktorerade kod |<sub> 1
 <sub>3.9| <sub>Implementering av baskrav |<sub> 1.5
 ||
-||<sub> **Summa** | <sub>**-**
+||<sub> **Summa** | <sub>**10.5**
 || <sub>**Tid totalt i projektet** | <sub>**-**
