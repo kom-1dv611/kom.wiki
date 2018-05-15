@@ -93,7 +93,7 @@
 <sub>Research | <sub>Låsa sidan på iPad | <sub>0.5
 ... | ... | ... 
 | |<sub> Summa |<sub> 21.5
-| | <sub>Tid sedan föregående iteration | <sub>v46.5
+| | <sub>Tid sedan föregående iteration | <sub>46.5
 | | <sub>Total tid i projektet |<sub> 68
 
 ***
@@ -138,6 +138,7 @@
 --- | --- | --- 
 <sub>x |<sub> Kundmöte |<sub> 1
 <sub>x |<sub> Gruppmöte |<sub> 1
+<sub>3.4 |<sub> Skrapa information om grupprum |<sub> -
 ... | ... | ... 
 | | <sub>Summa |<sub> -
 | | <sub>Tid sedan föregående iteration |<sub> 106
