@@ -8,7 +8,7 @@
 <sub>2.1 - Användargränssnitt | <sub>Så få knapptryck som möjligt. |<sub>1 |<sub>Påbörjad | <sub>Hög | -
 <sub>2.2 - Användargränssnitt | <sub>Indikera tillgänglighet av rum | <sub>1| <sub>Slutförd | <sub>Hög| <sub>3.3
 <sub>2.3 - Användargränssnitt | <sub>Kunna filtrera grupprum|- | <sub>Slutförd  | <sub>Medium | -
-<sub>2.4 - Användargränssnitt | <sub>Anpassad till Ipad |- | <sub>Påbörjad  | <sub>Hög | -
+<sub>2.4 - Användargränssnitt | <sub>Anpassad till Ipad |<sub>1 | <sub>Påbörjad  | <sub>Hög | -
 <sub>3.1 - Bokning | <sub>Boka med användarnamn|<sub>3 | <sub>Slutförd|<sub> Medium | - 
 <sub>3.3 - Bokning | <sub>Kunna se om ett grupprum är tillgängligt eller ej |<sub>2| <sub>Slutförd| <sub>Hög | -
 <sub>3.4 - Bokning | <sub>Kunna se information om grupprummet (ex. antal personer, projektor)|- | <sub>Påbörjad| <sub>Medium | -
