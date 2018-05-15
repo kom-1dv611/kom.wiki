@@ -52,7 +52,7 @@ För dokumentation kommer vi använda oss utav GitHub Wiki och Google Docs.
 <sub>17 | <sub>Elaboration | <sub>[Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5) |
 <sub>18 | <sub>Construction | <sub>[Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)  | <sub>Ja
 <sub>19 | <sub>Construction | <sub>[Iteration 7](https://github.com/kom-1dv611/kom/wiki/Iteration-7) |
-<sub>20 | <sub>Construction | <sub>[Iteration 8](https://github.com/kom-1dv611/kom/wiki/Iteration-8) |<ub>Ja
+<sub>20 | <sub>Construction | <sub>[Iteration 8](https://github.com/kom-1dv611/kom/wiki/Iteration-8) |<sub>Ja
 <sub>21 | <sub>Transition | <sub>Iteration 9 |
 <sub>22 |<sub> Transition | <sub>Iteration 10 |
 <sub>23 |<sub> Avslut | |
@@ -76,4 +76,4 @@ För dokumentation kommer vi använda oss utav GitHub Wiki och Google Docs.
 <sub>Vi kom överens om att Sofia skulle vara Projektledare, Jonas Testansvarig, Alva Tekniskt-ansvarig och Lukas Kund/Krav-ansvarig.
 
 ## Leverans till kund
-<sub>Vi har levererat applikationen till kunden vid 2 tillfällen. Se tidsplanen.
+<sub>Vi har levererat applikationen till kunden vid tre tillfällen. Se tidsplanen.
