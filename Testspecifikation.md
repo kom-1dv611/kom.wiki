@@ -70,12 +70,12 @@ ID| Beskrivning| Testfall
 <br>
 #### Testfall 3 - Bokning av rum misslyckas med icke korrekt ifyllt användarnamn
 
+<sub>Krav som testas: 3.1
+
 <sub>**Indata:** Fyll i ett användarnamn med mindre än fyra tecken<br>
 **Förväntat utdata:** Felmeddelande ska visas.
 
 <sub>**Teststeg:**
-
-<sub>Krav som testas: 3.1
 
 <sub>1. Gå in på ett specifikt rum. <br>
 2. Klicka på "Book now"<br>
