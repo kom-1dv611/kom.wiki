@@ -18,8 +18,10 @@
 
 ## Individuellt numrerade baskrav
 <sub>**1.** Ett stilrent användargränssnitt där man kan sköta bokningar med så få knapptryck som möjligt.  
-**2.** Med hjälp av TimeEdit ska användargränssnittet kunna indikera om grupprummet är tillgängligt eller upptaget och hur länge.  
+**2.** Med hjälp av TimeEdit ska användargränssnittet kunna indikera om grupprummet är tillgängligt eller upptaget och hur länge. Samt visa information om grupprummet.
 **3.** Är grupprummet tillgängligt ska man kunna boka det med sitt lnu-användarnamn.  
-**4.** Rummet kommer bli bokningsbart igen om man inte har loggat in med sitt användarnamn inom 15 minuter.  
+**4.** Det ska gå att boka ett rum framåt i tiden. Rummet kommer bli bokningsbart igen om man inte har loggat in med sitt användarnamn inom 15 minuter.  
+**5** Det ska gå att avbryta en bokning i förtid.
+**6** Grupprummen ska kunna filtreras efter byggnad.
 
 <sub>_Godkänd av kund 180412_
