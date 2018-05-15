@@ -16,10 +16,11 @@
 
 <sub>**Samlad tidsrapport*
 
-<sub>Iteration |<sub> Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
+<sub>Iteration | <sub>Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
 --- | --- | --- | --- | --- | --- 
-<sub>0 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>4.5 | <sub>18
-<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 |<sub> 8.5 | <sub>31
-<sub>2 | <sub>6.5 |<sub> 7.5 | <sub>7.5 |<sub> 3 | <sub>24.5
+<sub>0 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 | <sub>9.5 |<sub> 32
+<sub>2 | <sub>6.5 |<sub> 7.5 |<sub> 7.5 |<sub> 3 | <sub>24.5
 <sub>3 |<sub> 9.5 |<sub> 9.5 |<sub> 10.5 |<sub> 13 |<sub> 42.5
-<sub>Total tid |<sub> 28 | <sub>29 |<sub> 30 |<sub> 29 | <sub>116
+<sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 72.5
+<sub>Total tid | <sub>28 |<sub> 29 |<sub> 30 | <sub>30 |<sub> 114<sub>
