@@ -84,7 +84,7 @@
 |<sub>Schema|<sub>Se schema för dagen|<sub>2.5|
 |<sub>Bugg|<sub>Bugg vid bokning|<sub>1|
 |…|…|…|
- | |<sub>Summa|<sub>22|
+ | |<sub>Summa|<sub>23|
  | |<sub>Tid totalt i projektet|<sub>69.5|
 
 **Iteration 6**
