@@ -22,8 +22,9 @@
 <sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
 <sub>4 |<sub> Design|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 3h | <sub> - | <sub>Alla
+<sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 1h | <sub> 1h | <sub>Sofia
 
-**Skattad tid**: 37h
+**Skattad tid**: 38h
 
 
 **Samlad tidsrapport**
