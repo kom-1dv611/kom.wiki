@@ -11,7 +11,7 @@
 <sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> Slutförd |<sub> 2h | <sub> 1h | <sub>Lukas, Jonas
 <sub>3.8 |<sub> Dagens schema|<sub> Påbörjad|<sub> 1h | <sub> - | <sub>Lukas
 <sub>3.8 |<sub> Skicka ut dagens schema till klienten |<sub> Slutförd |<sub> 1h | <sub> 2h | <sub>Jonas
-<sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> Ej påbörjad|<sub> 6h | <sub> - | <sub>Jonas, Alva, Sofia
+<sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> påbörjad|<sub> 6h | <sub> 1.5 | <sub>Jonas, Sofia
 <sub>3.4 |<sub> Information om grupprum|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
 <sub>x |<sub> Användartester|<sub> Ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
