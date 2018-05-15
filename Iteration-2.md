@@ -16,9 +16,9 @@ Skicka vision och få godkänt av Ted.
 
 <sub>**Samlad tidsrapport**
 
-<sub>Iteration | <sub>Alva | <sub>Sofia | <sub>Jonas | <sub>Lukas | <sub>Totalt
+<sub>Iteration | <sub>Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
 --- | --- | --- | --- | --- | --- 
-<sub>0 |<sub> 4.5 | <sub>4.5 | <sub>4.5 | <sub>4.5 | <sub>18
-<sub>1 | <sub>7.5 |<sub> 7.5 | <sub>7.5 | <sub>8.5 | <sub>31
-<sub>2 | <sub>6.5 | <sub>7.5 | <sub>7.5 | <sub>3 | <sub>24.5
-<sub>Total tid | <sub>18.5 | <sub>19.5 | <sub>19.5 | <sub>16 | <sub>73.5
+<sub>0 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 | <sub>9.5 |<sub> 32
+<sub>2 | <sub>6.5 |<sub> 7.5 |<sub> 7.5 |<sub> 3 | <sub>24.5
+<sub>Total tid | <sub>18.5 |<sub> 19.5 |<sub> 19.5 | <sub>17 |<sub> 74.5<sub>
