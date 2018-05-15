@@ -1,6 +1,6 @@
 ## Tidsrapport för Jonas Erixon
 
-### Iteration 0 (Vecka 12)
+## Iteration 0 (Vecka 12)
 
 <sub>Uppgift |<sub> Kommentar |<sub> Tid (h)
   ---   |    ---    | ---
@@ -13,9 +13,9 @@
 || <sub>**Summa** | <sub>**4.5**
 || <sub>**Tid totalt i projektet** | <sub>**4.5** 
 
-***
+<br> 
 
-### Iteration 1 (Vecka 13)
+## Iteration 1 (Vecka 13)
 
 <sub>Uppgift | <sub>Kommentar | <sub>Tid (h)
   ---   |    ---    | ---
@@ -28,9 +28,9 @@
 || <sub>**Summa** |<sub>**7.5**
 || <sub>**Tid totalt i projektet** | <sub>**12**
 
-***
+<br> 
 
-### Iteration 2 (Vecka 14)
+## Iteration 2 (Vecka 14)
 
 <sub>Uppgift | <sub>Kommentar | <sub>Tid (h)
   ---   |    ---    | ---
@@ -41,9 +41,9 @@
 || <sub>**Summa** | <sub>**7.5**
 || <sub>**Tid totalt i projektet** | <sub>**19.5**
 
-***
+<br> 
 
-### Iteration 3 (Vecka 15)
+## Iteration 3 (Vecka 15)
 
 <sub>Uppgift | <sub>Kommentar | <sub>Tid (h)
   ---   |    ---    | ---
@@ -57,10 +57,9 @@
 || <sub>**Summa** | <sub>**10.5**
 ||<sub> **Tid totalt i projektet** | <sub>**30**
 
+<br> 
 
-***
-
-### Iteration 4 (Vecka 16)
+## Iteration 4 (Vecka 16)
 
 <sub>Uppgift | <sub>Kommentar | <sub>Tid (h)
   ---   |    ---    | ---
@@ -77,9 +76,9 @@
 || <sub>**Summa** | <sub>**21.5**
 || <sub>**Tid totalt i projektet** | <sub>**51.5**
 
-***
+<br> 
 
-### Iteration 5 (Vecka 17)
+## Iteration 5 (Vecka 17)
 
 <sub>Uppgift |<sub> Kommentar | <sub>Tid (h)
   ---   |    ---    | ---
@@ -94,9 +93,9 @@
 || <sub>**Summa** | <sub>**31.5**
 || <sub>**Tid totalt i projektet** | <sub>**83**
 
-***
+<br> 
 
-### Iteration 6 (Vecka 18)
+## Iteration 6 (Vecka 18)
 
 <sub>Uppgift | <sub>Kommentar | <sub>Tid (h)
   ---   |    ---    | ---
@@ -114,9 +113,9 @@
 || <sub>**Summa** | <sub>**15.5**
 || <sub>**Tid totalt i projektet** | <sub>**98.5**
 
-***
+<br> 
 
-### Iteration 7 (Vecka 19)
+## Iteration 7 (Vecka 19)
 
 <sub>Uppgift | <sub>Kommentar |<sub> Tid (h)
   ---   |    ---    | ---
@@ -131,9 +130,9 @@
 ||<sub> **Summa** | <sub>**21.5**
 || <sub>**Tid totalt i projektet** | <sub>**120**
 
-***
+<br> 
 
-### Iteration 8 (Vecka 20)
+## Iteration 8 (Vecka 20)
 
 <sub>Uppgift | <sub>Kommentar |<sub> Tid (h)
   ---   |    ---    | ---
@@ -143,6 +142,8 @@
 <sub>3.8 | <sub>Skicka ut dagens schema till klienten | <sub>2 
 <sub>3.3 | <sub>Fixa bugg med indikation av tillgängliga grupprum |<sub> 2.5
 <sub>Bugg | <sub>Bugg, available alltid true i specifikt rum |<sub> 1
+<sub>Refaktorera| <sub>Rensade utdaterade och oanvända metoder, refaktorerade kod |<sub> 1
+<sub>3.9| <sub>Implementering av baskrav |<sub> 1.5
 ||
 ||<sub> **Summa** | <sub>**-**
 || <sub>**Tid totalt i projektet** | <sub>**-**
