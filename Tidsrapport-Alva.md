@@ -138,7 +138,8 @@
 --- | --- | --- 
 <sub>x |<sub> Kundmöte |<sub> 1
 <sub>x |<sub> Gruppmöte |<sub> 1
-<sub>3.4 |<sub> Skrapa information om grupprum |<sub> -
+<sub>x |<sub> Dokumentation |<sub> 1
+<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 2
 ... | ... | ... 
 | | <sub>Summa |<sub> -
 | | <sub>Tid sedan föregående iteration |<sub> 106
