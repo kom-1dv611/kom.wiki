@@ -22,6 +22,7 @@
 **3.** Är grupprummet tillgängligt ska man kunna boka det med sitt lnu-användarnamn.  
 **4.** Det ska gå att boka ett rum framåt i tiden. Rummet kommer bli bokningsbart igen om man inte har loggat in med sitt användarnamn inom 15 minuter.  
 **5** Det ska gå att avbryta en bokning i förtid.<br>
-**6** Grupprummen ska kunna filtreras efter byggnad.
+**6** Grupprummen ska kunna filtreras efter byggnad. <br>
+**7** Det ska gå att se dagens schema för ett specifikt grupprum.
 
 <sub>_Godkänd av kund 180412_
