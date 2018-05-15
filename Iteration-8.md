@@ -7,7 +7,7 @@
 --- | --- | --- | --- | --- | ---
 <sub>x | <sub>Kundmöte | <sub>Slutförd | <sub>1h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Möte med gruppen|<sub> Slutförd | <sub>1h | <sub>1h | <sub>Alla
-<sub>x |<sub> Handledarmöte|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
+<sub>x |<sub> Handledarmöte|<sub> Ej påbörjad|<sub> 1h | <sub> 0.5 | <sub>Sofia, Jonas
 <sub>x |<sub> Bugg available alltid true ([länk issue](https://github.com/kom-1dv611/kom/issues/32))|<sub> Slutförd |<sub> 2h | <sub> 1h | <sub>Lukas, Jonas
 <sub>3.8 |<sub> Dagens schema|<sub> Påbörjad|<sub> 1h | <sub> - | <sub>Lukas
 <sub>3.8 |<sub> Skicka ut dagens schema till klienten |<sub> Slutförd |<sub> 1h | <sub> 2h | <sub>Jonas
