@@ -12,12 +12,12 @@
 <sub>3.1 - Bokning | <sub>Boka med användarnamn|<sub>3 | <sub>Slutförd|<sub> Medium | - 
 <sub>3.3 - Bokning | <sub>Kunna se om ett grupprum är tillgängligt eller ej |<sub>2| <sub>Slutförd| <sub>Hög | -
 <sub>3.4 - Bokning | <sub>Kunna se information om grupprummet (ex. antal personer, projektor)|<sub> 2 | <sub>Påbörjad| <sub>Medium | -
-<sub>3.5 - Bokning | <sub>Kunna avbryta en bokning i förtid|<sub> 5 | <sub>Påbörjad| <sub>Hög | <sub>3.1
+<sub>3.5 - Bokning | <sub>Kunna avbryta en bokning i förtid|<sub> 5 | <sub>Slutförd| <sub>Hög | <sub>3.1
 <sub>3.6 - Bokning | <sub>Hålla bokningsinformation uppdaterad|<sub>2 | <sub>Påbörjad| <sub>Hög | <sub>3.3
 <sub>3.7 - Bokning | <sub>Se översikt över alla grupprum på LNU|<sub>2 | <sub>Slutförd|<sub>Hög | -
 <sub>3.8 - Bokning | <sub>Se dagens schema för ett specifikt rum|<sub> 7 | <sub>Påbörjad | <sub>Låg | -
-<sub>3.9 - Bokning |<sub> Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |<sub>4 | <sub>Ej Påbörjad |<sub> Hög | -
-<sub>3.10 - Bokning framåt i tiden | <sub>Kunna boka ett rum framåt i tiden|4 | <sub>påbörjad |<sub> Låg | -
+<sub>3.9 - Bokning |<sub> Rummet ska bli bokningsbart om man inte loggat in med sitt användarnamn efter 15 min |<sub>4 | <sub>Påbörjad |<sub> Hög | -
+<sub>3.10 - Bokning framåt i tiden | <sub>Kunna boka ett rum framåt i tiden|4 | <sub>Slutförd |<sub> Låg | -
 
 ## Kvalitétskrav
 
