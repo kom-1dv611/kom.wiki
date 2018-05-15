@@ -120,5 +120,6 @@ Uppgift | Kommentar | Tid|
 Gruppmöte|Möte med gruppen|60 minuter
 Dokumentation|Wiki edits|60 minuter
 Sync prep bugfix|Ändrat kod för hantering av info ifrån annan route|120 minuter
+Sync Specfic Room||120 minuter
 --- | --- | ---
-Summa: | 4 | timmar
+Summa: | 6 | timmar
