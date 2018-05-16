@@ -126,4 +126,4 @@ Sync Overview||90 minuter
 Sync Schedule||30 minuter
 Design Tweaks|större overview + ikoner|30 minuter
 --- | --- | ---
-Summa: | 7 | timmar
+Summa: | 7.5 | timmar
