@@ -123,5 +123,6 @@ Sync prep bugfix|Ändrat kod för hantering av info ifrån annan route|120 minut
 Sync Specfic Room||120 minuter
 Schedule Fix|Krashade efter en updatering i routes|30 minuter
 Sync Overview||90 minuter
+Sync Schedule||30 minuter
 --- | --- | ---
-Summa: | 6.5 | timmar
+Summa: | 7 | timmar
