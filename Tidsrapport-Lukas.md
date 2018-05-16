@@ -124,5 +124,6 @@ Sync Specfic Room||120 minuter
 Schedule Fix|Krashade efter en updatering i routes|30 minuter
 Sync Overview||90 minuter
 Sync Schedule||30 minuter
+Design Tweaks|större overview + ikoner|30 minuter
 --- | --- | ---
 Summa: | 7 | timmar
