@@ -75,7 +75,7 @@
 [Teknisk dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)<br>
 [Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur)<br>
 [Arbetsrutiner](https://github.com/kom-1dv611/kom/wiki/Arbetsrutiner)<br>
-[Tidsrapporter](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport-(Personlig))<br>
+[Personliga tidsrapporter](https://github.com/kom-1dv611/kom/wiki/Iteration-&-Tidsrapport-(Personlig))<br>
 [Instruktioner (starta applikationen)](https://github.com/kom-1dv611/kom/blob/master/README.md)<br>
 
 [Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1) |
