@@ -33,7 +33,7 @@
 <sub>Vi använder oss av Git för versionshantering och github som plattform där vi lägger upp all kod. Vi har valt att använda git och github på grund av att alla medlemmar i gruppen känner sig bekväma med att använda dessa.
 
 ## Dokumentation
-<sub>Vi har valt att använda oss av Github wiki och Google Docs för dokumentationen. Vi valde att använda Google Docs till projektplan och vision för att alla i gruppen skulle kunna skriva i dokumenten samtidigt, och att det underlättar att dela dokumenten med vår kund. Men till största del använder vi Github wiki.
+<sub>Vi har valt att använda oss av Github wiki för dokumentationen. Vi valde Github wiki eftersom alla i gruppen har använt det förut och vi anser att det är smidigt att ha allt samlat på ett ställe.
 
 ## Testning
 <sub>Vi kommer utföra manuella tester under projektets gång. När ny funktionalitet läggs till kommer den testas manuellt innan den anses färdigställd.
