@@ -144,6 +144,7 @@
 <sub>Bugg | <sub>Bugg, available alltid true i specifikt rum |<sub> 1
 <sub>Refaktorera| <sub>Rensade utdaterade och oanvända metoder, refaktorerade kod |<sub> 1
 <sub>3.9| <sub>Implementering av baskrav |<sub> 1.5
+<sub>3 | <sub>Fixade bugg med availability [issue](https://github.com/kom-1dv611/kom/issues/37) | <sub> 1.5
 ||
 ||<sub> **Summa** | <sub>**10.5**
 || <sub>**Tid totalt i projektet** | <sub>**-**
