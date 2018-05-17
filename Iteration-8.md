@@ -15,14 +15,14 @@
 <sub>3.4 |<sub> Information om grupprum|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
 <sub>x |<sub> Användartester|<sub> Ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
-<sub>x |<sub> Påbörja rapporten|<sub> Ej påbörjad|<sub> 3h | <sub> - | <sub>Alla
+<sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia
 <sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> Påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
 <sub>3.5 |<sub> Analys av iteration|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
 <sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> Påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
 <sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
 <sub>4 |<sub> Design|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 3h | <sub> - | <sub>Alla
-<sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 1h | <sub> 1.5h | <sub>Sofia
+<sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 1h | <sub> 2h | <sub>Sofia
 <sub>3.3 |<sub> Skriva om tillgänglighet av specifikt rum|<sub> Påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia
 <sub>x |<sub> Skriva om kod cancel booking & endTime|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
 
