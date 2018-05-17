@@ -240,7 +240,7 @@ ID| Beskrivning| Testfall
 3. Du kollar schema för grupprummet på en ipad som sitter utanför rummet.<br>
 3. Är det ledigt den tiden du vill boka, boka grupprummet till morgondagen.
 
-#### Testfall 4 - Översikt för alla grupprum
+#### Testfall 4 - Boka grupprum från översikten
 
 <sub>Krav som testas: 2.1, 4
 
@@ -250,6 +250,6 @@ ID| Beskrivning| Testfall
 
 <sub>1. Du planerar att sitta i ett grupprum och jobba under dagen<br>
 2. Du går in i loobyn på universitetet och kollar översikten för alla grupprum för att se vilka som är tillgängliga.<br>
-3. Du går till det grupprummet.
+3. Du bokar det grupprum du vill.
 
 
