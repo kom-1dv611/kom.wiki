@@ -60,3 +60,28 @@
 [Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4) |
 [Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5) |
 [Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6) 
+
+
+***
+
+### Construction
+
+[Vision](https://docs.google.com/document/d/1n9qr34DQTqtS3EXOKbq17moawdOU2U08H4AOSj7-AoE/edit) <br>
+[Projektplan](https://docs.google.com/document/d/1fkGXRzNww9igaMRDkm4Y8CstHeo_Y_-sOSpKsLsSU4A/edit)<br>
+[Risklista](https://github.com/kom-1dv611/kom/wiki/Risklista)<br>
+[Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)<br>
+[Testspecifikation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)<br>
+[Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport) <br>
+[Teknisk dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)<br>
+[Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur)<br>
+[Arbetsrutiner](https://github.com/kom-1dv611/kom/wiki/Arbetsrutiner)<br>
+[Instruktioner (starta applikationen)](https://github.com/kom-1dv611/kom/blob/master/README.md)<br>
+
+[Iteration 1](https://github.com/kom-1dv611/kom/wiki/Iteration-1) |
+[Iteration 2](https://github.com/kom-1dv611/kom/wiki/Iteration-2) |
+[Iteration 3](https://github.com/kom-1dv611/kom/wiki/Iteration-3) |
+[Iteration 4](https://github.com/kom-1dv611/kom/wiki/Iteration-4) |
+[Iteration 5](https://github.com/kom-1dv611/kom/wiki/Iteration-5) |
+[Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6) |
+[Iteration 7](https://github.com/kom-1dv611/kom/wiki/Iteration-7) |
+[Iteration 8](https://github.com/kom-1dv611/kom/wiki/Iteration-8) |
