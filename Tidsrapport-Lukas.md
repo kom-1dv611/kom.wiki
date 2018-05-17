@@ -125,5 +125,6 @@ Schedule Fix|Krashade efter en updatering i routes|30 minuter
 Sync Overview||90 minuter
 Sync Schedule||30 minuter
 Design Tweaks|större overview + ikoner|30 minuter
+Cancel Name Entry|Behöva ändra struktur för att få det att funka| 7 timmar
 --- | --- | ---
-Summa: | 7.5 | timmar
+Summa: | 14.5 | timmar
