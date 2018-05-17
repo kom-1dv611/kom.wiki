@@ -14,7 +14,8 @@
 <sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> påbörjad|<sub> 6h | <sub> 1.5 | <sub>Jonas, Sofia
 <sub>3.4 |<sub> Information om grupprum|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
-<sub>x |<sub> Användartester|<sub> Ej påbörjad|<sub> 8h | <sub> - | <sub>Sofia, Alva
+<sub>x |<sub> Användartester|<sub>påbörjad|<sub> 8h | <sub> 0.5h | <sub>Sofia, Alva
+<sub>x |<sub> Få applikationen att fungera på iPad till användartester |<sub>påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Alva
 <sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia
 <sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> Påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia
 <sub>3.5 |<sub> Analys av iteration|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
