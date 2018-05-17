@@ -23,9 +23,10 @@
 <sub>4 |<sub> Design|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 3h | <sub> - | <sub>Alla
 <sub>x |<sub> Dokumentation|<sub> Påbörjad|<sub> 1h | <sub> 1.5h | <sub>Sofia
+<sub>x |<sub> Tillgänglighet av specifikt rum|<sub> Påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia
 <sub>x |<sub> Skriva om kod cancel booking & endTime|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
 
-**Skattad tid**: 39h
+**Skattad tid**: 41h
 
 
 **Samlad tidsrapport**
