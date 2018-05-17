@@ -11,7 +11,7 @@
 <sub>Vi kommer även att skriva postman-tester för att testa vårt API.</sub>
 
 ### Ansvarsfördelning
-<sub>Jonas är testansvarig och kommer därmed se till att testspecifikationen uppdateras, testfall skrivs och att resultaten rapporteras. Lukas ansvarar i första hand för manuella tester på klienten. Alva, Sofia och Jonas ansvarar för manuella tester på servern. Alla i gruppen ansvarar för att användartester genomförs.
+<sub>Jonas är testansvarig och kommer därmed se till att testspecifikationen uppdateras, testfall skrivs och att resultaten rapporteras. Lukas ansvarar i första hand för manuella tester på klienten. Alva, Sofia och Jonas ansvarar för manuella tester på servern. Sofia och Alva ansvarar för att användartesterna utförs, och Jonas ansvarar för att postman tester skrivs.
 
 <sub>Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pusha" buggar till vårt GitHub repo. </sub>
 
