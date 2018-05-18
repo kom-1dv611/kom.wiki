@@ -137,10 +137,13 @@
 <sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
 <sub>x |<sub> Kundmöte |<sub> 1
-<sub>x |<sub> Gruppmöte |<sub> 1
+<sub>x |<sub> Gruppmöte |<sub> 1.5
 <sub>x |<sub> Dokumentation |<sub> 1
-<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 2
+<sub>x |<sub> Inför referentgranskning |<sub> 1
+<sub>x |<sub> Användartester|<sub> 0.5
+<sub>x |<sub> Få applikationen fungera på iPad inför användartester|<sub> 2
+<sub>3.4 |<sub> Skrapa information om grupprum |<sub> 8
 ... | ... | ... 
-| | <sub>Summa |<sub> -
+| | <sub>Summa |<sub> 15
 | | <sub>Tid sedan föregående iteration |<sub> 106
-| | <sub>Total tid i projektet |<sub> -
+| | <sub>Total tid i projektet |<sub> 121
