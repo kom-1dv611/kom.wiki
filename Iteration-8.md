@@ -14,7 +14,7 @@
 <sub>3.8 |<sub> Skicka ut dagens schema till klienten |<sub> Slutförd |<sub> 1h | <sub> 2h | <sub>Jonas
 <sub>3.9 |<sub>Bokning tas bort om man inte checkar in = book later|<sub> påbörjad|<sub> 6h | <sub> 1.5 | <sub>Jonas, Sofia
 <sub>x | <sub>Fixa en fungerande version inför referentgranskning|<sub> Slutförd | <sub>1h | <sub>1h | <sub>Alva, Sofia
-<sub>3.4 |<sub> Information om grupprum|<sub> påbörjad|<sub> 10h | <sub> - | <sub>Alva
+<sub>3.4 |<sub> Information om grupprum|<sub> påbörjad|<sub> 10h | <sub> 8h | <sub>Alva
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
 <sub>x |<sub> Användartester|<sub>påbörjad|<sub> 8h | <sub> 0.5h | <sub>Sofia, Alva
 <sub>x |<sub> Få applikationen att fungera på iPad till användartester |<sub>påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Alva
