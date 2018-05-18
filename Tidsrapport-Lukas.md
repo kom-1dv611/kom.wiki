@@ -127,6 +127,6 @@ Sync Schedule||30 minuter
 Design Tweaks|större overview + ikoner|30 minuter
 Cancel Name Entry|Behöva ändra struktur för att få det att funka| 7 timmar
 Filter Bugfix|Filter appeared under cards| 30 minuter
-
+Post |Filter appeared under cards| 2.5 timmar
 --- | --- | ---
-Summa: | 15 | timmar
+Summa: | 17.5 | timmar
