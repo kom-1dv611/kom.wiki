@@ -16,6 +16,8 @@
 <sub>x | <sub>Fixa en fungerande version inför referentgranskning|<sub> Slutförd | <sub>1h | <sub>1h | <sub>Alva, Sofia
 <sub>3.4 |<sub> Information om grupprum|<sub> påbörjad|<sub> 10h | <sub> 8h | <sub>Alva
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
+<sub>x |<sub> Fixade bugg med availability |<sub> Slutförd |<sub> 1h | <sub> 1.5 | <sub>Jonas
+<sub>x |<sub> Rensa utdaterad kod |<sub> Slutförd |<sub> 1h | <sub> 1h | <sub>Jonas
 <sub>x |<sub> Användartester|<sub>påbörjad|<sub> 8h | <sub> 0.5h | <sub>Sofia, Alva
 <sub>x |<sub> Få applikationen att fungera på iPad till användartester |<sub>påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Alva
 <sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia
@@ -44,4 +46,5 @@
 <sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>77
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
-<sub>Total tid | <sub>106 |<sub> 112 |<sub> 120 | <sub>108.5 |<sub> 446.5<sub>
+<sub>8 |<sub> - | <sub> - | <sub> 12.5 |<sub> - |<sub> -
+<sub>Total tid | <sub>106 |<sub> 112 |<sub> 132.5 | <sub>108.5 |<sub> 446.5<sub>
