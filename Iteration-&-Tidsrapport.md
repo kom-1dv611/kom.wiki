@@ -9,3 +9,7 @@
 [Iteration 5 (Vecka 17)](https://github.com/kom-1dv611/kom/wiki/Iteration-5)
 
 [Iteration 6 (Vecka 18)](https://github.com/kom-1dv611/kom/wiki/Iteration-6)
+
+[Iteration 7 (Vecka 17)](https://github.com/kom-1dv611/kom/wiki/Iteration-7)
+
+[Iteration 8 (Vecka 18)](https://github.com/kom-1dv611/kom/wiki/Iteration-8)
