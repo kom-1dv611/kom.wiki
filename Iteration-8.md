@@ -20,7 +20,7 @@
 <sub>x |<sub> Rensa utdaterad kod |<sub> Slutförd |<sub> 1h | <sub> 1h | <sub>Jonas
 <sub>x |<sub> Användartester|<sub>påbörjad|<sub> 8h | <sub> 0.5h | <sub>Sofia, Alva
 <sub>x |<sub> Få applikationen att fungera på iPad till användartester |<sub>påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Alva
-<sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia
+<sub>x |<sub> Påbörja rapporten & läsa igenom gamla rapporter |<sub> påbörjad|<sub> 3h | <sub> 2 | <sub>Sofia
 <sub>x |<sub> Läsa tidigare rapporter och påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 4h | <sub>Alva
 <sub>3.5 |<sub> Avbryta bokning - aktuell & med användarnamn|<sub> Påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia
 <sub>3.5 |<sub> Analys av iteration|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
