@@ -125,3 +125,25 @@
  | |<sub>Summa|<sub>22.5|
  | |<sub>Tid totalt i projektet|<sub>112|
 
+
+**Iteration 8**
+
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
+|-------|------|----------:|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1.5|
+|<sub>Handledarmöte|<sub>Handledarmöte med Tobias|<sub>0.5|
+|<sub>Kundmöte|<sub>Möte med kund|<sub>1|
+|<sub>Checka in |<sub>Bokning tas bort om man inte checkar in = book later|<sub>1.5|
+|<sub>Inför referentgranskning |<sub>Fixa en fungerande version inför referentgranskning|<sub>4|
+|<sub>Användartester|<sub>Påbörja att göra användartester|<sub>0.5|
+|<sub>Fungera på Ipad|<sub>Få applikationen att fungera på ipad inför användartester|<sub>2|
+|<sub>Rapport|<sub>Påbörja rapporten och läsa igenom gamla rapporter|<sub>2|
+|<sub>Avbryta bokning|<sub>Avbryta den aktuella bokningen med användarnamn|<sub>2.5|
+|<sub>Analys av iteration|<sub>Skriva analys av tidigare iteration|<sub>0.5|
+|<sub>Fixa bugg|<sub>Fixa bugg med indikation av tillgängliga grupprum|<sub>0.5|
+|<sub>Dokumentation|<sub>Uppdatera dokumentationen|<sub>2|
+|<sub>Tillgänglighet specifikt rum|<sub>Skriva om tillgänglighet av specifikt rum|<sub>2|
+|<sub>Refaktorera|<sub>Skriva om cancel booking & endTime|<sub>0.5|
+|…|…|…|
+ | |<sub>Summa|<sub>21|
+ | |<sub>Tid totalt i projektet|<sub>133|
