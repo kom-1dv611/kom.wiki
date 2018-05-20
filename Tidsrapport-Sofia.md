@@ -134,7 +134,7 @@
 |<sub>Handledarmöte|<sub>Handledarmöte med Tobias|<sub>0.5|
 |<sub>Kundmöte|<sub>Möte med kund|<sub>1|
 |<sub>Checka in |<sub>Bokning tas bort om man inte checkar in = book later|<sub>1.5|
-|<sub>Inför referentgranskning |<sub>Fixa en fungerande version inför referentgranskning|<sub>4|
+|<sub>Inför referentgranskning |<sub>Fixa en fungerande version inför referentgranskning|<sub>41|
 |<sub>Användartester|<sub>Påbörja att göra användartester|<sub>0.5|
 |<sub>Fungera på Ipad|<sub>Få applikationen att fungera på ipad inför användartester|<sub>2|
 |<sub>Rapport|<sub>Påbörja rapporten och läsa igenom gamla rapporter|<sub>2|
