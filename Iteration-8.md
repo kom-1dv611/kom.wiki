@@ -22,7 +22,7 @@
 <sub>x |<sub> Få applikationen att fungera på iPad till användartester |<sub>påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Alva
 <sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia
 <sub>x |<sub> Läsa tidigare rapporter och påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 4h | <sub>Alva
-<sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> Påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia
+<sub>3.5 |<sub> Avbryta bokning - aktuell & med användarnamn|<sub> Påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia
 <sub>3.5 |<sub> Analys av iteration|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
 <sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> Påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
 <sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
