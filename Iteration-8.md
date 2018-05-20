@@ -20,7 +20,8 @@
 <sub>x |<sub> Rensa utdaterad kod |<sub> Slutförd |<sub> 1h | <sub> 1h | <sub>Jonas
 <sub>x |<sub> Användartester|<sub>påbörjad|<sub> 8h | <sub> 0.5h | <sub>Sofia, Alva
 <sub>x |<sub> Få applikationen att fungera på iPad till användartester |<sub>påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia, Alva
-<sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia, Alva
+<sub>x |<sub> Påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 0.5 | <sub>Sofia
+<sub>x |<sub> Läsa tidigare rapporter och påbörja rapporten|<sub> påbörjad|<sub> 3h | <sub> 4h | <sub>Alva
 <sub>3.5 |<sub> Avbryta bokning - den aktuella|<sub> Påbörjad|<sub> 2h | <sub> 2h | <sub>Sofia
 <sub>3.5 |<sub> Analys av iteration|<sub> Påbörjad|<sub> 1h | <sub> 0.5h | <sub>Sofia
 <sub>3.3 |<sub> Fixa bugg med indikation av tillgängliga grupprum |<sub> Påbörjad|<sub> 2h | <sub> 2.5h | <sub>Sofia, Jonas
@@ -46,5 +47,5 @@
 <sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>77
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
-<sub>8 |<sub> - | <sub> - | <sub> 12.5 |<sub> - |<sub> -
-<sub>Total tid | <sub>106 |<sub> 112 |<sub> 132.5 | <sub>108.5 |<sub> 446.5<sub>
+<sub>8 |<sub> 19 | <sub> - | <sub> 12.5 |<sub> - |<sub> -
+<sub>Total tid | <sub>125 |<sub> 112 |<sub> 132.5 | <sub>108.5 |<sub> 478<sub>
