@@ -145,5 +145,5 @@
 |<sub>Tillgänglighet specifikt rum|<sub>Skriva om tillgänglighet av specifikt rum|<sub>2|
 |<sub>Refaktorera|<sub>Skriva om cancel booking & endTime|<sub>0.5|
 |…|…|…|
- | |<sub>Summa|<sub>21|
- | |<sub>Tid totalt i projektet|<sub>133|
+ | |<sub>Summa|<sub>20|
+ | |<sub>Tid totalt i projektet|<sub>132|
