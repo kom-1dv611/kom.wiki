@@ -141,10 +141,10 @@
 <sub>x |<sub> Dokumentation |<sub> 1
 <sub>x |<sub> Inför referentgranskning |<sub> 1
 <sub>x |<sub> Användartester|<sub> 0.5
-<sub>x |<sub> Påbörja rapporten|<sub> 0.5
+<sub>x |<sub> Läsa tidigare rapporter och påbörja rapporten|<sub> 4
 <sub>x |<sub> Få applikationen fungera på iPad inför användartester|<sub> 2
 <sub>3.4 |<sub> Skrapa information om grupprum |<sub> 8
 ... | ... | ... 
-| | <sub>Summa |<sub> 15.5
+| | <sub>Summa |<sub> 19
 | | <sub>Tid sedan föregående iteration |<sub> 106
-| | <sub>Total tid i projektet |<sub> 121.5
+| | <sub>Total tid i projektet |<sub> 125
