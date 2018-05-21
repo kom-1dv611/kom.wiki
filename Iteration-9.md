@@ -21,6 +21,7 @@
 <sub>x |<sub> Skriva slutrapport|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alla
 <sub>x |<sub> Dokumentation|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
 <sub>x |<sub> Finslipning av kod|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Alla
+<sub>x |<sub> Testa göra en build av klienten för produktionssättning |<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Jonas
 
 **Skattad tid**: 43h
 
