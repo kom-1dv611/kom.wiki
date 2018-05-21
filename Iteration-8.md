@@ -48,4 +48,4 @@
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>77
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
 <sub>8 |<sub> 19 | <sub> 20 | <sub> 12.5 |<sub> 17.5 |<sub> 69
-<sub>Total tid | <sub>125 |<sub> 132 |<sub> 132.5 | <sub>108.5 |<sub> 547<sub>
+<sub>Total tid | <sub>125 |<sub> 132 |<sub> 132.5 | <sub>126 |<sub> 547<sub>
