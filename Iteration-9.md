@@ -9,8 +9,8 @@
 <sub>x | <sub>Gruppmöte|<sub> påbörjad| <sub>2h | <sub> 1h | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Handledarmöte|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
 <sub>x |<sub> Granskning och feedback för Construction|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
-<sub>x |<sub> Mergea|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
-<sub>x |<sub> Manuella tester|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
+<sub>x |<sub> Mergea|<sub> Slutförd|<sub> 1h | <sub> 1h | <sub>Alva, Sofia, Jonas
+<sub>x |<sub> Manuella tester|<sub> Påbörjad|<sub> 2h | <sub> 1h | <sub>Alva, Sofia, Jonas
 <sub>3.4 |<sub> Informationsskrapan|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alva
 <sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
 <sub>3.9 |<sub> Checka in vid "book later"|<sub> Ej påbörjad|<sub> 3h | <sub> - | <sub>Lukas, Jonas, Sofia
