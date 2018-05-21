@@ -19,7 +19,7 @@
 <sub>x |<sub> Användartester|<sub> Ej påbörjad|<sub> 8h | <sub> - | <sub>Alva, Sofia
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
 <sub>x |<sub> Skriva slutrapport|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alla
-<sub>x |<sub> Dokumentation|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
+<sub>x |<sub> Dokumentation|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Finslipning av kod|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Alla
 <sub>x |<sub> Testa göra en build av klienten för produktionssättning |<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Jonas
 
