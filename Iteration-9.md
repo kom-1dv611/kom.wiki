@@ -1,6 +1,42 @@
-* Måndag - merge och testa allt så det fungerar, det som inte fungerar FIXA!
-* Tisdag - möte med Tobbe & Ted, produktionssätt applikationen
-* Användartester & Postman
-* Finslipning av kod, om det behövs
-* Rapporten och övrig dokumentation
-* Granskning och feedback för Construction
+### Analys av föregående iteration
+<sub>Gör en analys.
+
+### Iteration 8
+
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
+--- | --- | --- | --- | --- | ---
+<sub>x | <sub>Kundmöte och produktionssätt applikationen| <sub>Ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Gruppmöte|<sub> Ej påbörjad| <sub>1h | <sub> - | <sub>Alla
+<sub>x |<sub> Handledarmöte|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
+<sub>x |<sub> Granskning och feedback för Construction|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
+<sub>x |<sub> Mergea|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
+<sub>x |<sub> Manuella tester|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
+<sub>3.4 |<sub> Informationsskrapan|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alva
+<sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
+<sub>3.9 |<sub> Checka in vid "book later"|<sub> Ej påbörjad|<sub> 3h | <sub> - | <sub>Lukas, Jonas, Sofia
+<sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
+<sub>3.8 |<sub> Dagens schema|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
+<sub>x |<sub> Användartester|<sub> Ej påbörjad|<sub> 8h | <sub> - | <sub>Alva, Sofia
+<sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
+<sub>x |<sub> Skriva slutrapport|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alla
+<sub>x |<sub> Dokumentation|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Alla
+<sub>x |<sub> Finslipning av kod|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Alla
+
+**Skattad tid**: 43h
+
+
+**Samlad tidsrapport**
+
+<sub>Iteration | <sub>Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
+--- | --- | --- | --- | --- | --- 
+<sub>0 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 | <sub>9.5 |<sub> 32
+<sub>2 | <sub>6.5 |<sub> 7.5 |<sub> 7.5 |<sub> 3 | <sub>24.5
+<sub>3 |<sub> 9.5 |<sub> 9.5 |<sub> 10.5 |<sub> 13 |<sub> 42.5
+<sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 72.5
+<sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
+<sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>77
+<sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
+<sub>8 |<sub> 19 | <sub> 20 | <sub> 12.5 |<sub> - |<sub> -
+<sub>9 |<sub> - | <sub> - | <sub> - |<sub> - |<sub> -
+<sub>Total tid | <sub>125 |<sub> 132 |<sub> 132.5 | <sub>108.5 |<sub> 478<sub>
