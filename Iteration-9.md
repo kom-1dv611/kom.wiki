@@ -6,7 +6,7 @@
 <sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
 <sub>x | <sub>Kundmöte och produktionssätt applikationen| <sub>Ej påbörjad| <sub>2h |<sub> - |<sub> Alla
-<sub>x | <sub>Gruppmöte|<sub> Ej påbörjad| <sub>1h | <sub> - | <sub>Alla
+<sub>x | <sub>Gruppmöte|<sub> påbörjad| <sub>2h | <sub> 1h | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Handledarmöte|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
 <sub>x |<sub> Granskning och feedback för Construction|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
 <sub>x |<sub> Mergea|<sub> Ej påbörjad|<sub> 1h | <sub> - | <sub>Alla
