@@ -134,3 +134,11 @@ Summa: | 18.5 | timmar
 
 #### Reflektion
 Då jag klarade sync delen mycket snabbare än vad jag trodde så fick jag skriva om massor med kod för att få cancel att funka då man skrev in ett namn. Anledningen till detta var att jag använde Redux felaktigt och kom på en mycket snyggare lösning. En stor felplanering men slutresultatet var värd tiden.
+
+#### Iteration 9
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Handledarmöte|Möte med Tobias| 60 minuter
+Gruppmöte||60 minuter
+--- | --- | ---
+Summa: | 2 | timmar
