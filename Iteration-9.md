@@ -12,7 +12,8 @@
 <sub>x |<sub> Mergea|<sub> Slutförd|<sub> 1h | <sub> 1h | <sub>Alva, Sofia, Jonas
 <sub>x |<sub> Manuella tester|<sub> Påbörjad|<sub> 2h | <sub> 1h | <sub>Alva, Sofia, Jonas
 <sub>3.4 |<sub> Informationsskrapan|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alva
-<sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Sofia, Lukas
+<sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub> Lukas
+<sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> Ej påbörjad|<sub> 2h | <sub> 1h | <sub>Sofia
 <sub>3.9 |<sub> Checka in vid "book later"|<sub> Ej påbörjad|<sub> 3h | <sub> - | <sub>Lukas, Jonas, Sofia
 <sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>3.8 |<sub> Dagens schema|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
