@@ -51,13 +51,23 @@
 
 ## Starta applikationen
 
-<sub>1. Klona repositoriet<br>
-2. cd till repositoriet<br>
-3. Kör ```npm install```<br>
-4.  ```cd client ``` <br>
-5. Kör ```npm install```<br>
-6.  ```cd .. ``` till repositoriet <br>
-7. Starta applikationen med ```npm run kom```
+<sub>1. Klona repositoriet  
+2. cd till repositoriet  
+3. Kör ```npm install```  
+4.  ```cd client ```  
+5. Kör ```npm install```  
+
+### Utvecklingsläge
+
+<sub>6.  ```cd .. ``` tillbaka till rotmappen  
+7. Starta applikationen med ```npm run kom```  
+
+### Produktionsläge
+
+<sub>6. Kör ```npm run build```  
+7.  ```cd .. ``` tillbaka till rotmappen  
+8. Starta applikationen med ```node app.js``` eller ```nodemon app.js```  
+
 
 
 
