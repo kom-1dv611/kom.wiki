@@ -128,5 +128,9 @@ Design Tweaks|större overview + ikoner|30 minuter
 Cancel Name Entry|Behöva ändra struktur för att få det att funka| 7 timmar
 Filter Bugfix|Filter appeared under cards| 30 minuter
 Post Checkin|+ render| 2.5 timmar
+Modal Bugfix||1 timme
 --- | --- | ---
-Summa: | 17.5 | timmar
+Summa: | 18.5 | timmar
+
+#### Reflektion
+Då jag klarade sync delen mycket snabbare än vad jag trodde så fick jag skriva om massor med kod för att få cancel att funka då man skrev in ett namn. Anledningen till detta var att jag använde Redux felaktigt och kom på en mycket snyggare lösning. En stor felplanering men slutresultatet var värd tiden.
