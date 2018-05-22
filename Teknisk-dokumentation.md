@@ -54,7 +54,10 @@
 <sub>1. Klona repositoriet<br>
 2. cd till repositoriet<br>
 3. Kör ```npm install```<br>
-4. Starta applikationen med ```npm run kom```
+4. cd client <br>
+5. Kör ```npm install```<br>
+6. cd .. till repositoriet
+7. Starta applikationen med ```npm run kom```
 
 
 
