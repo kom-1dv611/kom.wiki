@@ -140,5 +140,7 @@ Uppgift | Kommentar | Tid|
 --- | --- | ---
 Handledarmöte|Möte med Tobias| 60 minuter
 Gruppmöte||60 minuter
+Kundmöte|Möte med Ted|60 minuter
+Sync Fix|Updatering skickades hela tiden istället för var 5:e sekund|60 minuter
 --- | --- | ---
-Summa: | 2 | timmar
+Summa: | 4 | timmar
