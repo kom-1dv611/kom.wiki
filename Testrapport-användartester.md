@@ -6,7 +6,7 @@
 
 <sub>Testfall | <sub>Resultat| <sub>Typ av test
 --- | --- | --- | 
-<sub>1 | [<sub>Testfall 1 - Boka ett grupprum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---boka-ett-grupprum)   |<sub> Det gick bra att boka ett boka ett grupprum|<sub> Användartest
-<sub>1 | [<sub>Testfall 2 - Avbryta en bokning ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-2---avbryta-en-bokning)   |<sub> Det gick bra att avbryta en bokning|<sub> Användartest
-<sub>1 | [<sub>Testfall 3 - Boka ett grupprum längre fram ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-3---boka-ett-grupprum-l%C3%A4ngre-fram)   |<sub> Testpersonen tyckte att vi behövde ha med felmeddelanden, samt meddelande som visar att en bokning framåt i tiden har sparats|<sub> Användartest
-<sub>1 | [<sub>Testfall 4 - Boka grupprum från översikten ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-4---boka-grupprum-fr%C3%A5n-%C3%B6versikten) |<sub> Det gick bra att boka ett rum från översikten|<sub> Användartest
+[<sub>Testfall 1 - Boka ett grupprum ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-1---boka-ett-grupprum)   |<sub> Det gick bra att boka ett boka ett grupprum|<sub> Användartest
+[<sub>Testfall 2 - Avbryta en bokning ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-2---avbryta-en-bokning)   |<sub> Det gick bra att avbryta en bokning|<sub> Användartest
+[<sub>Testfall 3 - Boka ett grupprum längre fram ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-3---boka-ett-grupprum-l%C3%A4ngre-fram)   |<sub> Testpersonen tyckte att vi behövde ha med felmeddelanden, samt meddelande som visar att en bokning framåt i tiden har sparats|<sub> Användartest
+ [<sub>Testfall 4 - Boka grupprum från översikten ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-4---boka-grupprum-fr%C3%A5n-%C3%B6versikten) |<sub> Det gick bra att boka ett rum från översikten|<sub> Användartest
