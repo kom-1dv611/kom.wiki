@@ -20,7 +20,7 @@
 <sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>3.8 |<sub> Dagens schema|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Användartester|<sub> påbörjad|<sub> 8h | <sub> 1h | <sub>Alva, Sofia
-<sub>3.4 |<sub> Produktionssätt applikation på Heroku|<sub> Slutförd|<sub> 2h | <sub> 2h | <sub>Alva, Sofia
+<sub>3.4 |<sub> Produktionssätt applikation på Heroku|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Alva, Sofia
 <sub>x |<sub> Postman tester|<sub> Ej påbörjad|<sub> 4h | <sub> - | <sub>Jonas
 <sub>x |<sub> Skriva slutrapport|<sub> Ej påbörjad|<sub> 5h | <sub> - | <sub>Alla
 <sub>x |<sub> Skriva slutrapport|<sub> påbörjad|<sub> 5h | <sub> 2.5 | <sub>Sofia
