@@ -72,6 +72,7 @@
 [Kravspecifikation](https://github.com/kom-1dv611/kom/wiki/Kravspecifikation)<br>
 [Testspecifikation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)<br>
 [Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport) <br>
+[Testrapport användartester](https://github.com/kom-1dv611/kom/wiki/Testrapport-anv%C3%A4ndartester) <br>
 [Teknisk dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)<br>
 [Arkitektur](https://github.com/kom-1dv611/kom/wiki/Arkitektur)<br>
 [Arbetsrutiner](https://github.com/kom-1dv611/kom/wiki/Arbetsrutiner)<br>
