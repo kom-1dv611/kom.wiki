@@ -29,6 +29,8 @@
 ## Testning 
 [Testspecifikation](https://github.com/kom-1dv611/kom/wiki/Testspecifikation)  
 [Testrapport](https://github.com/kom-1dv611/kom/wiki/Testrapport)  
+[Testrapport användartester](https://github.com/kom-1dv611/kom/wiki/Testrapport-anv%C3%A4ndartester)  
+
 
 ## Applikation
 [Teknisk Dokumentation](https://github.com/kom-1dv611/kom/wiki/Teknisk-dokumentation)  
