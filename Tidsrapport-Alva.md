@@ -148,3 +148,21 @@
 | | <sub>Summa |<sub> 19
 | | <sub>Tid sedan föregående iteration |<sub> 106
 | | <sub>Total tid i projektet |<sub> 125
+
+**Iteration 9, Vecka 21**
+
+<sub>Krav | <sub>Uppgift | <sub>Tid(h)
+--- | --- | --- 
+<sub>x |<sub> Kundmöte |<sub> 1
+<sub>x |<sub> Gruppmöte |<sub> 1
+<sub>x |<sub> Dokumentation |<sub> 1
+<sub>x |<sub> Granskning och feedback för Construction |<sub> 1
+<sub>x |<sub> Mergea |<sub> 1
+<sub>x |<sub> Manuella tester |<sub> 1
+<sub>3.4 |<sub> Informationsskrapan |<sub> 7
+<sub>x |<sub> Användartester |<sub> 1
+<sub>x |<sub> Produktionssätt applikationen på Heroku |<sub> 1
+... | ... | ... 
+| | <sub>Summa |<sub> 15
+| | <sub>Tid sedan föregående iteration |<sub> 125
+| | <sub>Total tid i projektet |<sub> 140
