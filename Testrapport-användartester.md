@@ -1,4 +1,4 @@
-# Testrapport användartester
+
 
 <sub>_Utförd 2018-05-17_ <br>
 **Version av systemet:** 2 (Handlebars, ej react) <br>
