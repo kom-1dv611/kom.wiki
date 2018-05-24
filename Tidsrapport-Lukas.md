@@ -142,5 +142,6 @@ Handledarmöte|Möte med Tobias| 60 minuter
 Gruppmöte||60 minuter
 Kundmöte|Möte med Ted|60 minuter
 Sync Fix|Updatering skickades hela tiden istället för var 5:e sekund|60 minuter
+Krasch fixar|Booknow funkade inte och schemat krachade ibland| 240 minuter
 --- | --- | ---
-Summa: | 4 | timmar
+Summa: | 8 | timmar
