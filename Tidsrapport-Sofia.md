@@ -147,3 +147,25 @@
 |…|…|…|
  | |<sub>Summa|<sub>20|
  | |<sub>Tid totalt i projektet|<sub>132|
+
+
+**Iteration 9**
+
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
+|-------|------|----------:|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1|
+|<sub>Handledarmöte|<sub>Handledarmöte med Tobias|<sub>1|
+|<sub>Kundmöte|<sub>Möte med kund|<sub>1|
+|<sub>Granskning|<sub>Feedback construction|<sub>1|
+|<sub>Merge|<sub>Merge frontend med master|<sub>1|
+|<sub>Testning|<sub>Manuella tester och användartester|<sub>2|
+|<sub>Informationsskrapan|<sub>Integrera informationsskrapan|<sub>2|
+|<sub>Informationsskrapan|<sub>Spara ner till databas|<sub>2|
+|<sub>Avbryt bokning|<sub>Avbryt bokning med användarnamn|<sub>1|
+|<sub>Book later|<sub>Checka in vid book later|<sub>2|
+|<sub>Produktionssättning|<sub>Produktionssätta applikationen|<sub>1|
+|<sub>Slutrapport|<sub>Skriva slutrapport|<sub>3|
+|<sub>Dokumentation|<sub>Uppdatera dokumentation|<sub>1|
+|…|…|…|
+ | |<sub>Summa|<sub>19|
+ | |<sub>Tid totalt i projektet|<sub>151|
