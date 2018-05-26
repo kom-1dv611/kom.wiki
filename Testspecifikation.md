@@ -15,7 +15,7 @@
 
 <sub>Eventuella buggar löses lokalt efter bästa förmåga. Vi vill undvika att "pusha" buggar till vårt GitHub repo. </sub>
 
-**<sub>Test suits manuella tester**
+### Test suits manuella tester
 
 ID| Testfall
 --- | --- | 
@@ -33,15 +33,24 @@ ID| Testfall
 <sub>7 | [<sub>Testfall 12 - Boka rum framåt i tiden](#testfall-12---boka-rum-framåt-i-tiden)
 <sub>7.1  | [<sub>Testfall 13 - Rummet ska bli bokningsbart om man inte loggar in med sitt användarnamn efter 15 minuter](#testfall-13---rummet-ska-bli-bokningsbart-om-man-inte-loggar-in-med-sitt-användarnamn-efter-15-minuter), [<sub>Testfall 14 - Logga in med användarnamn inom 15 minuter på en bokning som du bokat framåt i tiden](#testfall-14---logga-in-med-användarnamn-inom-15-minuter-på-en-bokning-som-du-bokat-framåt-i-tiden)
 
-**<sub>Test suits användartester**
+<hr>
+
+### Test suits användartester
 
 ID| Beskrivning| Testfall 
 --- | --- | --- | 
 <sub>8 | <sub>Designen ska vara stilren och minimalistisk, lätt att använda | <sub> Testfall |
 
-**Test suits postman**
+<hr>
 
-//Skriv test suit för postman tester
+### Test suits postman
+
+ID| Testfall
+--- | --- | 
+<sub> A | <sub> Testfall A - Get all rooms in overview
+<sub> B | <sub> Testfall B - Get specific room
+<sub> C | <sub> Testfall C - Book now
+<sub> D | <sub> Testfall D - Cancel booking
 
 ## Testfall manuella tester
 
@@ -252,4 +261,9 @@ ID| Beskrivning| Testfall
 2. Du går in i loobyn på universitetet och kollar översikten för alla grupprum för att se vilka som är tillgängliga.<br>
 3. Du bokar det grupprum du vill.
 
+## Testfall Postman-tester
 
+1. Öppna Postman
+2. Navigera till projektmappen och klicka på "tester"
+3. Importera ```KOM.postman_collection.json```  till Postman
+4. Kör collectionen
