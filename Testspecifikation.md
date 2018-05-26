@@ -263,7 +263,7 @@ ID| Testfall
 
 ## Testfall Postman-tester
 
-1. Öppna Postman
-2. Navigera till projektmappen och klicka på "tester"
-3. Importera ```KOM.postman_collection.json```  till Postman
-4. Kör collectionen
+<sub>1. Öppna Postman  
+2. Navigera till projektmappen och gå till "tests/postman"    
+3. Importera </sub>```KOM.postman_collection.json```  <sub>till Postman  
+4. Kör collectionen  
