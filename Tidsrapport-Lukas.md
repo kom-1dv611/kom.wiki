@@ -146,5 +146,7 @@ Krasch fixar|Booknow funkade inte och schemat krachade ibland| 240 minuter
 Cancel Error message|Grundläggande layout för error hantering| 120 minuter
 Förbättrade loading|Overview sidan använder sig av en reducer istället för separat GET| 60 minuter
 Search|Funkar men är inte responsiv| 60 minuter
+Overview responsiveness|Indirekt gjorde search responsiv| 120 minuter
+Loading Bug||60 minuter
 --- | --- | ---
-Summa: | 12 | timmar
+Summa: | 15 | timmar
