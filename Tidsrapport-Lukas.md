@@ -145,5 +145,6 @@ Sync Fix|Updatering skickades hela tiden istället för var 5:e sekund|60 minute
 Krasch fixar|Booknow funkade inte och schemat krachade ibland| 240 minuter
 Cancel Error message|Grundläggande layout för error hantering| 120 minuter
 Förbättrade loading|Overview sidan använder sig av en reducer istället för separat GET| 60 minuter
+Search|Funkar men är inte responsiv| 60 minuter
 --- | --- | ---
-Summa: | 11 | timmar
+Summa: | 12 | timmar
