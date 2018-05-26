@@ -148,5 +148,6 @@ Förbättrade loading|Overview sidan använder sig av en reducer istället för 
 Search|Funkar men är inte responsiv| 60 minuter
 Overview responsiveness|Indirekt gjorde search responsiv| 120 minuter
 Loading Bug||60 minuter
+Available in||30 minuter
 --- | --- | ---
-Summa: | 15 | timmar
+Summa: | 15.5 | timmar
