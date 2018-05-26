@@ -41,7 +41,7 @@
 <sub>Vi kommer utföra användartester för att vi vill testa användarvänligheten och för att få feedback på om vi uppnår målet med en "enkel och stilren design".
 
 ## Arkitektur
-* <sub>Layered n-tier ([se diagram](https://github.com/kom-1dv611/kom/wiki/Arkitektur))
+* <sub>Flerlager-arkitektur ([se diagram](https://github.com/kom-1dv611/kom/wiki/Arkitektur))
 
 ## Utvecklingsmiljö
 <sub>Utvecklingsmiljön som vi använder oss av Visual Studio Code.
