@@ -154,3 +154,12 @@ Summa: | 15.5 | timmar
 
 #### Reflektion
 Fick en konstig bug som jag inte förstod mig på alls, jag fick använda mig av en "git reset --hard" för att få ordning på projektet igen. Annars blev det ganska mycket gjort och jag är ganska nöjd.
+
+#### Iteration 9
+Uppgift | Kommentar | Tid|
+--- | --- | ---
+Produktionsättning|På Heroku| 60 minuter
+Redovisning Slides|| 30 minuter
+Gruppmöte||60 minuter
+--- | --- | ---
+Summa: | 2.5 | timmar
