@@ -11,7 +11,7 @@
 [<sub>Testfall 3 - Boka ett grupprum längre fram ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-3---boka-ett-grupprum-l%C3%A4ngre-fram)   |<sub> Testpersonen tyckte att vi behövde ha med felmeddelanden, samt meddelande som visar att en bokning framåt i tiden har sparats|<sub> Användartest
  [<sub>Testfall 4 - Boka grupprum från översikten ](https://github.com/kom-1dv611/kom/wiki/Testspecifikation#testfall-4---boka-grupprum-fr%C3%A5n-%C3%B6versikten) |<sub> Det gick bra att boka ett rum från översikten|<sub> Användartest
 
-<sub>_Utförd 2018-05-17_ <br>
+<sub>_Utförd 2018-05-28_ <br>
 **Version av systemet:** 2 (React) <br>
 **Testmiljö:** Laptop, i webbläsare Chrome.<br>
 **Analys:** Allt fungerar bra.
