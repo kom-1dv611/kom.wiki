@@ -1,5 +1,36 @@
-* Måndag - förbereda presentation, sammanställa rapport
-* Tisdag - presentation, produktionssätta, skriva guide och skicka allt till Ted
-* Gå igenom all dokumentation och kod
-* Hur ska skraporna köras, dokumentera detta
-* Testa allt!
+
+### Analys av föregående iteration
+
+
+### Iteration 8
+
+<sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
+--- | --- | --- | --- | --- | ---
+<sub>x | <sub>Förbereda presentation| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Gruppmöte|<sub> ej påbörjad| <sub>2h | <sub> - | <sub>Alla
+<sub>x | <sub>Slå ihop rapporten| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Produktionssätta| <sub>ej påbörjad| <sub>1h |<sub> - |<sub> Alla
+<sub>x | <sub>Presentation| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Skriva guide till Ted| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Gå igenom all dokumentation och kod| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>testa allt| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Uppdatera allt efter granskning| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+**Skattad tid**: 17h
+
+
+**Samlad tidsrapport**
+
+<sub>Iteration | <sub>Alva | <sub>Sofia |<sub> Jonas |<sub> Lukas |<sub> Totalt
+--- | --- | --- | --- | --- | --- 
+<sub>0 |<sub> 4.5 |<sub> 4.5 | <sub>4.5 |<sub> 4.5 | <sub>18
+<sub>1 |<sub> 7.5 |<sub> 7.5 |<sub> 7.5 | <sub>9.5 |<sub> 32
+<sub>2 | <sub>6.5 |<sub> 7.5 |<sub> 7.5 |<sub> 3 | <sub>24.5
+<sub>3 |<sub> 9.5 |<sub> 9.5 |<sub> 10.5 |<sub> 13 |<sub> 42.5
+<sub>4 | <sub>18.5 |<sub> 17.5 |<sub> 21.5 |<sub> 15 |<sub> 72.5
+<sub>5 | <sub>21.5 |<sub> 23 |<sub> 31.5 |<sub> 23 |<sub> 99
+<sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>77
+<sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
+<sub>8 |<sub> 19 | <sub> 20 | <sub> 12.5 |<sub> 18.5 |<sub> 70
+<sub>9 |<sub> 15 | <sub> 19 | <sub> 16 |<sub> 15.5 |<sub> 65.5
+<sub>10 |<sub> - | <sub> - | <sub> - |<sub>- |<sub> -
+<sub>Total tid | <sub>140 |<sub> 151 |<sub> 148.5 | <sub>142.5 |<sub> 582<sub>
