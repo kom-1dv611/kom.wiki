@@ -6,13 +6,14 @@
 
 <sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
-<sub>x | <sub>Förbereda presentation| <sub>ej påbörjad| <sub>2h |<sub> 1h |<sub> Alla
-<sub>x | <sub>Mergea|<sub> ej påbörjad| <sub>1h | <sub> 0.5 | <sub>Alla
-<sub>x | <sub>Gruppmöte|<sub> ej påbörjad| <sub>2h | <sub> 1h | <sub>Alla
+<sub>x | <sub>Förbereda presentation| <sub>Slutförd| <sub>2h |<sub> 1h |<sub> Alla
+<sub>x | <sub>Mergea|<sub> Slutförd| <sub>1h | <sub> 0.5 | <sub>Alla
+<sub>x | <sub>Gruppmöte|<sub> Påbörjad| <sub>2h | <sub> 1h | <sub>Alla
+<sub>x | <sub>Fixa buggar|<sub> Påbörjad| <sub>3h | <sub> 1h | <sub>Alla
 <sub>x | <sub>Slå ihop rapporten| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
-<sub>x | <sub>Produktionssätta| <sub>ej påbörjad| <sub>1h |<sub> - |<sub> Alla
+<sub>x | <sub>Produktionssätta| <sub>Påbörjad| <sub>1h |<sub> 0.5 |<sub> Lukas
 <sub>x | <sub>Presentation| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
-<sub>x | <sub>Skriva guide till Ted| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Skriva guide till Ted| <sub>Påbörjad| <sub>2h |<sub> 1h |<sub> Alva, Sofia, Jonas
 <sub>x | <sub>Gå igenom all dokumentation och kod| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>testa allt| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Uppdatera allt efter granskning| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
