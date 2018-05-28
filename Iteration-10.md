@@ -15,7 +15,8 @@
 <sub>x | <sub>Gå igenom all dokumentation och kod| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>testa allt| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Uppdatera allt efter granskning| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
-**Skattad tid**: 17h
+
+<sub>**Skattad tid**: 17h
 
 
 **Samlad tidsrapport**
