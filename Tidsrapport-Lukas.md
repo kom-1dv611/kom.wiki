@@ -163,5 +163,7 @@ Redovisning Slides|| 30 minuter
 Gruppmöte||60 minuter
 Wiki edits||60 minuter
 Presentation||120 minuter
+Massor med bugfixar||120 minuter
+Size + computer ikoner|Är inte hårdkodade längre|30 minuter
 --- | --- | ---
-Summa: | 5.5 | timmar
+Summa: | 8 | timmar
