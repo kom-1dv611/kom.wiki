@@ -6,9 +6,9 @@
 
 <sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
-<sub>x | <sub>Förbereda presentation| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
-<sub>x | <sub>Mergea|<sub> ej påbörjad| <sub>1h | <sub> - | <sub>Alla
-<sub>x | <sub>Gruppmöte|<sub> ej påbörjad| <sub>2h | <sub> - | <sub>Alla
+<sub>x | <sub>Förbereda presentation| <sub>ej påbörjad| <sub>2h |<sub> 1h |<sub> Alla
+<sub>x | <sub>Mergea|<sub> ej påbörjad| <sub>1h | <sub> 0.5 | <sub>Alla
+<sub>x | <sub>Gruppmöte|<sub> ej påbörjad| <sub>2h | <sub> 1h | <sub>Alla
 <sub>x | <sub>Slå ihop rapporten| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Produktionssätta| <sub>ej påbörjad| <sub>1h |<sub> - |<sub> Alla
 <sub>x | <sub>Presentation| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
