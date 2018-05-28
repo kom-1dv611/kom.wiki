@@ -165,5 +165,6 @@ Wiki edits||60 minuter
 Presentation||120 minuter
 Massor med bugfixar||120 minuter
 Size + computer ikoner|Är inte hårdkodade längre|30 minuter
+Inspelning av demo film|Tog 10 takes|60 minuter
 --- | --- | ---
-Summa: | 8 | timmar
+Summa: | 9 | timmar
