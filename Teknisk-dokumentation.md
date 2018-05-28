@@ -11,6 +11,8 @@
 * <sub>Bootstrap
 * <sub>SASS
 * <sub>React
+* <sub>Redux
+* <sub>Jquery
 
 ## API:er
 **<sub>TimeEdit API** <br>
