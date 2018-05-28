@@ -14,7 +14,7 @@
 8. Skriv `npm run kom` i terminalen  
 9. Applikationen startas automatiskt i din webbläsare på "http://localhost:3000"  
 
-**Setup av grupprum (För att fylla databasen med grupprummen och dess tillhörande information)**
+**Setup av grupprum (För att fylla databasen med grupprummen och dess tillhörande information)**  
 <sub>1. Starta applikationen   
 2. Gå in på adressen "http://localhost:2000/setup-rooms"  
 3. Gå in på adressen "http://localhost:2000/setup-room-info"
