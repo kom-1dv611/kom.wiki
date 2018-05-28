@@ -7,14 +7,6 @@
 ted.durdel@lnu.se
 
 ## Uppdragstagare med kontaktuppgifter
-<sub>**Kund/Krav-ansvarig** <br>
-Lukas Nilsson <br>
-ln222pd@student.lnu.se <br>
-
-<sub>**Testansvarig** <br>
-Jonas Erixon <br>
-je222zj@student.lnu.se <br>
-
 <sub>**Projektledare** <br>
 Sofia Björkesjö <br>
 sb223fz@student.lnu.se <br>
@@ -22,6 +14,14 @@ sb223fz@student.lnu.se <br>
 <sub>**Tekniskt-ansvarig** <br>
 Alva Fandrey <br>
 af222ug@student.lnu.se <br>
+
+<sub>**Testansvarig** <br>
+Jonas Erixon <br>
+je222zj@student.lnu.se <br>
+
+<sub>**Kund/Krav-ansvarig** <br>
+Lukas Nilsson <br>
+ln222pd@student.lnu.se <br>
 
 ## Bakgrund till projektets uppkomst
 <sub>Bakgrunden till detta projekt är att Linnéuniversitetet i Kalmar önskar ett bokningssystem för främst grupprum till de nya lokalerna vid hamnen. I dagsläget kan man boka ett grupprum i förväg via TimeEdit, problemet med att boka via TimeEdit är att kunden anser att det har ett “jobbigt gränssnitt” och är ganska svårt att använda. 
