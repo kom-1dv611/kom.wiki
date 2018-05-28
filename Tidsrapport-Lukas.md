@@ -161,5 +161,7 @@ Uppgift | Kommentar | Tid|
 Produktionsättning|På Heroku| 60 minuter
 Redovisning Slides|| 30 minuter
 Gruppmöte||60 minuter
+Wiki edits||60 minuter
+Presentation||120 minuter
 --- | --- | ---
-Summa: | 2.5 | timmar
+Summa: | 5.5 | timmar
