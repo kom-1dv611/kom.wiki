@@ -17,8 +17,8 @@
 <sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> Slutförd|<sub> 2h | <sub> 0.5h | <sub> Lukas
 <sub>3.5 |<sub> Avbryt bokning med användarnamn|<sub> slutförd|<sub> 2h | <sub> 1h | <sub>Sofia
 <sub>3.9 |<sub> Checka in vid "book later"|<sub> påbörjad|<sub> 3h | <sub> 2h | <sub>Jonas, Sofia
-<sub>x |<sub> Felmeddelande|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
-<sub>3.8 |<sub> Dagens schema|<sub> Ej påbörjad|<sub> 2h | <sub> - | <sub>Lukas
+<sub>x |<sub> Felmeddelande|<sub> Slutförd|<sub> 2h | <sub> - | <sub>Lukas
+<sub>3.8 |<sub> Dagens schema|<sub> Slutförd|<sub> 2h | <sub> - | <sub>Lukas
 <sub>x |<sub> Användartester|<sub> påbörjad|<sub> 8h | <sub> 1h | <sub>Alva, Sofia
 <sub>3.4 |<sub> Produktionssätt applikation på Heroku|<sub> påbörjad|<sub> 2h | <sub> 1h | <sub>Alva, Sofia
 <sub>x |<sub> Postman tester|<sub> Påbörjad|<sub> 4h | <sub> 2h | <sub>Jonas
