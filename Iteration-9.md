@@ -44,5 +44,5 @@
 <sub>6 |<sub> 22 |<sub> 20 |<sub> 15.5 |<sub> 19.5 | <sub>77
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
 <sub>8 |<sub> 19 | <sub> 20 | <sub> 12.5 |<sub> 18.5 |<sub> 70
-<sub>9 |<sub> 15 | <sub> 19 | <sub> 16 |<sub> - |<sub> -
-<sub>Total tid | <sub>140 |<sub> 151 |<sub> 148.5 | <sub>127 |<sub> 516.5<sub>
+<sub>9 |<sub> 15 | <sub> 19 | <sub> 16 |<sub> 15.5 |<sub> -
+<sub>Total tid | <sub>140 |<sub> 151 |<sub> 148.5 | <sub>142.5 |<sub> 516.5<sub>
