@@ -166,5 +166,7 @@ Presentation||120 minuter
 Massor med bugfixar||120 minuter
 Size + computer ikoner|Är inte hårdkodade längre|30 minuter
 Inspelning av demo film|Tog 10 takes|60 minuter
+Slut Presentation||60 minuter
+Övning inför presentation|Tog 10 takes|120 minuter
 --- | --- | ---
-Summa: | 9 | timmar
+Summa: | 3 | timmar
