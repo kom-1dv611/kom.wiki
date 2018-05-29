@@ -10,7 +10,7 @@
 <sub>x | <sub>Mergea|<sub> Slutförd| <sub>1h | <sub> 0.5 | <sub>Alla
 <sub>x | <sub>Gruppmöte|<sub> Slutförd| <sub>2h | <sub> 1h | <sub>Alla
 <sub>x | <sub>Fixa buggar|<sub> Slutförd| <sub>3h | <sub> 1h | <sub>Alla
-<sub>x | <sub>Slå ihop rapporten| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Slå ihop rapporten och gå igenom rapporten| <sub>ej påbörjad| <sub>2h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Produktionssätta| <sub>Påbörjad| <sub>1h |<sub> 0.5 |<sub> Lukas
 <sub>x | <sub>Presentation| <sub>Slutförd| <sub>2h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Skriva guide till Ted| <sub>Slutförd| <sub>2h |<sub> 1h |<sub> Alva, Sofia, Jonas
