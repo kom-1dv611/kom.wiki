@@ -169,4 +169,4 @@ Inspelning av demo film|Tog 10 takes|60 minuter
 Slut Presentation||60 minuter
 Övning inför presentation||120 minuter
 --- | --- | ---
-Summa: | 3 | timmar
+Summa: | 12 | timmar
