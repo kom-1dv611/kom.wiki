@@ -169,3 +169,20 @@
 |…|…|…|
  | |<sub>Summa|<sub>19|
  | |<sub>Tid totalt i projektet|<sub>151|
+
+**Iteration 10**
+
+|<sub>Uppgift|<sub>kommentar|<sub>Tid|
+|-------|------|----------:|
+|<sub>Förbereda presentation|<sub>Förbereda inför presentation|<sub>1|
+|<sub>Merge|<sub>Master med backend och frontend|<sub>0.5|
+|<sub>Gruppmöte|<sub>Planera veckan|<sub>1|
+|<sub>Buggar|<sub>Fixa buggar|<sub>1|
+|<sub>Slutrapport|<sub>Gå igenom rapporten|<sub>1|
+|<sub>Presentation|<sub>Lyssna på presentationer|<sub>1|
+|<sub>Guide|<sub>Skriva guide hur man startar applikationen|<sub>1|
+|<sub>Buggar|<sub>Fixa buggar|<sub>1|
+|<sub>Testning|<sub>Användartester|<sub>0.5|
+|…|…|…|
+ | |<sub>Summa|<sub>8|
+ | |<sub>Tid totalt i projektet|<sub>159|
