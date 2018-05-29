@@ -17,7 +17,8 @@
 <sub>x | <sub>Gå igenom all dokumentation och kod| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>testa allt| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Uppdatera allt efter granskning| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
-<sub>x | <sub>Användartester|<sub> Slutförd| <sub>2h | <sub> 1h | <sub>Alva, Sofia
+<sub>x | <sub>Användartester|<sub> Slutförd| <sub>2h | <sub> 0.5h | <sub>Alva, Sofia
+<sub>x | <sub>Användartester|<sub> Slutförd| <sub>2h | <sub> 1h | <sub>Alva
 
 <sub>**Skattad tid**: 20h
 
