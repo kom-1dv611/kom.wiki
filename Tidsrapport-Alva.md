@@ -172,11 +172,14 @@
 <sub>Krav | <sub>Uppgift | <sub>Tid(h)
 --- | --- | --- 
 <sub>x |<sub> Förbereda presentation |<sub> 1
-<sub>x |<sub> Gruppmöte |<sub> 1
 <sub>x |<sub> Mergea|<sub> 0.5
+<sub>x |<sub> Gruppmöte |<sub> 1
+<sub>x |<sub> Fixa buggar|<sub> 1
+<sub>x |<sub> Delta på presentation |<sub> 1
 <sub>x |<sub> Installationsguide till Ted |<sub> 1
-<sub>x |<sub> Användartester |<sub> 0.5
+<sub>x |<sub> Användartester |<sub> 1.5
+<sub>x |<sub> Skriva slutrapport|<sub> 1
 ... | ... | ... 
-| | <sub>Summa |<sub> 4
+| | <sub>Summa |<sub> 8
 | | <sub>Tid sedan föregående iteration |<sub> 140
 | | <sub>Total tid i projektet |<sub> -
