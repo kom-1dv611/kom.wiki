@@ -166,3 +166,17 @@
 | | <sub>Summa |<sub> 15
 | | <sub>Tid sedan föregående iteration |<sub> 125
 | | <sub>Total tid i projektet |<sub> 140
+
+**Iteration 10, Vecka 22**
+
+<sub>Krav | <sub>Uppgift | <sub>Tid(h)
+--- | --- | --- 
+<sub>x |<sub> Förbereda presentation |<sub> 1
+<sub>x |<sub> Gruppmöte |<sub> 1
+<sub>x |<sub> Mergea|<sub> 0.5
+<sub>x |<sub> Installationsguide till Ted |<sub> 1
+<sub>x |<sub> Användartester |<sub> 0.5
+... | ... | ... 
+| | <sub>Summa |<sub> 4
+| | <sub>Tid sedan föregående iteration |<sub> 140
+| | <sub>Total tid i projektet |<sub> -
