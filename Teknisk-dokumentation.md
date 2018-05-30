@@ -29,7 +29,7 @@
 <sub>Vår collection för schemat kommer innehålla en kombination av bokningarna som vi skrapar ner från timeEdit med timeEditAPI:et och de bokningar som finns i vår collection för bokningar.
 
 ## Driftsättning
-<sub>Har inte fått information från kunden än.
+<sub>Har inte fått information från kunden.
 
 ## Versionshantering
 <sub>Vi använder oss av Git för versionshantering och github som plattform där vi lägger upp all kod. Vi har valt att använda git och github på grund av att alla medlemmar i gruppen känner sig bekväma med att använda dessa.
