@@ -183,6 +183,7 @@
 |<sub>Guide|<sub>Skriva guide hur man startar applikationen|<sub>1|
 |<sub>Buggar|<sub>Fixa buggar|<sub>1|
 |<sub>Testning|<sub>Användartester|<sub>0.5|
+|<sub>Finslipning|<sub>Gå igenom dokumentation och kod|<sub>1|
 |…|…|…|
- | |<sub>Summa|<sub>8|
- | |<sub>Tid totalt i projektet|<sub>159|
+ | |<sub>Summa|<sub>9|
+ | |<sub>Tid totalt i projektet|<sub>160|
