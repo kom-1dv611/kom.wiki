@@ -53,8 +53,8 @@ För dokumentation kommer vi använda oss utav GitHub Wiki och Google Docs.
 <sub>18 | <sub>Construction | <sub>[Iteration 6](https://github.com/kom-1dv611/kom/wiki/Iteration-6)  | <sub>Ja
 <sub>19 | <sub>Construction | <sub>[Iteration 7](https://github.com/kom-1dv611/kom/wiki/Iteration-7) |
 <sub>20 | <sub>Construction | <sub>[Iteration 8](https://github.com/kom-1dv611/kom/wiki/Iteration-8) |<sub>Ja
-<sub>21 | <sub>Transition | <sub>Iteration 9 |
-<sub>22 |<sub> Transition | <sub>Iteration 10 |
+<sub>21 | <sub>Transition | <sub>Iteration 9 |<sub> Ja
+<sub>22 |<sub> Transition | <sub>Iteration 10 |<sub>Ja, slutleverans
 <sub>23 |<sub> Avslut | |
 
 <sub>Projektet kommer genomföras i iterationer där en iteration består av en vecka. I början på varje vecka görs en iterationsplan för arbetet som ska göras under veckan.
