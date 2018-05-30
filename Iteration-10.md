@@ -14,7 +14,7 @@
 <sub>x | <sub>Produktionssätta| <sub>Påbörjad| <sub>1h |<sub> 0.5 |<sub> Lukas
 <sub>x | <sub>Presentation| <sub>Slutförd| <sub>2h |<sub> 1h |<sub> Alla
 <sub>x | <sub>Skriva guide till Ted| <sub>Slutförd| <sub>2h |<sub> 1h |<sub> Alva, Sofia, Jonas
-<sub>x | <sub>Gå igenom all dokumentation och kod| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
+<sub>x | <sub>Gå igenom all dokumentation och kod| <sub>ej påbörjad| <sub>2h |<sub> 1h |<sub> Alla
 <sub>x | <sub>testa allt| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Uppdatera allt efter granskning| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Användartester|<sub> Slutförd| <sub>2h | <sub> 0.5h | <sub>Alva, Sofia
