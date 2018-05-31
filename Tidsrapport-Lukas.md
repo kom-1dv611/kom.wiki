@@ -168,5 +168,6 @@ Size + computer ikoner|Är inte hårdkodade längre|30 minuter
 Inspelning av demo film|Tog 10 takes|60 minuter
 Slut Presentation||60 minuter
 Övning inför presentation||120 minuter
+Slut Rapport (grupp)||60 minuter
 --- | --- | ---
-Summa: | 12 | timmar
+Summa: | 13 | timmar
