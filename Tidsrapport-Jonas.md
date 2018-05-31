@@ -167,6 +167,7 @@
 <sub>Manuella tester| <sub>Manuella tester | <sub>1
 <sub>Merga| <sub>Merga ihop allting | <sub>1
 <sub>Feedback| <sub>Granskning och feedback för Construction | <sub>1
+<sub>Slutrapport| <sub>Skriva slutrapport | <sub> 2
 ||
-||<sub> **Summa** | <sub>**16**
-|| <sub>**Tid totalt i projektet** | <sub>**148.5**
+||<sub> **Summa** | <sub>**19**
+|| <sub>**Tid totalt i projektet** | <sub>**151.5**
