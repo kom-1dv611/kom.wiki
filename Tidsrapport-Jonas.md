@@ -171,3 +171,19 @@
 ||
 ||<sub> **Summa** | <sub>**19**
 || <sub>**Tid totalt i projektet** | <sub>**151.5**
+
+<br> 
+
+## Iteration 10 (Vecka 22)
+
+<sub>Uppgift | <sub>Kommentar |<sub> Tid (h)
+  ---   |    ---    | ---
+<sub>Gruppmöte| <sub>Möte med grupp| <sub> 1
+<sub>presentation| <sub>Förbereda presentation| <sub> 1
+<sub>Buggar | <sub>Fixa buggar som uppstått | <sub> 1
+<sub>Merga | <sub>Merga branches | <sub>0.5
+<sub>Presentation | <sub>Slutpresentation | <sub>1
+<sub>Guide | <sub>Skriva guide till kund | <sub>1
+||
+||<sub> **Summa** | <sub>**5.5**
+|| <sub>**Tid totalt i projektet** | <sub>**157**
