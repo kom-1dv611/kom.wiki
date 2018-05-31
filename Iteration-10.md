@@ -19,7 +19,7 @@
 <sub>x | <sub>Uppdatera allt efter granskning| <sub>ej påbörjad| <sub>2h |<sub> - |<sub> Alla
 <sub>x | <sub>Användartester|<sub> Slutförd| <sub>2h | <sub> 0.5h | <sub>Alva, Sofia
 <sub>x | <sub>Användartester|<sub> Slutförd| <sub>2h | <sub> 1h | <sub>Alva
-<sub>x | <sub>Skriva slutrapport|<sub> Påbörjad| <sub>2h | <sub> 1h | <sub>Alva
+<sub>x | <sub>Skriva slutrapport|<sub> Påbörjad| <sub>2h | <sub> 1.5h | <sub>Alva
 
 <sub>**Skattad tid**: 20h
 
@@ -38,5 +38,5 @@
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
 <sub>8 |<sub> 19 | <sub> 20 | <sub> 12.5 |<sub> 18.5 |<sub> 70
 <sub>9 |<sub> 15 | <sub> 19 | <sub> 16 |<sub> 15.5 |<sub> 65.5
-<sub>10 |<sub> - | <sub> - | <sub> - |<sub>- |<sub> -
-<sub>Total tid | <sub>140 |<sub> 151 |<sub> 148.5 | <sub>142.5 |<sub> 582<sub>
+<sub>10 |<sub> 11 | <sub> - | <sub> - |<sub>- |<sub> -
+<sub>Total tid | <sub>151 |<sub> 151 |<sub> 148.5 | <sub>142.5 |<sub> 582<sub>
