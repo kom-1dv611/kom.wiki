@@ -1,7 +1,7 @@
 ### Analys av föregående iteration
 <sub>Vi planerade tiderna för de olika uppgifterna ganska bra, det vi inte hann med flyttar vi över till nästa iteration. Anledningen till att användartesterna inte blev gjorda är för att vi kunde inte köra igång applikationen på en iPad, så tanken är att vi ska först produktionssätta applikationen. Egentligen borde implementationen av alla baskrav vara klar och vi skulle endast behövt finslipa koden denna veckan, men tyvärr har vi inte hunnit med alla baskrav ännu.
 
-### Iteration 8
+### Iteration 9
 
 <sub>Krav | <sub>Uppgift | <sub>Status | <sub>Skattad tid / pers. | <sub>Verklig tid / pers. |<sub> Ansvar
 --- | --- | --- | --- | --- | ---
