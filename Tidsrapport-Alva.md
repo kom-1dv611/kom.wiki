@@ -182,6 +182,6 @@
 <sub>x |<sub> Användartester |<sub> 1.5
 <sub>x |<sub> Skriva slutrapport|<sub> 1.5
 ... | ... | ... 
-| | <sub>Summa |<sub> 8
+| | <sub>Summa |<sub> 11
 | | <sub>Tid sedan föregående iteration |<sub> 140
-| | <sub>Total tid i projektet |<sub> -
+| | <sub>Total tid i projektet |<sub> 151
