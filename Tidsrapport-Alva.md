@@ -175,10 +175,12 @@
 <sub>x |<sub> Mergea|<sub> 0.5
 <sub>x |<sub> Gruppmöte |<sub> 1
 <sub>x |<sub> Fixa buggar|<sub> 1
+<sub>x |<sub> Sammanställa slutrapport|<sub> 1
 <sub>x |<sub> Delta på presentation |<sub> 1
 <sub>x |<sub> Installationsguide till Ted |<sub> 1
+<sub>x |<sub> Gå igenom all dokumentation och kod |<sub> 1.5
 <sub>x |<sub> Användartester |<sub> 1.5
-<sub>x |<sub> Skriva slutrapport|<sub> 1
+<sub>x |<sub> Skriva slutrapport|<sub> 1.5
 ... | ... | ... 
 | | <sub>Summa |<sub> 8
 | | <sub>Tid sedan föregående iteration |<sub> 140
