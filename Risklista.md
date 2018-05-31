@@ -18,7 +18,7 @@
 ### 2 TimeEdit
 * <sub>**Beskrivning**: Om vi inte får tillgång till TimeEdit eller TimeEdits testmiljö så kan vi inte testa att boka salar via TimeEdit.
 * <sub>**Strategi till åtgärd**: Prata med IT-avdelningen.
-*<sub> **Status**: Påbörjad.
+* <sub> **Status**: Eliminerad (Vi får ingen tillgång till TimeEdit).
 
 ### 3 TimeEditAPI
 * <sub>**Beskrivning**: Ifall TimeEditAPI inte fungerar till vårt ändamål, eller är svår att använda.
