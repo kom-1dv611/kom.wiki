@@ -149,3 +149,24 @@
 ||
 ||<sub> **Summa** | <sub>**12.5**
 || <sub>**Tid totalt i projektet** | <sub>**132.5**
+
+<br> 
+
+## Iteration 9 (Vecka 21)
+
+<sub>Uppgift | <sub>Kommentar |<sub> Tid (h)
+  ---   |    ---    | ---
+<sub>Kundmöte | <sub>Möte med kund | <sub> 1
+<sub>Handledarmöte| <sub>Möte med handledare| <sub> 1
+<sub>Gruppmöte| <sub>Möte med grupp | <sub> 2
+<sub>Produktion | <sub>Testa göra en build av klienten för produktionssättning | <sub>2
+<sub>Dokumentation | <sub>Dokumentation | <sub>2
+<sub>Postman | <sub>Skriva tester | <sub>2
+<sub>Checka in vid "book later" | - | <sub>2
+<sub>informationsskrapan | <sub>Integrera informationsskrapan | <sub>2
+<sub>Manuella tester| <sub>Manuella tester | <sub>1
+<sub>Merga| <sub>Merga ihop allting | <sub>1
+<sub>Feedback| <sub>Granskning och feedback för Construction | <sub>1
+||
+||<sub> **Summa** | <sub>**16**
+|| <sub>**Tid totalt i projektet** | <sub>**148.5**
