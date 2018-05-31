@@ -1,7 +1,7 @@
 # 1dv611 - Mjukvaruutvecklingsprojekt i grupp
 * [**Kurshemsida**](https://coursepress.lnu.se/kurs/mjukvaruutvecklingsprojekt-i-grupp/)
 
-* [**Komma igång med applikationen (Instruktioner)**](https://github.com/kom-1dv611/kom/wiki/Startinstruktioner-f%C3%B6r-applikationen)
+* [**Komma igång med applikationen (Instruktioner)**](https://github.com/kom-1dv611/kom/wiki/Startinstruktioner-för-applikationen)
 
 ### Dokumentation  
 [Home](https://github.com/kom-1dv611/kom/wiki)  
