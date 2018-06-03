@@ -3,6 +3,8 @@
 
 * [**Komma igång med applikationen (Instruktioner)**](https://github.com/kom-1dv611/kom/wiki/Startinstruktioner-för-applikationen)
 
+[Projektrapport](https://github.com/kom-1dv611/kom/blob/master/Projektrapport%20KOM.pdf)
+
 ### Dokumentation  
 [Home](https://github.com/kom-1dv611/kom/wiki)  
 [Projektplan](https://github.com/kom-1dv611/kom/wiki/Projektplan)  
