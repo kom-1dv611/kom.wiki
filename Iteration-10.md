@@ -38,5 +38,5 @@
 <sub>7 |<sub> 16 | <sub>22.5 | <sub>21.5 |<sub> 21 |<sub> 81
 <sub>8 |<sub> 19 | <sub> 20 | <sub> 12.5 |<sub> 18.5 |<sub> 70
 <sub>9 |<sub> 15 | <sub> 19 | <sub> 19 |<sub> 15.5 |<sub> 65.5
-<sub>10 |<sub> 11 | <sub> - | <sub> 5.5 |<sub>- |<sub> -
-<sub>Total tid | <sub>151 |<sub> 151 |<sub> 157 | <sub>142.5 |<sub> 582<sub>
+<sub>10 |<sub> 11 | <sub> 9 | <sub> 5.5 |<sub>- |<sub> -
+<sub>Total tid | <sub>160 |<sub> 151 |<sub> 157 | <sub>142.5 |<sub> 582<sub>
