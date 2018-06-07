@@ -181,7 +181,8 @@
 <sub>x |<sub> Gå igenom all dokumentation och kod |<sub> 1.5
 <sub>x |<sub> Användartester |<sub> 1.5
 <sub>x |<sub> Skriva slutrapport|<sub> 1.5
+<sub>x |<sub> Testa allt|<sub> 2
 ... | ... | ... 
-| | <sub>Summa |<sub> 11
+| | <sub>Summa |<sub> 13
 | | <sub>Tid sedan föregående iteration |<sub> 140
-| | <sub>Total tid i projektet |<sub> 151
+| | <sub>Total tid i projektet |<sub> 153
